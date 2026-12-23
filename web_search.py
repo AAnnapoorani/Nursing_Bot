@@ -274,12 +274,25 @@ class TavilySearchEngine:
 
         try:
             logger.info(f"Executing Tavily web search for query: '{clean_query}' (depth={search_depth}, timeout={timeout}s)...")
-            
-            # Step 1: Detect specialized official search pathways for high-authority needs
-            is_tn_counsel = bool(re.search(r"\b(tamil\s*nadu|tn)\b", clean_query, re.I)) and bool(
-                re.search(r"\b(counselling|counseling|admission|schedule|stray|allotment|round)\b", clean_query, re.I)
+
+            # Scope generic/underspecified temporal queries (e.g. "Any updates for 2026?")
+            # so they trigger official Tamil Nadu nursing counselling & recruitment searches.
+            has_nursing_term = bool(re.search(
+                r"\b(nurs\w*|anm|gnm|dgnm|b\.?sc|m\.?sc|post\s+basic|tnnmc|inc|dmer|mrb|nhm|norcet|aiims|counselling|counseling|medical\s+selection)\b",
+                clean_query,
+                re.IGNORECASE,
+            ))
+            effective_query = (
+                clean_query
+                if has_nursing_term
+                else f"Tamil Nadu nursing admission counselling recruitment notifications {clean_query}"
             )
-            is_recruitment = bool(re.search(r"\b(recruitment|vacancy|vacancies|staff\s*nurse)\b", clean_query, re.I))
+
+            # Step 1: Detect specialized official search pathways for high-authority needs
+            is_tn_counsel = bool(re.search(r"\b(tamil\s*nadu|tn)\b", effective_query, re.I)) and bool(
+                re.search(r"\b(counselling|counseling|admission|schedule|stray|allotment|round)\b", effective_query, re.I)
+            )
+            is_recruitment = bool(re.search(r"\b(recruitment|vacancy|vacancies|staff\s*nurse)\b", effective_query, re.I))
 
             processed_results = []
             seen_urls = set()
@@ -391,7 +404,7 @@ class TavilySearchEngine:
                     logger.warning(f"Error during targeted TN counselling PDF extraction: {e}")
 
             # 1B. Targeted Official TN Staff Nurse Recruitment Search
-            if is_recruitment and bool(re.search(r"\b(tamil\s*nadu|tn)\b", clean_query, re.I)):
+            if is_recruitment and bool(re.search(r"\b(tamil\s*nadu|tn)\b", effective_query, re.I)):
                 official_recruitment_url = "https://nhm.tn.gov.in"
                 if official_recruitment_url not in seen_urls:
                     seen_urls.add(official_recruitment_url)
@@ -426,7 +439,7 @@ class TavilySearchEngine:
             if len(processed_results) < max_results and not (official_count > 0 and (is_recruitment or is_tn_counsel)):
                 try:
                     response = client.search(
-                        query=clean_query,
+                        query=effective_query,
                         search_depth=search_depth,
                         max_results=max_results,
                         include_domains=PREFER_DOMAINS,

@@ -135,11 +135,12 @@ class PassageReranker:
             for passage in passages
         ]
 
-        scores = self.model.predict(
-            pairs,
-            batch_size=4,
-            show_progress_bar=False
-        )
+        with torch.inference_mode():
+            scores = self.model.predict(
+                pairs,
+                batch_size=4,
+                show_progress_bar=False
+            )
 
         target = self.get_target_qualification(question)
         question_lower = question.lower()

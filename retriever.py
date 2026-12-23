@@ -54,7 +54,7 @@ CHROMA_DIR = PROJECT_DIR / "chroma_db"
 CHROMA_COLLECTION = os.getenv("CHROMA_COLLECTION_NAME", "tnnmc_knowledge_base_production_v2")
 
 EMBEDDING_MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
-RETRIEVAL_TOP_K = int(os.getenv("RETRIEVAL_TOP_K", "50"))
+RETRIEVAL_TOP_K = int(os.getenv("RETRIEVAL_TOP_K", "15"))
 FINAL_TOP_K = int(os.getenv("FINAL_TOP_K", "3"))
 
 # Logging setup

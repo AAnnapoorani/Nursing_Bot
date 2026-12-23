@@ -49,8 +49,8 @@ CORE_RAG_PATTERNS = [
 
 # Web Search Intent Patterns (Dynamic, time-sensitive dates, deadlines, counselling rounds, recent GOs)
 WEB_INTENT_PATTERNS = [
-    r"\b(counselling|counseling)\s*(schedule|dates?|rounds?|datesheet)?\b.*\b(start|begin|open|close|schedule|dates?)\b",
-    r"\b(counselling|counseling)\s+(schedule|dates?|rounds?|datesheet)\b",
+    r"\b(counselling|counseling)\s*(schedules?|dates?|rounds?|datesheets?)?\b.*\b(start|begin|open|close|schedules?|dates?)\b",
+    r"\b(counselling|counseling)\s+(schedules?|dates?|rounds?|datesheets?)\b",
     r"\b(start\s+date|closing\s+date|last\s+date|end\s+date|deadline)\b.*\b(counselling|counseling|admission|application|registration)\b",
     r"\b(application|admission|registration)\s+(deadline|last\s+date|closing\s+date|start\s+date|end\s+date)\b",
     r"\blast\s+date\s+to\s+apply\b",

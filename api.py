@@ -429,7 +429,7 @@ def chat_endpoint(
 
         web_results = None
         web_search_telem = {}
-        if routing_mode in ("WEB_ONLY", "BOTH"):
+        if routing_mode in ("WEB_ONLY", "BOTH") and not llm.is_underspecified_update_query(search_query):
             web_res = tavily_engine.search(search_query)
             if web_res.get("success"):
                 web_results = web_res.get("results", [])

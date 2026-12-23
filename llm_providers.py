@@ -120,6 +120,7 @@ class OllamaProvider(BaseLLMProvider):
                     "model": self.model,
                     "prompt": full_prompt,
                     "stream": False,
+                    "keep_alive": "15m",
                     "options": {
                         "temperature": temperature,
                         "num_predict": max_tokens,
