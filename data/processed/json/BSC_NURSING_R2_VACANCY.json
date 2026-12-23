@@ -1,0 +1,5111 @@
+{
+  "metadata": {
+    "source_file": "BSC R2 VACANCY.xlsx",
+    "vacancy_round": "R2",
+    "academic_session": "2026-2027",
+    "published_date": "2026-09-13",
+    "source_sheet": "Sheet1",
+    "community_columns": [
+      "OC",
+      "BC",
+      "BCM",
+      "MBC_DNC",
+      "SC",
+      "SCA",
+      "ST"
+    ],
+    "missing_value_policy": "Blank Excel cells are represented as null.",
+    "course_label_note": "Some source sections omit course headings and repeated table headers; their course is null rather than guessed.",
+    "dataset_title": "B.Sc Nursing Round 2 Vacancy Position",
+    "target_course": "B.Sc Nursing",
+    "derived_from": "BSC R2 VACANCY.json"
+  },
+  "sections": [
+    {
+      "section_id": 2,
+      "course": "B.SC., NURSING (MALE)",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 2
+        },
+        {
+          "serial_no": 2,
+          "college_name": "Government College of Nursing, Annamalai nagar,, Chidambaram,  Cuddalore - 608 002",
+          "community_vacancies": {
+            "OC": null,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 2
+        },
+        {
+          "serial_no": 3,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": null,
+            "BCM": 1,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 2
+        },
+        {
+          "serial_no": 4,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": null,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 5,
+          "college_name": "MOHAN KUMARAMANGALAM MEDICAL COLLEGE, SALEM",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 1
+        },
+        {
+          "serial_no": 6,
+          "college_name": "THENI GOVERNMENT MEDICAL COLLEGE,THENI",
+          "community_vacancies": {
+            "OC": null,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 2
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 4,
+          "BC": 2,
+          "BCM": 1,
+          "MBC_DNC": 2,
+          "SC": 3,
+          "SCA": 0,
+          "ST": 0
+        },
+        "total_vacancies": 12
+      },
+      "original_section_id": 2,
+      "institution_type": "Government Colleges",
+      "gender_category": "Male"
+    },
+    {
+      "section_id": 3,
+      "course": "B.SC., NURSING (FEMALE)",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 9
+        },
+        {
+          "serial_no": 2,
+          "college_name": "Government College of Nursing, Annamalai nagar,, Chidambaram,  Cuddalore - 608 002",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": 3,
+            "SC": null,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 8
+        },
+        {
+          "serial_no": 3,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 13,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 15
+        },
+        {
+          "serial_no": 4,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": null,
+            "SC": 4,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 5,
+          "college_name": "MOHAN KUMARAMANGALAM MEDICAL COLLEGE, SALEM",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": null,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 6,
+          "college_name": "THENI GOVERNMENT MEDICAL COLLEGE,THENI",
+          "community_vacancies": {
+            "OC": null,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 8
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 20,
+          "BC": 7,
+          "BCM": 4,
+          "MBC_DNC": 13,
+          "SC": 8,
+          "SCA": 4,
+          "ST": 1
+        },
+        "total_vacancies": 57
+      },
+      "original_section_id": 3,
+      "institution_type": "Government Colleges",
+      "gender_category": "Female"
+    },
+    {
+      "section_id": 31,
+      "course": "B.SC., NURSING (MALE / CO-ED) - SELF-FINANCING",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "A. R College of Nursing A.R Nagar Therkkumadathur Kadayam Tenkasi Dist.627423",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 2,
+          "college_name": "AAB College of Nursing, Arni Road, Thellur, Vandavasi Thiruvannamalai District – 604 404.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 3,
+          "college_name": "Adhiparasakthi College of Nursing, Melmaruvathur-603 319 Kancheepuram, District.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 6
+        },
+        {
+          "serial_no": 4,
+          "college_name": "AJK College of Nursing, Pichanur Village, Navakkarai, Coimbatore - 641 105.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 5,
+          "college_name": "Anbu College of Nursing, MGR Nagar, Komarapalayam, Namakkal District - 638 183.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 6,
+          "college_name": "Annai College of Nursing, , Kovilacheri Kumbakonam 612, 503 Thanjavur Dist",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 5
+        },
+        {
+          "serial_no": 7,
+          "college_name": "Annammal College of Nursing, , Annammal Hospital, Campus, Kuzhithurai – 629 163, Kanyakumari District.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 2
+        },
+        {
+          "serial_no": 8,
+          "college_name": "Arvinth College of Nursing, No 17 Rangar Sanathi Street, Namakkal 637001",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 9,
+          "college_name": "Ave Maria college of Nursing,  Attoor, ThirvattarTaluk, Kanyakumari",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 10,
+          "college_name": "Bharath College of Nursing, Ammaiyappan village, Tiruvarur",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 5
+        },
+        {
+          "serial_no": 11,
+          "college_name": "Billroth College of Nursing, 2, Mettukuppam Road, Maduravoil Chennai - 600 095.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": 1,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 12,
+          "college_name": "C.S.I. St. Luke’s College of Nursing, Thirumariyur, Nazareth - 628 617. Thoothukudi.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 13,
+          "college_name": "C.S.I.College of Nursing, Nagercoil, Kanyakumari- 629 001",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 14,
+          "college_name": "CET College of Nursing, Thidal Panchayat, Rathnapuram – 629 851, Kanyakumari District.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 15,
+          "college_name": "CHENNAIS AMIRTA NURSING COLLEGE, CHENGALPATTU, KANCHIPURAM HIGH ROAD,",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": 1,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 16,
+          "college_name": "College of Nursing, Dharmarathnakara Dr.Mahalingam , Inst. of Paramedical Sciences And Research,Bhavani Taluk, ,",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 17,
+          "college_name": "College of Nursing, Sri Ramakrishna Institute of, Paramedical Sciences, 395, Sarojini Naidu Road, Coimbatore - 641 044.",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 18,
+          "college_name": "CSI College of Nursing , Sinclair Street, Marthandam – 629, 165, Kanyakumari District.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": 1,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 19,
+          "college_name": "Dhanalakshmi Srinivasan College of Nursing, 274-C, Thuraiyur Road, Perambalaur - 621 212.",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 6
+        },
+        {
+          "serial_no": 20,
+          "college_name": "DHANALAKSHMI SRINIVASAN NURSING COLLEGE, THURAIYUR RING ROAD, PERMBALUR-621212",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 1,
+            "BCM": 1,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 21,
+          "college_name": "Dr. Jeyasekaran College of Nursing, 3/269, Charalakarakonam, Gurukulam Road, Asaripallam, ,",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 22,
+          "college_name": "DR.KAMAKSHI COLLEGE OF NURSING, PALLIKARANI VILLAGE, TAMBARAM TALUK,",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": 1,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 23,
+          "college_name": "E.S College of Nursing, 32 B, Trichy Trunk Road, E.S.Nagar, Villupuram – 605 652",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 6
+        },
+        {
+          "serial_no": 24,
+          "college_name": "Ellen College of Nursing, Navakkaraivillage, Madukkarai, (Po), Coimbatore - 641 105.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 25,
+          "college_name": "Ennam College of Nursing, Solavamplayam, Kinathukadavu Taluk, Coimbatore",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 26,
+          "college_name": "Excel Nursing College, Ranganoor Road, Pallakkapalayam Village, , Sankari West Post, Komarapalayam Taluk,",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 27,
+          "college_name": "FIMS College of Nursing, Alagu Nachiyamman Kovil Street, Palathurai, Coimbatore-641105",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 28,
+          "college_name": "GANDHIMATHI COLLEGE OF NURSING, VETTAVALAM ROAD, NALLAN PILLAI PETRAL",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 29,
+          "college_name": "Ganga College of Nursing, No.442, Vattamalaipalayam , Nggo Colony (Post), Coimbatore",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 6
+        },
+        {
+          "serial_no": 30,
+          "college_name": "GK College Of Nursing, No 27, Trichy Dindugal Main Road, Thayanur, Village , Srirangam (TK), Tiruchirappalli,620009",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 31,
+          "college_name": "GLANIS NURSING COLLEGE,  MADURAI -RAJAPALAYAM ROAD, A THOTTIAPATTI,",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": 1,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 32,
+          "college_name": "Grace College of Nursing, , Padanthalumooudu, Kaliakkavilai, Kanyakumari District – 629 163.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 33,
+          "college_name": "Hindusthan College of Nursing, , Hindusthan Hospital Building in 5th floor, S.F.No.522/3PT, Udayampalayam",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 34,
+          "college_name": "Indira College of Nursing 1,Vgr Nagar, Vgr Garden Pandur, – 631 203, Thiruvallur District",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 6
+        },
+        {
+          "serial_no": 35,
+          "college_name": "Indira College of Nursing, Trichy-Chennai Main Road, , Konalai, Manachanallur (Tk), Trichy - 621 132.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 36,
+          "college_name": "J.J Collegeof Nursing, AmmapettaiVillage,PoolangulathupattiPost, Srrirangam",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 37,
+          "college_name": "Jainee College of Nursing, , Dindigul Theni Main Road, Aathupatti, Veerakkal Post, Dindigul – 624 303",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": null,
+            "BCM": 1,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 38,
+          "college_name": "Kumaran College of Nursing, S. F. No. 415, Kondayampalayam Panchayat & Village, Coimbatore",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 39,
+          "college_name": "London College of Nursing,4-166, West Street, Namachivayapuram, Thottiyam PO, Kallakurichi District 606",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 6
+        },
+        {
+          "serial_no": 40,
+          "college_name": "Madha College of Nursing, , Somangalam Road, Kundrathur, Chennai - 600 069.",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 5
+        },
+        {
+          "serial_no": 41,
+          "college_name": "Mahalakshmi College of Nursing, Melpathu Village, Manachanallur Taluyk, Trichy",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": 1,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 42,
+          "college_name": "Maharani Nursing College, , 1/74, Nanjiyampalayam, (Tirupur Main Road) Dharapuram - 638 657.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 43,
+          "college_name": "Mailam Nursing College, , Mailam Post Tindivanam Taluk, Villupuram Dist. 604304",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 6
+        },
+        {
+          "serial_no": 44,
+          "college_name": "Maria College of Nursing, Valathuvilai, Thootavaram,Moovattumugam Post , Kanyakumari",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 45,
+          "college_name": "Mariamman Nursing College, Ammapet Village, Srirangam Taluk, Trichy Dist. - 620 009",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 46,
+          "college_name": "Mohamed Sathak A.J. College of Nursing, , No.34, Rajiv,Gandhi Salai (Omr), It Highway, Siruseri,",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 2
+        },
+        {
+          "serial_no": 47,
+          "college_name": "Mount Zion College of Nursing, , Lena Vilakku, Thirumayam, Taluk Pudukottai District 622 507",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 2
+        },
+        {
+          "serial_no": 48,
+          "college_name": "Muthus College of Nursing and Research Centre, Chettipalayam Pirivu, Marapalam, Madukkarai, Coimbatore",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 49,
+          "college_name": "Nightingale Institute of Nursing Education, M.G.R. Nagar, L & T Bye Pass Road Madukkarai Market, Chettpalayam Road",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": 1,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 50,
+          "college_name": "NPR College of Nursing & Research Institute, , Uluppagudi,Punnapatti Village Natham Taluk, , Dindugul",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 51,
+          "college_name": "P.P.G. College of Nursing, 9/1, Keeranatham Road, Saravanampatty Coimbatore - 641 035",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 6
+        },
+        {
+          "serial_no": 52,
+          "college_name": "P.S. College of Nursing, Thalakulam, Kanyakumari District - 629 802.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": 1,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 53,
+          "college_name": "P.S.G. College of Nursing, Avinashi Road, Peelamedu, Coimbatore-641 004",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 54,
+          "college_name": "P.S.V College of Nursing,Balinayanapalli Village,Krishnagiri - 635 108.",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 55,
+          "college_name": "Paavai College of Nursing And Research, S.F.446/1(Part) & 437/2(Part), Paavai, Vidhya Nagar, R.Puliampatty,",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 56,
+          "college_name": "Padmasree College of Nursing, Mariyamman Kovil Street, No.84 Keelottivakkam Village, Walajabad, Kancheepuram",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 57,
+          "college_name": "Padmavathi College of Nursing, , Post Box No:15 Krishnagiri Main Road, Periyanahalli, Dharmapuri - 635 205.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 58,
+          "college_name": "Panimalar College of Nursing, Varadharajapuram, Poonamallee Chennai 600123",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 5
+        },
+        {
+          "serial_no": 59,
+          "college_name": "Pauls College of Nursing, , Pauls Nagar Vanur Taluk, Villupuram District - 605 109.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 60,
+          "college_name": "PGP. College of Nursing & Research, , NH-7, Karur Main Road, Namakkal District – 637 207",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 61,
+          "college_name": "PKB College of Nursing, 1 Basheer Campus, Perambai Road, Perambai Vanur Taluk, Villupuram Dist 605 110",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 62,
+          "college_name": "Ponjesly college of Nursing Erachakulam Road, Parvathipuram Nagercoil, Kaniyakumari",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 63,
+          "college_name": "Preethi College of Nursing, Uthangudi Village, Madurai",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 64,
+          "college_name": "PSN College of Nursing Melathediyoor, Tirunelveli - 627 452",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 65,
+          "college_name": "PSP Nursing College, , Kanchipuram District - 631604",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 6
+        },
+        {
+          "serial_no": 66,
+          "college_name": "R.V.S. College of Nursing, , Sulur, 242 B, Trichy Road, Sulur,Coimbatore 641 402.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 67,
+          "college_name": "Rajalakshmi College of Nursing, , Rajalakshmi Nagar ,Sri Perumbudur Taluk, Thandalam , Kancheepuram - 602 105.",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 68,
+          "college_name": "Rangapoopathi Nursing College, SF No. 30/3A1, 31/3A (pt), 31/4C1, Kilyanur (West) Village, Vanur Taluk, Villupuram",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 69,
+          "college_name": "Revathi College of Nursing, 2/718- 2/718-4, Pookattupalayam, Velayuthampalayam Post, Avinashi Taluk,",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 70,
+          "college_name": "Royal Care Institute of Nursing, L&T By Pass, 1/,520, Royal Care Super Speciality Hospital Ltd., Neelambur, Coimbatore",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 71,
+          "college_name": "RVS College of Nursing, , Kanampalayam, Kumarankottam, Campus, Trichy Road, Kannampalayam , Coimbatore District",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 72,
+          "college_name": "Sacred Heart Nursing College, Ultra Trust, 4/235, CollegeRoad, Thasildar Nagar, Madurai – 625 020.",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 73,
+          "college_name": "SAI INSTITUTE OF NURSIGN EDUCATION, SURVEY NO:394/1,B2, VELANTHAVALAM ROAD,",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 74,
+          "college_name": "Sakthi College of Nursing, , Achimangalam, Rayanur, Extension Thanthonimalai (P.O.), Karur - 639 005.",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 75,
+          "college_name": "Sandhya College of Nursing, Walaja Taluk, Ranipet District -632 517",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 76,
+          "college_name": "Sara Nursing College, 6, Palani Main Road, Dharapuram, 638 673 Tirupur District.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 2
+        },
+        {
+          "serial_no": 77,
+          "college_name": "Sardar Rajas College of Nursing , Thirurajapuram,Kavalkinaru Junction Kavalkinaru Post, ,",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 78,
+          "college_name": "SCAD COLLEGE OF NURSING,  TIRUNELVELI- KANYAKUMARI NATIONAL HIHG WAY, PONNAKUDI",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 79,
+          "college_name": "Sengunthar College of Nursing, Mandagapalayam Village, Tiruchengode Taluk, Namakkal District - 637 205",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 80,
+          "college_name": "Shree Venkateshwara College of Nursing, Othkuthirai,K.Mettupalayam (P.O) , Gobichettipalayam-",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 81,
+          "college_name": "Shri Bharani College of Nursing, Near Esi Hospital Quarters, Old Tharamangalam Main Road , Majra Kollappatty, Salem -",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 82,
+          "college_name": "Shrinidhi College of Health Sciences and Research, Pottapalayam, D.Karisalkulam Road, Sivagangai -630612",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 83,
+          "college_name": "SLNC COLLEGE OF NURSING, PAPPINAICKANAHALLI VILLAGE, SELLIAMPATTI",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 84,
+          "college_name": "SNS College of Nursing, SNS Kalvi Nagar, Sathy Main Road, Saravanampatti Post, Coimbatore – 641 035",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 85,
+          "college_name": "Sree Abirami College of Nursing, MachegoundanpalayamRoad, Eachanari (Po) , Seerapalayam",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 86,
+          "college_name": "Sresakthimayeil Institute of Nursing & Research, Natarajapuram,NH–47, Komarapalayam, Namakkal - 638",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 87,
+          "college_name": "Sri Aurobindo College of Nursing, , TNPL Road, Punnamchatram , Karur - 639 136.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 88,
+          "college_name": "Sri Balaji College of Nursing, S.No.309/5, Knowledge Temple Campus, Shri Ramachandra Nagar Cherankoilpathu",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 89,
+          "college_name": "Sri Devi College of Nursing, , Krishnapuram, Ponneri - 601, 204. Thiruvallur District.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": null,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 90,
+          "college_name": "Sri Gokulam College of Nursing, 3/836,Periyakalam , Neikarapatty Salem - 636 010.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 91,
+          "college_name": "Sri Narayani College of Nursing, , Sripuram, Thirumalikodi, Vellore - 632 055.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 92,
+          "college_name": "Sri Rangapoopathi College of Nursing, Alampoondivillage, Gingee Taluk ,Vilupuram -604151",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 93,
+          "college_name": "Sri Rengeswarar College of Nursing, Pottreddipatti, Namakkal",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 94,
+          "college_name": "Sri Sai Ranganathan Nursing College, REC Kalvi Nagar, Viraliyur Post, Thondamuthur via, Coimbaotre-641109",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 95,
+          "college_name": "Srinivasan Nursing College, Aranarai South Village, Thuraiyur Road, Perambalur - 621 212.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 96,
+          "college_name": "Srri Paspo College of Nursing, , Sri Paspo Nagar, A Jettihalli, Post Behind Collectors Bungalow , Dharmapuri - 636 701.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 5
+        },
+        {
+          "serial_no": 97,
+          "college_name": "ST JOHN’S COLLEGE OF NURSING, VEERAVANALLUR, TIRUNELVELI -627426",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 98,
+          "college_name": "ST JUDE’S NURSING COLLEGE, 16-184-1, ANNAI NAGAR, THOLAYAVATTAM, KANYAKUMARI - 629 157",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 99,
+          "college_name": "St. Mary`s institute of Nursing, Kadayanallur Taluk, Tenkasi District-627855",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 100,
+          "college_name": "St.Mariam College of Nursing, , Tenkasi -Tirunelveli Main, RoadPuthur Village, Tirunelveli Dist 627851",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 101,
+          "college_name": "St.Xavier Catholic College of Nursing, Chunkankadai,Aloor, Post,Nagercoil – 629 003, Kanyakumari District.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 5
+        },
+        {
+          "serial_no": 102,
+          "college_name": "Tagore College of Nursing, S.F. Nos.17/3, 23/5, Deviyakurichi Village and Panchayat, Thalaivasan Taluk,",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 103,
+          "college_name": "Tagore College of Nursing, Tagore Medical College & Hospital (Campus), Rathinamangalam Melakkottaiyur Post",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 104,
+          "college_name": "Texcity College of Nursing, Texcity Campus, Podanur Main Road , Coimbatore - 641023.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": 1,
+            "MBC_DNC": null,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 105,
+          "college_name": "The Kaavery Nursing College, M Kalipatti (PO) Mecheri 636 453 , Mettur Taluk Salem District",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": 1,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 106,
+          "college_name": "The Salvation Army Catherine Booth College of Nursing, , Catherine Booth Hospital Campus, , Nagercoil, K.K. Dist -",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": null,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 3
+        },
+        {
+          "serial_no": 107,
+          "college_name": "United College of Nursing, , Gudalur Town Panchayat, Periyanaickenpalayam, Coimbatore – 641020.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 108,
+          "college_name": "VELLORE NURSING COLLEGE, PILLAIYAR KUPPAM, PERUMUGAI, VELLORE -632009",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 109,
+          "college_name": "Venkateswara Nursing College, OMR Road, Thalambur, 603103 Kancheepuram District,",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 110,
+          "college_name": "Vignesh Nursing College, 131,Manlurpet Road, Kizhanaikarai Tiruvannamalai - 606 603.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 147,
+          "BC": 126,
+          "BCM": 17,
+          "MBC_DNC": 95,
+          "SC": 72,
+          "SCA": 13,
+          "ST": 5
+        },
+        "total_vacancies": 475
+      },
+      "original_section_id": 31,
+      "institution_type": "Self-Financing / Private Affiliated Colleges",
+      "gender_category": "Male / Co-ed"
+    },
+    {
+      "section_id": 32,
+      "course": "B.SC., NURSING (FEMALE) - SELF-FINANCING",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "A. R College of Nursing A.R Nagar Therkkumadathur Kadayam Tenkasi Dist.627423",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 4,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 2,
+          "college_name": "AAB College of Nursing, Arni Road, Thellur, Vandavasi Thiruvannamalai District – 604 404.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 3,
+          "college_name": "Adhiparasakthi College of Nursing, Melmaruvathur-603 319 Kancheepuram, District.",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 10,
+            "SC": 9,
+            "SCA": 3,
+            "ST": 2
+          },
+          "total_vacancies": 59
+        },
+        {
+          "serial_no": 4,
+          "college_name": "AJK College of Nursing, Pichanur Village, Navakkarai, Coimbatore - 641 105.",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 4,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 5,
+          "college_name": "Al- Ameen College of Nursing, Somasipadi – 606 611, Tiruvannamalai",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 6,
+          "college_name": "Aladi Aruna College of Nursing Sivalarkulam Alangulam Tirunelveli – 627 853,",
+          "community_vacancies": {
+            "OC": 13,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 7,
+          "college_name": "Almighty College of Nursing, Thoothukudi Main Roadm, Ariyakulam Village, Tirunelvlei 627 351",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 8,
+          "college_name": "Anbu College of Nursing, MGR Nagar, Komarapalayam, Namakkal District - 638 183.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 9,
+          "college_name": "Andavar College of Nursing, Main Road, Poravachery Nagappattinam 611 108",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 5,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 10,
+          "college_name": "Annai College of Nursing, , Kovilacheri Kumbakonam 612, 503 Thanjavur Dist",
+          "community_vacancies": {
+            "OC": 14,
+            "BC": 11,
+            "BCM": 2,
+            "MBC_DNC": 8,
+            "SC": 8,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 45
+        },
+        {
+          "serial_no": 11,
+          "college_name": "Annai College of Nursing, Salem Main Road, Harur 636 903, Dharmapuri District.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 12,
+          "college_name": "Annai JKK. Sampoorani Ammal College of Nursing,Ethirmedu, Valayakaranur Post, Komarapalayam,",
+          "community_vacancies": {
+            "OC": 13,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 13,
+          "college_name": "Annai Veilankanni’s College of Nursing, , 33, Gandhi Road Nedungundram Village, Komapakkam Post Chennai - 600",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 14,
+          "college_name": "Annammal College of Nursing, , Annammal Hospital, Campus, Kuzhithurai – 629 163, Kanyakumari District.",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 23
+        },
+        {
+          "serial_no": 15,
+          "college_name": "Annasamy Rajammal College of Nursing, Tamilur, Athiyooth, Andipatti Road,Alangulam, Tenkasi 627 808",
+          "community_vacancies": {
+            "OC": 14,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 40
+        },
+        {
+          "serial_no": 16,
+          "college_name": "Apollo College of Nursing, , Vanagaram To Ambattur Main, Road, Ayanambakkam Chennai - 600 095",
+          "community_vacancies": {
+            "OC": 40,
+            "BC": 34,
+            "BCM": 5,
+            "MBC_DNC": 26,
+            "SC": 19,
+            "SCA": 4,
+            "ST": 2
+          },
+          "total_vacancies": 130
+        },
+        {
+          "serial_no": 17,
+          "college_name": "Arunai Institute of Nursing Education And Research, Mathur, Thiruvannamalai - 606 603.",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 2
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 18,
+          "college_name": "Arvinth College of Nursing, No 17 Rangar Sanathi Street, Namakkal 637001",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 19,
+          "college_name": "Atthi Nursing College, Kakathoppu Village, Melpatti Road, Melalathur , Gudiyattam, Taluk, Vellore Dist 635806",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 10,
+            "BCM": 2,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 20,
+          "college_name": "Ave Maria college of Nursing,  Attoor, ThirvattarTaluk, Kanyakumari",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 9,
+            "BCM": 2,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 21,
+          "college_name": "Bhaarath College of Nursing, 72-B, Dindigul Road, Palani - 624 601.",
+          "community_vacancies": {
+            "OC": 13,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 22,
+          "college_name": "Bharath College of Nursing, Ammaiyappan village, Tiruvarur",
+          "community_vacancies": {
+            "OC": 13,
+            "BC": 12,
+            "BCM": 2,
+            "MBC_DNC": 9,
+            "SC": 7,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 45
+        },
+        {
+          "serial_no": 23,
+          "college_name": "Bhavani College of Nursing, Erode",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 10,
+            "BCM": 2,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 24,
+          "college_name": "Billroth College of Nursing, 2, Mettukuppam Road, Maduravoil Chennai - 600 095.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": null,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 25,
+          "college_name": "Bishop’s College of Nursing, C.S.I. Mission Compound, Dharapuram - 638 656 Thirupur District.",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 25
+        },
+        {
+          "serial_no": 26,
+          "college_name": "Bon Secours College of Nursing, Molasur, Thiruvallur Road,Sunkuvarchatram, Sriperumbudur Tk Kancheepuram",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 7,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 25
+        },
+        {
+          "serial_no": 27,
+          "college_name": "C.S.I. Kalyani College of Nursing, No.15, Dr. Radhakrishnan Salai Chennai - 600 004.",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 7,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 26
+        },
+        {
+          "serial_no": 28,
+          "college_name": "C.S.I. St. Luke’s College of Nursing, Thirumariyur, Nazareth - 628 617. Thoothukudi.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 29,
+          "college_name": "C.S.I.College of Nursing, Nagercoil, Kanyakumari- 629 001",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 9,
+            "BCM": 2,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 30,
+          "college_name": "CET College of Nursing, Thidal Panchayat, Rathnapuram – 629 851, Kanyakumari District.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 31,
+          "college_name": "CHENNAIS AMIRTA NURSING COLLEGE, CHENGALPATTU, KANCHIPURAM HIGH ROAD,",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 32,
+          "college_name": "Cherraan`s College of Nursing, New No.521, Siruvani Main Road Coimbatore - 641 039",
+          "community_vacancies": {
+            "OC": 15,
+            "BC": 13,
+            "BCM": 2,
+            "MBC_DNC": 10,
+            "SC": 8,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 50
+        },
+        {
+          "serial_no": 33,
+          "college_name": "Child Jesus College of Nursing, Child Jesus Hospital Contonment Post Box No.17,Trichy - 1.",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 25
+        },
+        {
+          "serial_no": 34,
+          "college_name": "Chithirai College of Nursing, 36-E, Kurivikaran Salai Madurai – 625 009.",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 7,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 26
+        },
+        {
+          "serial_no": 35,
+          "college_name": "Christian College of Nursing, Christian Fellowship, Community Health Centre, Shanthipuram, Ambilikkai - 624",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 7,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 25
+        },
+        {
+          "serial_no": 36,
+          "college_name": "Christian College of Nursing, Kanyakumari Medical, Mission, Kanyakumari Csi Diocese, Neyoor , Kanyakumari",
+          "community_vacancies": {
+            "OC": 16,
+            "BC": 13,
+            "BCM": 2,
+            "MBC_DNC": 9,
+            "SC": 8,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 50
+        },
+        {
+          "serial_no": 37,
+          "college_name": "Claudine College of Nursing, Chellampatty Village, Sitharevu Panchayat, , Athur Taluk,Dindigul District - 624 204",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 38,
+          "college_name": "COIMBATORE COLLEGE OF NURSING ,KITTAMPALAYAM VILLAGE, SULUR TALUK,",
+          "community_vacancies": {
+            "OC": 19,
+            "BC": 16,
+            "BCM": 2,
+            "MBC_DNC": 12,
+            "SC": 9,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 60
+        },
+        {
+          "serial_no": 39,
+          "college_name": "College of Nursing, Dharmarathnakara Dr.Mahalingam , Inst. of Paramedical Sciences And Research,Bhavani Taluk, ,",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 40,
+          "college_name": "College of Nursing, Sri Ramakrishna Institute of, Paramedical Sciences, 395, Sarojini Naidu Road, Coimbatore - 641 044.",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 11,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 41,
+          "college_name": "CSI College of Nursing , Sinclair Street, Marthandam – 629, 165, Kanyakumari District.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": null,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 42,
+          "college_name": "CSI Eliza Caldwell College of Nursing, , Idayangudi Post, Radhapuram Taluk , Tirunelveli District - 627 651.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 43,
+          "college_name": "Deepthi College of Nursing, , Kalinaickanur ,Velagoundanpatti Post, , Namakkal - 637212.",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 44,
+          "college_name": "Devamatha College of Nursing, Kookalthoorai Post, Kotagiri, The Niligiris",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 45,
+          "college_name": "Dhanalakshmi Srinivasan College of Nursing, 274-C, Thuraiyur Road, Perambalaur - 621 212.",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 15,
+            "BCM": 1,
+            "MBC_DNC": 12,
+            "SC": 9,
+            "SCA": 3,
+            "ST": 1
+          },
+          "total_vacancies": 59
+        },
+        {
+          "serial_no": 46,
+          "college_name": "DHANALAKSHMI SRINIVASAN NURSING COLLEGE, THURAIYUR RING ROAD, PERMBALUR-621212",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 16,
+            "BCM": 1,
+            "MBC_DNC": 11,
+            "SC": 9,
+            "SCA": 3,
+            "ST": null
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 47,
+          "college_name": "Dhanvantri College of Nursing, Ganapathy Puram, No.1., Ranganoor Road, Muniyappan Kovil , Pallakkapalayam(",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 17,
+            "BCM": 2,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 48,
+          "college_name": "Dharan Nursing College,Panamarathupatti to Kammalapatty Road,Salem 636 204.",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 49,
+          "college_name": "Doctor’s College of Nursing, , Koolaiyanviduthy, Thanjavur Main Road, Manaviduthy Post Pudukottai - 622203",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 5,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 50,
+          "college_name": "DR MARIA ASCHHOFF COLLEGE OF NURSING, CHETTUPATTU, TIRUVANNAMALAI",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 51,
+          "college_name": "Dr. Jeyasekaran College of Nursing, 3/269, Charalakarakonam, Gurukulam Road, Asaripallam, ,",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 52,
+          "college_name": "Dr. Kumaraswami Health Centre College of Nursing, Perumalpuram,Kottaram Post, Kanyakumari -629 703.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 53,
+          "college_name": "Dr. MKL Nursing College, S.F. No. 62/2, 63/5, Kirudalapuram, Ponneri, Tiruvallur",
+          "community_vacancies": {
+            "OC": 13,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 54,
+          "college_name": "Dr.G. Sakunthala College of Nursing, Keela Street, Murungapettai, Mutharasanallur Post, Sriangam Taluk Trichy",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 55,
+          "college_name": "DR.KAMAKSHI COLLEGE OF NURSING, PALLIKARANI VILLAGE, TAMBARAM TALUK,",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 56,
+          "college_name": "E.G.S. Pillay College of Nursing, Thethi, Nagore Village, Nagappattinam - 611 002",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 57,
+          "college_name": "E.R.K. College of Nursing, Erumiyampatti Village, Kokkarapatti Post, Pappireddipati Taluk, Dharmapuri",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 58,
+          "college_name": "E.S College of Nursing, 32 B, Trichy Trunk Road, E.S.Nagar, Villupuram – 605 652",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 12,
+            "SC": 9,
+            "SCA": 1,
+            "ST": 2
+          },
+          "total_vacancies": 59
+        },
+        {
+          "serial_no": 59,
+          "college_name": "Ellen College of Nursing, Navakkaraivillage, Madukkarai, (Po), Coimbatore - 641 105.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 8,
+            "BCM": 2,
+            "MBC_DNC": 6,
+            "SC": 4,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 31
+        },
+        {
+          "serial_no": 60,
+          "college_name": "Ennam College of Nursing, Solavamplayam, Kinathukadavu Taluk, Coimbatore",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 4,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 61,
+          "college_name": "Excel Nursing College, Ranganoor Road, Pallakkapalayam Village, , Sankari West Post, Komarapalayam Taluk,",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 15,
+            "BCM": 2,
+            "MBC_DNC": 12,
+            "SC": 9,
+            "SCA": 2,
+            "ST": null
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 62,
+          "college_name": "FIMS College of Nursing, Alagu Nachiyamman Kovil Street, Palathurai, Coimbatore-641105",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 9,
+            "BCM": 2,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 63,
+          "college_name": "G R T College of Nursing, G R T Mahalakshmi Nagar, Chennai–Tirupathi Highway, , Tiruttani – 631 209, Tiruvallur",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 64,
+          "college_name": "GANDHIMATHI COLLEGE OF NURSING, VETTAVALAM ROAD, NALLAN PILLAI PETRAL",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 65,
+          "college_name": "Ganga College of Nursing, No.442, Vattamalaipalayam , Nggo Colony (Post), Coimbatore",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 9,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 59
+        },
+        {
+          "serial_no": 66,
+          "college_name": "Gem Institute of Nursing Education And Research, 4/146 ,Peedampalli, Via-Ondipudur, Coimbatore District",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 67,
+          "college_name": "GK College Of Nursing, No 27, Trichy Dindugal Main Road, Thayanur, Village , Srirangam (TK), Tiruchirappalli,620009",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 68,
+          "college_name": "GLANIS NURSING COLLEGE,  MADURAI -RAJAPALAYAM ROAD, A THOTTIAPATTI,",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 69,
+          "college_name": "Grace College of Nursing, , Padanthalumooudu, Kaliakkavilai, Kanyakumari District – 629 163.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 70,
+          "college_name": "Hindu Mission College of Nursing, , 103, Gst Road,Tambaram (West) , Chennai - 600 045",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 7,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 26
+        },
+        {
+          "serial_no": 71,
+          "college_name": "Hindusthan College of Nursing, , Hindusthan Hospital Building in 5th floor, S.F.No.522/3PT, Udayampalayam",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 5,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 72,
+          "college_name": "Indira College of Nursing 1,Vgr Nagar, Vgr Garden Pandur, – 631 203, Thiruvallur District",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 11,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 2
+          },
+          "total_vacancies": 59
+        },
+        {
+          "serial_no": 73,
+          "college_name": "Indira College of Nursing, Trichy-Chennai Main Road, , Konalai, Manachanallur (Tk), Trichy - 621 132.",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 5,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 74,
+          "college_name": "Indra Ganesan College of Nursing, , K.Kallikudi Village,Manikandan Panchyath Union, Srirangam Taluk,",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 75,
+          "college_name": "Ithaya Jyothi College of Nursing, Caussanelpuram, Munneerpallam Village Konganthanparai P.O.Tirunelveli 627",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 76,
+          "college_name": "J.J Collegeof Nursing, AmmapettaiVillage,PoolangulathupattiPost, Srrirangam",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 9,
+            "BCM": 2,
+            "MBC_DNC": 8,
+            "SC": 5,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 77,
+          "college_name": "Jainee College of Nursing, , Dindigul Theni Main Road, Aathupatti, Veerakkal Post, Dindigul – 624 303",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 9,
+            "BCM": null,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 78,
+          "college_name": "Jeeva College of Nursing, Puliyanjeri Village, Beemandapalli Panchayat, , Veppanapalli Union , Krishnagiri District",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 2
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 79,
+          "college_name": "Jennys College of Nursing, No.2/67, Manigandam Road, Ramjee Nagar, , Tiruchirappalli - 620 009.",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 5,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 80,
+          "college_name": "K M C College of Nursing, No. 91, Navalur Kuttapattu Village, , Dindigul Main Road, Tiruchirapalli - 620 009",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 17,
+            "BCM": 2,
+            "MBC_DNC": 14,
+            "SC": 10,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 81,
+          "college_name": "K.M.C.H. College of Nursing, S.F. No 259 & 267 Kalapatti Village, Coimbatore North Taluk Coimbatore",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 17,
+            "BCM": 2,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 82,
+          "college_name": "K.S.Rangasamy College of Nursing, S.F.No. 278/1B, K.S.R. Kalvi Nagar, Thokkavadi Villege, Tiruchengode Taluk,",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 83,
+          "college_name": "Kailash Nursing College, Salem",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 84,
+          "college_name": "Kalaimahal College of Nursing, Kalahazthinathapuram Main Road, Tharangamabadi Taluk , Mayiladuthurai District",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 85,
+          "college_name": "Kamala College of Nursing, 22/44 Venkatarao Road , Salem 636 001",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 7,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 26
+        },
+        {
+          "serial_no": 86,
+          "college_name": "Kamarajar College of Nursing, Thiruppaninatham Village, Keerapalayam Panchayat and Union, Chidambaram Taluk,",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 87,
+          "college_name": "Karpagam Nursing College, , S.F.No. 770,763 Othakkalmandapamvillage Coimbatore – 641 032.",
+          "community_vacancies": {
+            "OC": 16,
+            "BC": 13,
+            "BCM": 2,
+            "MBC_DNC": 9,
+            "SC": 8,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 50
+        },
+        {
+          "serial_no": 88,
+          "college_name": "Keerai Thamilselvan College of Nursing, Kts Nagar,Sathiyamangalam , Pudukottai District – 622 501.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 89,
+          "college_name": "KG College of Nursing, KG Hospital, No.2, Arts College Road, Coimbatore – 641018.",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 90,
+          "college_name": "Kongunadu College of Nursing, 518-520 Kalikkanaickenpalayam Village, , Theenam",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 91,
+          "college_name": "Kumaran College of Nursing, S. F. No. 415, Kondayampalayam Panchayat & Village, Coimbatore",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 92,
+          "college_name": "London College of Nursing,4-166, West Street, Namachivayapuram, Thottiyam PO, Kallakurichi District 606",
+          "community_vacancies": {
+            "OC": 16,
+            "BC": 14,
+            "BCM": 2,
+            "MBC_DNC": 12,
+            "SC": 8,
+            "SCA": 2,
+            "ST": null
+          },
+          "total_vacancies": 54
+        },
+        {
+          "serial_no": 93,
+          "college_name": "Madha College of Nursing, , Somangalam Road, Kundrathur, Chennai - 600 069.",
+          "community_vacancies": {
+            "OC": 14,
+            "BC": 11,
+            "BCM": 2,
+            "MBC_DNC": 8,
+            "SC": 8,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 45
+        },
+        {
+          "serial_no": 94,
+          "college_name": "Madurai Apollo College of Nursing, Elliyarpathivillage, Maduraisouth Taluk Madurai District. 625 022",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 95,
+          "college_name": "Mahalakshmi College of Nursing, Melpathu Village, Manachanallur Taluyk, Trichy",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": null,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 96,
+          "college_name": "Maharani Nursing College, , 1/74, Nanjiyampalayam, (Tirupur Main Road) Dharapuram - 638 657.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 97,
+          "college_name": "Mahendra College of Nursing, , S.F.No. 189/2 & 4,Minnampalli Village, Valappadi Taluk, Salem - 636 106.",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 5,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 98,
+          "college_name": "Mailam Nursing College, , Mailam Post Tindivanam Taluk, Villupuram Dist. 604304",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 9,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 59
+        },
+        {
+          "serial_no": 99,
+          "college_name": "MAM College of Nursing, Trichy - Chennai Trunk Road, , Siruganur Tiruchirappalli,District.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 100,
+          "college_name": "Mannai Narayanasamy College of Nursing, , Thanjavur -Kumbakonam Highway, , Mathur - Thandan Korai Post",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 101,
+          "college_name": "Maria College of Nursing, Valathuvilai, Thootavaram,Moovattumugam Post , Kanyakumari",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 102,
+          "college_name": "Mariamman Nursing College, Ammapet Village, Srirangam Taluk, Trichy Dist. - 620 009",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 103,
+          "college_name": "Meenakshi College of Nursing, , Kottakudi Melur Taluk, Madurai 625106",
+          "community_vacancies": {
+            "OC": 21,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 12,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 104,
+          "college_name": "MMM College Of Nursing, No. 9, Block No. 11, Kannadasan Salai, Mogappair East, Chennai",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 7,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 25
+        },
+        {
+          "serial_no": 105,
+          "college_name": "Mohamed Sathak A.J. College of Nursing, , No.34, Rajiv,Gandhi Salai (Omr), It Highway, Siruseri,",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 23
+        },
+        {
+          "serial_no": 106,
+          "college_name": "Mother Teresa College of Nursing, , Mettusalai, Illupur, Pudukkottai District 622102",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 107,
+          "college_name": "Mount Zion College of Nursing, , Lena Vilakku, Thirumayam, Taluk Pudukottai District 622 507",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 7,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 23
+        },
+        {
+          "serial_no": 108,
+          "college_name": "MRK College of Nursing & Paramedical Education,Kattumannarkoil,Cuddalore 608 301.",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 9,
+            "SC": 5,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 109,
+          "college_name": "Muthus College of Nursing and Research Centre, Chettipalayam Pirivu, Marapalam, Madukkarai, Coimbatore",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 110,
+          "college_name": "Nandha College of Nursing, Koorapalayam ’Pirivu’, Pitchandampalayam Post Erode 638 052.",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 111,
+          "college_name": "Nehru College of Nursing and Research Institute S.F.No.45/1B at Thirumalayampalayam Village,Coimbatore",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 112,
+          "college_name": "Nehru College of Nursing, , S.F.No.440/2B, Enamkulathur, Trichy-Dindigul Road, Trichy 621 303.",
+          "community_vacancies": {
+            "OC": 13,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 113,
+          "college_name": "Nehru Nursing College , Post Box No.3 Nehru Nagar, Tiruchendur Road, Vallioor 627 117 , Tirunelveli District.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 114,
+          "college_name": "Nightingale Institute of Nursing Education, M.G.R. Nagar, L & T Bye Pass Road Madukkarai Market, Chettpalayam Road",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": null,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 115,
+          "college_name": "NPR College of Nursing & Research Institute, , Uluppagudi,Punnapatti Village Natham Taluk, , Dindugul",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 116,
+          "college_name": "O.P.R. Memorial College of Para Medical Sciences, Neyveli, Main Road, Vadalur – 607 303., Cuddalore District.",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 117,
+          "college_name": "Omayal Achi College of Nursing No. 45, Ambattur Road, Puzhal, Chennai - 600 066.",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 118,
+          "college_name": "Our Lady of Health College of Nursing, V.O.C. Nagar, Trichy Road Thanjavur - 613 007.",
+          "community_vacancies": {
+            "OC": 16,
+            "BC": 13,
+            "BCM": 2,
+            "MBC_DNC": 9,
+            "SC": 8,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 50
+        },
+        {
+          "serial_no": 119,
+          "college_name": "P.P.G. College of Nursing, 9/1, Keeranatham Road, Saravanampatty Coimbatore - 641 035",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 14,
+            "BCM": 2,
+            "MBC_DNC": 13,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 59
+        },
+        {
+          "serial_no": 120,
+          "college_name": "P.S. College of Nursing, Thalakulam, Kanyakumari District - 629 802.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": null,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 121,
+          "college_name": "P.S.G. College of Nursing, Avinashi Road, Peelamedu, Coimbatore-641 004",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 14,
+            "BCM": 2,
+            "MBC_DNC": 13,
+            "SC": 9,
+            "SCA": 2,
+            "ST": null
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 122,
+          "college_name": "P.S.G. Ponnammaal College of Nursing, Coimbatore Road, , Goundempalayam, Kangayam Taluk, Tirupur Dist. - 638 701",
+          "community_vacancies": {
+            "OC": 13,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 123,
+          "college_name": "P.S.V College of Nursing,Balinayanapalli Village,Krishnagiri - 635 108.",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 14,
+            "BCM": 2,
+            "MBC_DNC": 12,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 124,
+          "college_name": "Paavai College of Nursing And Research, S.F.446/1(Part) & 437/2(Part), Paavai, Vidhya Nagar, R.Puliampatty,",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 125,
+          "college_name": "Pachamuthu College of Nursing, 178/3a Muthupatti, Hale Dharmapuri Post Krishnagiri Main Raod, Dhamapuri Dist",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 10,
+            "BCM": 2,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 126,
+          "college_name": "Padmashri Dr.Sivanthi Aditanar College of Nursing 23a/5, Govindammal Colony, Tiruchendur – 628 215,",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 5,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 127,
+          "college_name": "Padmasree College of Nursing, Mariyamman Kovil Street, No.84 Keelottivakkam Village, Walajabad, Kancheepuram",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 4,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 128,
+          "college_name": "Padmavathi College of Nursing, , Post Box No:15 Krishnagiri Main Road, Periyanahalli, Dharmapuri - 635 205.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 129,
+          "college_name": "Panimalar College of Nursing, Varadharajapuram, Poonamallee Chennai 600123",
+          "community_vacancies": {
+            "OC": 14,
+            "BC": 11,
+            "BCM": 2,
+            "MBC_DNC": 9,
+            "SC": 7,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 45
+        },
+        {
+          "serial_no": 130,
+          "college_name": "Parimala College of NursingS.F.No.8/2B,Innammaniyachi Panchayat, Kovilpatti,Tuticorin District-628502",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 131,
+          "college_name": "Pauls College of Nursing, , Pauls Nagar Vanur Taluk, Villupuram District - 605 109.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 132,
+          "college_name": "PGP. College of Nursing & Research, , NH-7, Karur Main Road, Namakkal District – 637 207",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 133,
+          "college_name": "PKB College of Nursing, 1 Basheer Campus, Perambai Road, Perambai Vanur Taluk, Villupuram Dist 605 110",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 4,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 134,
+          "college_name": "Ponjesly college of Nursing Erachakulam Road, Parvathipuram Nagercoil, Kaniyakumari",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 135,
+          "college_name": "Pranav College of Nursing, Enathi Village, Sivagangai",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 7,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 26
+        },
+        {
+          "serial_no": 136,
+          "college_name": "Preethi College of Nursing, Uthangudi Village, Madurai",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 137,
+          "college_name": "PSN College of Nursing Melathediyoor, Tirunelveli - 627 452",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 138,
+          "college_name": "PSP Nursing College, , Kanchipuram District - 631604",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 12,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 59
+        },
+        {
+          "serial_no": 139,
+          "college_name": "R.V.S. College of Nursing, , Sulur, 242 B, Trichy Road, Sulur,Coimbatore 641 402.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 140,
+          "college_name": "Rajalakshmi College of Nursing, , Rajalakshmi Nagar ,Sri Perumbudur Taluk, Thandalam , Kancheepuram - 602 105.",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 141,
+          "college_name": "Rangapoopathi Nursing College, SF No. 30/3A1, 31/3A (pt), 31/4C1, Kilyanur (West) Village, Vanur Taluk, Villupuram",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 142,
+          "college_name": "Rass Academy College of Nursing, Pappan Valasai Pirivu, Poovanthi - 630 611. Sivagangai, District",
+          "community_vacancies": {
+            "OC": 19,
+            "BC": 16,
+            "BCM": 2,
+            "MBC_DNC": 12,
+            "SC": 8,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 60
+        },
+        {
+          "serial_no": 143,
+          "college_name": "Rathinaam College of Nursing, S F No 451/6A Tuticorin Bye Pass Main Road, , Chettikurichi Panchayat, Aruppukottai ,",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 144,
+          "college_name": "Revathi College of Nursing, 2/718- 2/718-4, Pookattupalayam, Velayuthampalayam Post, Avinashi Taluk,",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 11,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 145,
+          "college_name": "Royal Care Institute of Nursing, L&T By Pass, 1/,520, Royal Care Super Speciality Hospital Ltd., Neelambur, Coimbatore",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 11,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 146,
+          "college_name": "Royal College of Nursing, , Navakkarai P.O, Madukkarai, Coimbatore – 641 105.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 147,
+          "college_name": "RVS College of Nursing, , Kanampalayam, Kumarankottam, Campus, Trichy Road, Kannampalayam , Coimbatore District",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 148,
+          "college_name": "S.K.S. College of Nursing, S.F.No. 31, Neikkarpatty Village, Panamarathupatty, Panchayat Union, Salem District - 636 010",
+          "community_vacancies": {
+            "OC": 13,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 149,
+          "college_name": "Sacred Heart College of Nursing, 1006, Karaikal Road, Muthupillai Mandapam, , Sakkottai –612 401., Kumbakonam",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 25
+        },
+        {
+          "serial_no": 150,
+          "college_name": "Sacred Heart College of Nursing, Pudhupatty Village,A. , Vellodu Dindigul District. 624 307",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 151,
+          "college_name": "Sacred Heart Nursing College, Ultra Trust, 4/235, CollegeRoad, Thasildar Nagar, Madurai – 625 020.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 152,
+          "college_name": "SAI INSTITUTE OF NURSIGN EDUCATION, SURVEY NO:394/1,B2, VELANTHAVALAM ROAD,",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 153,
+          "college_name": "Sai Sakthi College of Nursing, S.F. No.979, Thiruvalluvar Salai, Magesh Puram, Oddanchatram, Dindigul District - 624",
+          "community_vacancies": {
+            "OC": 13,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 154,
+          "college_name": "Sakthi College of Nursing, , Achimangalam, Rayanur, Extension Thanthonimalai (P.O.), Karur - 639 005.",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 155,
+          "college_name": "Sakthi College of Nursing, , Sakthi Nagar, Palakkanuthur, Dindigul Palani Main Road, Oddanchatram – 624 619.",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 156,
+          "college_name": "Sandhya College of Nursing, Walaja Taluk, Ranipet District -632 517",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 157,
+          "college_name": "Sankara College of Nursing (Women), , No. 14, Ulagalandha Perumal Koil, Sannadhi Street, Near Sri Kanchi Kamakshi",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 158,
+          "college_name": "Sara Nursing College, 6, Palani Main Road, Dharapuram, 638 673 Tirupur District.",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 23
+        },
+        {
+          "serial_no": 159,
+          "college_name": "Sardar Rajas College of Nursing , Thirurajapuram,Kavalkinaru Junction Kavalkinaru Post, ,",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 160,
+          "college_name": "Sasurie College of Nursing Vijayamangalam, Tiruppur DT - 638056.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 161,
+          "college_name": "SCAD COLLEGE OF NURSING,  TIRUNELVELI- KANYAKUMARI NATIONAL HIHG WAY, PONNAKUDI",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 162,
+          "college_name": "Scudder College of Nursing, Scudder Memorial Hospital, Ranipet 632 401, Ranipet District",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 25
+        },
+        {
+          "serial_no": 163,
+          "college_name": "Sengunthar College of Nursing, Mandagapalayam Village, Tiruchengode Taluk, Namakkal District - 637 205",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 164,
+          "college_name": "Servite College of Nursing, Manikandam Post, Edamalaipatti Puthur Via South Poganur Road, Nagamangalam",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 25
+        },
+        {
+          "serial_no": 165,
+          "college_name": "Shanmuga College of Nursing, , Shanmuga Institute of Para, Medical Sciences, 24 Saradha College Road, Salem - 636",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 166,
+          "college_name": "Shenbagha College of Nursing, , Mettu Street, Mathiravedu, Chennai - 600 077.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 167,
+          "college_name": "Shivparvathi Mandradiar Institute of Health Sciences, Kangeyam Main Road, , Palayakottai, Nathakadaiyur, ,",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 168,
+          "college_name": "Shree Venkateshwara College of Nursing, Othkuthirai,K.Mettupalayam (P.O) , Gobichettipalayam-",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 11,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 169,
+          "college_name": "Shri Bharani College of Nursing, Near Esi Hospital Quarters, Old Tharamangalam Main Road , Majra Kollappatty, Salem -",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 170,
+          "college_name": "Shrinidhi College of Health Sciences and Research, Pottapalayam, D.Karisalkulam Road, Sivagangai -630612",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 32
+        },
+        {
+          "serial_no": 171,
+          "college_name": "Sir Issac Newton College of Nursing, , Pappakoil, Anthanapettai (Po) Nagapattinam 611102",
+          "community_vacancies": {
+            "OC": 28,
+            "BC": 24,
+            "BCM": 3,
+            "MBC_DNC": 18,
+            "SC": 14,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 90
+        },
+        {
+          "serial_no": 172,
+          "college_name": "SLNC COLLEGE OF NURSING, PAPPINAICKANAHALLI VILLAGE, SELLIAMPATTI",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 173,
+          "college_name": "SNS College of Nursing, SNS Kalvi Nagar, Sathy Main Road, Saravanampatti Post, Coimbatore – 641 035",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 174,
+          "college_name": "Solai College of Nursing, T.Chettiapatti Village, Usilampatti Union, Madurai -625 532",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 175,
+          "college_name": "SPC Institute of Nursing Education And Research, , S.F. Nos.79/1 - 80/10-D, Achankuttapatti P.O., Salem 636 122.",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 17,
+            "BCM": 2,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 176,
+          "college_name": "Sree Abirami College of Nursing, MachegoundanpalayamRoad, Eachanari (Po) , Seerapalayam",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 11,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 177,
+          "college_name": "Sree Mookambika College of Nursing, V.P.M. Hosital Complex, Padanilam , Kulasekaram - 629 161 K K District",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 25
+        },
+        {
+          "serial_no": 178,
+          "college_name": "Sresakthimayeil Institute of Nursing & Research, Natarajapuram,NH–47, Komarapalayam, Namakkal - 638",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 27
+        },
+        {
+          "serial_no": 179,
+          "college_name": "Sri Amman College of Nursing, Srirangam, Trichy",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 180,
+          "college_name": "Sri Aurobindo College of Nursing, , TNPL Road, Punnamchatram , Karur - 639 136.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 181,
+          "college_name": "Sri Balaji College of Nursing, S.No.309/5, Knowledge Temple Campus, Shri Ramachandra Nagar Cherankoilpathu",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 182,
+          "college_name": "Sri Devi College of Nursing, , Krishnapuram, Ponneri - 601, 204. Thiruvallur District.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 183,
+          "college_name": "Sri Gokulam College of Nursing, 3/836,Periyakalam , Neikarapatty Salem - 636 010.",
+          "community_vacancies": {
+            "OC": 19,
+            "BC": 14,
+            "BCM": 2,
+            "MBC_DNC": 11,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 184,
+          "college_name": "Sri K.Ramachandran Naidu College of Nursing, K.R. Naidu Nagar, Post Box. No.1 Paruvakudi Village, Karivalam (Via)",
+          "community_vacancies": {
+            "OC": 21,
+            "BC": 17,
+            "BCM": 2,
+            "MBC_DNC": 12,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 185,
+          "college_name": "Sri Krishna Institute of Nursing Education And Research, Kangeyanur. Pannapatti Village & Po, Omalur Tk,Salem",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 186,
+          "college_name": "Sri Lakshmi College of Nursing, , Thudiyalur Village, Coimbatore - 641 034",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 187,
+          "college_name": "Sri Narayani College of Nursing, , Sripuram, Thirumalikodi, Vellore - 632 055.",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 15,
+            "BCM": 2,
+            "MBC_DNC": 10,
+            "SC": 8,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 188,
+          "college_name": "Sri Ramakrishna College of Nursing, Kulasekharam, Kanyakumari - 629 161.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 189,
+          "college_name": "Sri Rangapoopathi College of Nursing, Alampoondivillage, Gingee Taluk ,Vilupuram -604151",
+          "community_vacancies": {
+            "OC": 19,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 11,
+            "SC": 8,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 190,
+          "college_name": "Sri Rengeswarar College of Nursing, Pottreddipatti, Namakkal",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 191,
+          "college_name": "Sri Sai Ranganathan Nursing College, REC Kalvi Nagar, Viraliyur Post, Thondamuthur via, Coimbaotre-641109",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 9,
+            "BCM": 2,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 192,
+          "college_name": "Sri Sai Sindhu College of Nursing, Gobi-Tiruppur Main Road, Kolappalur, Gobichettipalayam, Erode - 638456",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 193,
+          "college_name": "Sri Santhoshi College of Nursing, Pyambade, Madhuranthakam Taluk,Chengalpattu District.",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 194,
+          "college_name": "Sri Shanmugha College of Nursing For Women, PullipalayamMorur(Post) Sankari (Tk), Salem Dist. 637 304",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 195,
+          "college_name": "Sri Vijay Vidhyalaya College of Nursing and Research, Madepalli Village, Kandikuppam Panchyat, Bargur Panchayat",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 196,
+          "college_name": "Sri Vijay Vidyalaya College of Nursing (For Women Only), D.N.C. Compound, Gandhi Nagar , Dharmapuri - 636 701.",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 5,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 197,
+          "college_name": "Srinivasan College of Nursing, Siruvachur, Perambalur - 621 113.",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 198,
+          "college_name": "Srinivasan Institute of Nursing, Samayapuram, Trichy",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 199,
+          "college_name": "Srinivasan Nursing College, Aranarai South Village, Thuraiyur Road, Perambalur - 621 212.",
+          "community_vacancies": {
+            "OC": 19,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 11,
+            "SC": 8,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 200,
+          "college_name": "SRM Trichy College of Nursing , Irungalur Village & Post, Manachannallur Taluk, Tiruchirappalli – 621 105.",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 201,
+          "college_name": "Srri Paspo College of Nursing, , Sri Paspo Nagar, A Jettihalli, Post Behind Collectors Bungalow , Dharmapuri - 636 701.",
+          "community_vacancies": {
+            "OC": 14,
+            "BC": 11,
+            "BCM": 2,
+            "MBC_DNC": 8,
+            "SC": 8,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 45
+        },
+        {
+          "serial_no": 202,
+          "college_name": "SSM COLLEGE OF NURSING,  JAMBAI, BHAVANI TALUK, ERODE -638312",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 203,
+          "college_name": "ST JOHN’S COLLEGE OF NURSING, VEERAVANALLUR, TIRUNELVELI -627426",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 204,
+          "college_name": "ST JUDE’S NURSING COLLEGE, 16-184-1, ANNAI NAGAR, THOLAYAVATTAM, KANYAKUMARI - 629 157",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 205,
+          "college_name": "St. Ann’s College of Nursing, Sacred Heart Hospital, Tuticorin - 628 002.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 206,
+          "college_name": "St. Bonnie White College of Nursing, , Thathanur (via), Paruthikadu, Salem - 636 122.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 207,
+          "college_name": "St. Isabels College of Nursing, , 49, Oliver Road, Mylapore, Chennai - 600 004.",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 7,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 26
+        },
+        {
+          "serial_no": 208,
+          "college_name": "St. Mary`s institute of Nursing, Kadayanallur Taluk, Tenkasi District-627855",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 209,
+          "college_name": "St. Xavier College of Nursing , Needamangalam Main Road, Sakkottai (PO) – 612 401., Kumbakonam (TK), Thanjavur",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 210,
+          "college_name": "St.Antony’s College of Nursing ,Enayam ,kanyakumari District.",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 211,
+          "college_name": "St.John’s College of Nursing, Tolgate, NH 234, Vellore -Arni HighwayDharmavaram Road, , Nelvoy, Pennathur, Vellore",
+          "community_vacancies": {
+            "OC": 13,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 212,
+          "college_name": "St.Mariam College of Nursing, , Tenkasi -Tirunelveli Main, RoadPuthur Village, Tirunelveli Dist 627851",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 5,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 213,
+          "college_name": "St.Xavier Catholic College of Nursing, Chunkankadai,Aloor, Post,Nagercoil – 629 003, Kanyakumari District.",
+          "community_vacancies": {
+            "OC": 15,
+            "BC": 12,
+            "BCM": 2,
+            "MBC_DNC": 7,
+            "SC": 7,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 45
+        },
+        {
+          "serial_no": 214,
+          "college_name": "Suran College of Nursing, , Mottamalai, Srivilliputtur Taluk, Virudhumagar.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 215,
+          "college_name": "Tagore College of Nursing, S.F. Nos.17/3, 23/5, Deviyakurichi Village and Panchayat, Thalaivasan Taluk,",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 216,
+          "college_name": "Tagore College of Nursing, Tagore Medical College & Hospital (Campus), Rathinamangalam Melakkottaiyur Post",
+          "community_vacancies": {
+            "OC": 19,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 10,
+            "SC": 8,
+            "SCA": 2,
+            "ST": 2
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 217,
+          "college_name": "Texcity College of Nursing, Texcity Campus, Podanur Main Road , Coimbatore - 641023.",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 22
+        },
+        {
+          "serial_no": 218,
+          "college_name": "Tharamangalam Sengunthar College of Nursing, Omalur Main Road, Tharamangalam - Post, Salem District - 636 502",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 219,
+          "college_name": "Thasiah College of Nursing, , Marthandam, Vellivilagam, Viricode Post - 629 165., Kanyakumari District.",
+          "community_vacancies": {
+            "OC": 13,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 220,
+          "college_name": "The Kaavery Nursing College, M Kalipatti (PO) Mecheri 636 453 , Mettur Taluk Salem District",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": null,
+            "MBC_DNC": 8,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 221,
+          "college_name": "The Salvation Army Catherine Booth College of Nursing, , Catherine Booth Hospital Campus, , Nagercoil, K.K. Dist -",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 8,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 222,
+          "college_name": "Thiravium College of Nursing, Mountjeursalem’, Periyakulam Road Thamaraikulam Post, Kailasapatti , Theni -",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 5,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 223,
+          "college_name": "United College of Nursing, , Gudalur Town Panchayat, Periyanaickenpalayam, Coimbatore – 641020.",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 4,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 224,
+          "college_name": "V.V. Vanniaperumal Nursing College For Women, 369/2,Chatrareddiapattivillage, Madurai Road, Virudhunagar.",
+          "community_vacancies": {
+            "OC": 10,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 5,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 33
+        },
+        {
+          "serial_no": 225,
+          "college_name": "Velammal College of Nursing, , Velammal Village, Madurai-Tuticorin, Ring Road, Anuppanadi, Madurai – 625",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 226,
+          "college_name": "Vellalar College of Nursing, , Maruthi Nagar, Thindal Erode -638012",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 227,
+          "college_name": "VELLORE NURSING COLLEGE, PILLAIYAR KUPPAM, PERUMUGAI, VELLORE -632009",
+          "community_vacancies": {
+            "OC": 19,
+            "BC": 14,
+            "BCM": 3,
+            "MBC_DNC": 11,
+            "SC": 8,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 58
+        },
+        {
+          "serial_no": 228,
+          "college_name": "Venkateswara Nursing College, OMR Road, Thalambur, 603103 Kancheepuram District,",
+          "community_vacancies": {
+            "OC": 11,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 7,
+            "SC": 4,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 229,
+          "college_name": "VHS-M.A. Chidambaram College of Nursing, V.H.S.Campus, Ttti - Post, Taramani, Chennai - 600 113.",
+          "community_vacancies": {
+            "OC": 13,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 230,
+          "college_name": "Vignesh Nursing College, 131,Manlurpet Road, Kizhanaikarai Tiruvannamalai - 606 603.",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 10,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 4,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 35
+        },
+        {
+          "serial_no": 231,
+          "college_name": "Vijaya College of Nursing, No 323 NSK Salai, Vijaya Health Centre, Vadapalani, Chennai 600 026",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 232,
+          "college_name": "Vikram College of Nursing , 3/424, Sivagangai Main Road, , Ring Road Junction, Madurai - 20",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 11,
+            "BCM": 1,
+            "MBC_DNC": 8,
+            "SC": 6,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 233,
+          "college_name": "Vivekananda Global College of Nursing, Thenkarai Village, Tirupattur Taluk, Sivagangai -630207",
+          "community_vacancies": {
+            "OC": 12,
+            "BC": 10,
+            "BCM": 2,
+            "MBC_DNC": 8,
+            "SC": 5,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 39
+        },
+        {
+          "serial_no": 234,
+          "college_name": "Vivekananda Nursing College For Women, , Nh-47, KovaiSalem Express High Way , Veerachipalayam - 637 303.",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 2
+          },
+          "total_vacancies": 65
+        },
+        {
+          "serial_no": 235,
+          "college_name": "Vivekanandha College of Nursing, Elayampalayam, Tiruchengode, Namakkal - 637 205.",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 13,
+            "SC": 9,
+            "SCA": 3,
+            "ST": 1
+          },
+          "total_vacancies": 65
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 2999,
+          "BC": 2563,
+          "BCM": 338,
+          "MBC_DNC": 1934,
+          "SC": 1462,
+          "SCA": 280,
+          "ST": 96
+        },
+        "total_vacancies": 9672
+      },
+      "original_section_id": 32,
+      "institution_type": "Self-Financing / Private Affiliated Colleges",
+      "gender_category": "Female"
+    }
+  ]
+}

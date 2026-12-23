@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+*.log
+scratch/
+chroma_db/
+chroma_db_production_v2/

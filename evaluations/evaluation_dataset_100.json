@@ -1,0 +1,1494 @@
+[
+  {
+    "id": "Q001",
+    "category": "UG Admission & Eligibility",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the minimum age requirement for admission into B.Sc Nursing in Tamil Nadu?",
+    "expected_source_file": "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "minimum age",
+      "17 years",
+      "31st December"
+    ],
+    "ground_truth": "The candidate should have completed 17 years of age as of 31st December of the year of admission."
+  },
+  {
+    "id": "Q002",
+    "category": "UG Admission & Eligibility",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What are the subject requirements in Higher Secondary (+2) for B.Sc Nursing admission in Tamil Nadu?",
+    "expected_source_file": "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "English",
+      "core subjects"
+    ],
+    "ground_truth": "Candidates must have passed 10+2 with Physics, Chemistry, Biology (or Botany & Zoology) and English individually."
+  },
+  {
+    "id": "Q003",
+    "category": "UG Admission & Eligibility",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the minimum aggregate percentage required in PCB for OC candidates applying for B.Sc Nursing?",
+    "expected_source_file": "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "OC",
+      "45%",
+      "aggregate marks",
+      "Physics, Chemistry and Biology"
+    ],
+    "ground_truth": "Candidates belonging to OC must have obtained a minimum of 45% aggregate marks in Physics, Chemistry, and Biology."
+  },
+  {
+    "id": "Q004",
+    "category": "UG Admission & Eligibility",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the relaxation in qualifying marks for SC, ST, and SCA candidates in B.Sc Nursing admission?",
+    "expected_source_file": "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "relaxation",
+      "40%",
+      "SC",
+      "ST",
+      "SCA",
+      "aggregate"
+    ],
+    "ground_truth": "Candidates belonging to BC, BCM, MBC/DNC, SC, SCA, and ST categories require a minimum of 40% aggregate marks in PCB."
+  },
+  {
+    "id": "Q005",
+    "category": "UG Admission & Eligibility",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the course duration of the Diploma in General Nursing and Midwifery (DGNM) in Tamil Nadu?",
+    "expected_source_file": "TN_DGNM_2026_27_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "DGNM",
+      "duration",
+      "3 years",
+      "internship"
+    ],
+    "ground_truth": "The DGNM course duration is 3 years including clinical practice and internship."
+  },
+  {
+    "id": "Q006",
+    "category": "UG Admission & Eligibility",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "தமிழ்நாட்டில் பி.எஸ்சி நர்சிங் சேர குறைந்தபட்ச வயது என்ன?",
+    "expected_source_file": "BSc_Nursing_Tamil_Nadu_2026-27_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "age limit",
+      "17 years",
+      "வயது"
+    ],
+    "ground_truth": "விண்ணப்பதாரர் சேர்க்கை ஆண்டின் டிசம்பர் 31-ஆம் தேதியன்று 17 வயது பூர்த்தியடைந்திருக்க வேண்டும்."
+  },
+  {
+    "id": "Q007",
+    "category": "UG Admission & Eligibility",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "Are candidates from vocational nursing streams eligible for B.Sc Nursing under INC regulations?",
+    "expected_source_file": "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "vocational stream",
+      "eligibility",
+      "ANM",
+      "State Nursing Council"
+    ],
+    "ground_truth": "Candidates who have passed 10+2 with vocational stream in healthcare or ANM from an INC-recognized school with qualifying marks are eligible."
+  },
+  {
+    "id": "Q008",
+    "category": "UG Admission & Eligibility",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the maximum age limit for general candidates seeking DGNM admission in Tamil Nadu government schools?",
+    "expected_source_file": "TN_DGNM_2026_27_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "maximum age",
+      "DGNM",
+      "35 years",
+      "30 years"
+    ],
+    "ground_truth": "The maximum age limit is 35 years as of 31st December of the admission year (with relaxations for SC/ST/SCA)."
+  },
+  {
+    "id": "Q009",
+    "category": "UG Admission & Eligibility",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the duration of the Post Basic B.Sc Nursing degree programme for registered diploma nurses?",
+    "expected_source_file": "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "Post Basic B.Sc",
+      "duration",
+      "2 years"
+    ],
+    "ground_truth": "Post Basic B.Sc Nursing is a 2-year undergraduate degree programme."
+  },
+  {
+    "id": "Q010",
+    "category": "UG Admission & Eligibility",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "Is registration with a State Nursing and Midwives Council mandatory to apply for Post Basic B.Sc Nursing?",
+    "expected_source_file": "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "RN",
+      "RM",
+      "State Nursing Council",
+      "registration required",
+      "mandatory"
+    ],
+    "ground_truth": "Yes, candidates must be registered Nurses and registered Midwives (RN/RM) with their respective State Nursing and Midwives Council."
+  },
+  {
+    "id": "Q011",
+    "category": "UG Admission & Eligibility",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "டி.ஜி.என்.எம் (DGNM) டிப்ளமோ நர்சிங் படிப்பின் கால அளவு எவ்வளவு?",
+    "expected_source_file": "TN_DGNM_2026_27_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "3 years",
+      "DGNM",
+      "கால அளவு"
+    ],
+    "ground_truth": "டி.ஜி.என்.எம் (DGNM) படிப்பின் கால அளவு 3 ஆண்டுகள் ஆகும்."
+  },
+  {
+    "id": "Q012",
+    "category": "UG Admission & Eligibility",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the minimum attendance percentage required in theory and clinicals to appear for B.Sc Nursing university exams?",
+    "expected_source_file": "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "attendance",
+      "80%",
+      "theory",
+      "100%",
+      "clinical"
+    ],
+    "ground_truth": "Candidates must have 80% attendance in theory and 100% attendance in clinical training prior to appearing for the examination."
+  },
+  {
+    "id": "Q013",
+    "category": "UG Admission & Eligibility",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the minimum pass percentage in internal assessment and university exams for B.Sc Nursing subjects?",
+    "expected_source_file": "BSc_Nursing_Regulation_2023_24_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "pass percentage",
+      "50%",
+      "internal assessment",
+      "university examination"
+    ],
+    "ground_truth": "A candidate must secure a minimum of 50% in theory and practical separately to pass."
+  },
+  {
+    "id": "Q014",
+    "category": "UG Admission & Eligibility",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "Are male candidates eligible to apply for Government B.Sc Nursing seats in Tamil Nadu?",
+    "expected_source_file": "BSC_NURSING_R1_VACANCY.json",
+    "expected_passage_keywords": [
+      "B.SC., NURSING (MALE)",
+      "Government Colleges",
+      "male candidates"
+    ],
+    "ground_truth": "Yes, male candidates are eligible for designated B.Sc Nursing (Male) seats in Government Medical Colleges and self-financing institutions."
+  },
+  {
+    "id": "Q015",
+    "category": "UG Admission & Eligibility",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "போஸ்ட் பேசிக் பி.எஸ்சி நர்சிங் சேர டி.என்.என்.எம்.சி (TNNMC) பதிவு கட்டாயமா?",
+    "expected_source_file": "Post_Basic_BSc_Nursing_Tamil_Nadu_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "registration",
+      "TNNMC",
+      "பதிவு",
+      "mandatory"
+    ],
+    "ground_truth": "ஆம், நர்ஸ் மற்றும் மிட்வைஃப் (RN/RM) ஆக மாநில செவிலியர் கவுன்சிலில் பதிவு செய்திருக்க வேண்டும்."
+  },
+  {
+    "id": "Q016",
+    "category": "PG & Specialty Admissions",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the minimum clinical experience required after B.Sc Nursing to apply for M.Sc Nursing?",
+    "expected_source_file": "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "experience",
+      "one year",
+      "1 year",
+      "after B.Sc Nursing",
+      "registration"
+    ],
+    "ground_truth": "Minimum 1 year of work experience prior to or after Post Basic B.Sc Nursing or after B.Sc Nursing."
+  },
+  {
+    "id": "Q017",
+    "category": "PG & Specialty Admissions",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the minimum percentage required in B.Sc Nursing for M.Sc Nursing admission in Tamil Nadu?",
+    "expected_source_file": "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "55%",
+      "aggregate marks",
+      "B.Sc Nursing",
+      "M.Sc Nursing eligibility"
+    ],
+    "ground_truth": "Candidates must have passed B.Sc Nursing or Post Basic B.Sc Nursing with a minimum of 55% aggregate marks (50% for SC/ST)."
+  },
+  {
+    "id": "Q018",
+    "category": "PG & Specialty Admissions",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What are the major M.Sc Nursing specializations offered under Tamil Nadu Dr. M.G.R. Medical University?",
+    "expected_source_file": "higher_study.json",
+    "expected_passage_keywords": [
+      "Medical Surgical",
+      "Paediatric",
+      "Obstetrics and Gynaecological",
+      "Community Health",
+      "Psychiatric"
+    ],
+    "ground_truth": "Specializations include Medical Surgical Nursing, Child Health (Paediatric) Nursing, Obstetrics & Gynaecological Nursing, Community Health Nursing, and Mental Health (Psychiatric) Nursing."
+  },
+  {
+    "id": "Q019",
+    "category": "PG & Specialty Admissions",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the Nurse Practitioner in Critical Care (NPCC) programme duration in India?",
+    "expected_source_file": "NP_Critical_Care_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "NPCC",
+      "duration",
+      "2 years",
+      "residency"
+    ],
+    "ground_truth": "NPCC is a 2-year full-time postgraduate residency master's degree programme."
+  },
+  {
+    "id": "Q020",
+    "category": "PG & Specialty Admissions",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the clinical experience requirement to be eligible for NP Critical Care (NPCC)?",
+    "expected_source_file": "NP_Critical_Care_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "clinical experience",
+      "one year",
+      "critical care setting",
+      "ICU"
+    ],
+    "ground_truth": "Candidates must possess minimum 1 year of clinical experience, preferably in any critical care unit."
+  },
+  {
+    "id": "Q021",
+    "category": "PG & Specialty Admissions",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "எம்.எஸ்சி நர்சிங் சேர பி.எஸ்சி நர்சிங் முடித்து எவ்வளவு காலம் பணி அனுபவம் தேவை?",
+    "expected_source_file": "TN_MSc_Nursing_2026_27_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "1 year",
+      "experience",
+      "அனுபவம்",
+      "M.Sc Nursing"
+    ],
+    "ground_truth": "பி.எஸ்சி நர்சிங் முடித்து மாநில கவுன்சிலில் பதிவு செய்த பிறகு குறைந்தபட்சம் 1 ஆண்டு பணி அனுபவம் தேவை."
+  },
+  {
+    "id": "Q022",
+    "category": "PG & Specialty Admissions",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What are the eligibility criteria for Post Basic Diploma in Nursing courses in Tamil Nadu?",
+    "expected_source_file": "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "Post Basic Diploma",
+      "GNM",
+      "B.Sc Nursing",
+      "registered nurse"
+    ],
+    "ground_truth": "Candidates must be registered nurses and midwives with GNM diploma or B.Sc Nursing degree."
+  },
+  {
+    "id": "Q023",
+    "category": "PG & Specialty Admissions",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the duration of Post Basic Diploma in Nursing specialty courses?",
+    "expected_source_file": "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "duration",
+      "one year",
+      "1 year",
+      "post basic diploma"
+    ],
+    "ground_truth": "The duration of Post Basic Diploma in Nursing is 1 year full-time."
+  },
+  {
+    "id": "Q024",
+    "category": "PG & Specialty Admissions",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "Can a candidate who completed Post Basic B.Sc Nursing apply for M.Sc Nursing without 1 year experience after PB B.Sc if they had experience prior to PB B.Sc?",
+    "expected_source_file": "TN_MSc_Nursing_Regulation_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "prior to",
+      "Post Basic B.Sc",
+      "one year clinical experience"
+    ],
+    "ground_truth": "Yes, INC allows 1 year work experience either prior to or after Post Basic B.Sc Nursing."
+  },
+  {
+    "id": "Q025",
+    "category": "PG & Specialty Admissions",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the National Consortium for Ph.D. in Nursing, and which university awards the degree?",
+    "expected_source_file": "higher_study.json",
+    "expected_passage_keywords": [
+      "National Consortium",
+      "INC",
+      "RGUHS",
+      "Ph.D. in Nursing"
+    ],
+    "ground_truth": "The National Consortium was established by INC in collaboration with Rajiv Gandhi University of Health Sciences (RGUHS) to promote doctoral nursing research."
+  },
+  {
+    "id": "Q026",
+    "category": "PG & Specialty Admissions",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "நர்ஸ் பிராக்டீஷனர் இன் கிரிட்டிகல் கேர் (NPCC) படிப்பின் கால அளவு என்ன?",
+    "expected_source_file": "NP_Critical_Care_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "NPCC",
+      "2 years",
+      "கால அளவு",
+      "residency"
+    ],
+    "ground_truth": "NPCC படிப்பின் கால அளவு 2 ஆண்டுகள் ரெசிடென்சி மாஸ்டர்ஸ் பட்டம் ஆகும்."
+  },
+  {
+    "id": "Q027",
+    "category": "PG & Specialty Admissions",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the maximum bed capacity required for hospitals offering the NPCC residency training?",
+    "expected_source_file": "NP_Critical_Care_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "bed strength",
+      "hospital",
+      "parent hospital",
+      "500 bedded"
+    ],
+    "ground_truth": "Parent hospitals offering NPCC residency must have at least 500 beds or multi-specialty tertiary care facilities with adequate ICU beds."
+  },
+  {
+    "id": "Q028",
+    "category": "College Vacancies",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "How many Government Medical Colleges offered B.Sc Nursing (Male) in Round 1?",
+    "expected_source_file": "BSC_NURSING_R1_VACANCY.json",
+    "expected_passage_keywords": [
+      "B.SC., NURSING (MALE)",
+      "Government Colleges",
+      "6 colleges"
+    ],
+    "ground_truth": "6 Government Medical Colleges offered B.Sc Nursing (Male) in Round 1."
+  },
+  {
+    "id": "Q029",
+    "category": "College Vacancies",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What were the total B.Sc Nursing vacant seats for male candidates across all government colleges in Round 1?",
+    "expected_source_file": "BSC_NURSING_R1_VACANCY.json",
+    "expected_passage_keywords": [
+      "51",
+      "Total Vacancies",
+      "B.SC., NURSING (MALE)"
+    ],
+    "ground_truth": "There were 51 vacant seats for B.Sc Nursing (Male) in Round 1 across the 6 government medical colleges."
+  },
+  {
+    "id": "Q030",
+    "category": "College Vacancies",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "How many total B.Sc Nursing vacant seats were available for female candidates across government colleges in Round 1?",
+    "expected_source_file": "BSC_NURSING_R1_VACANCY.json",
+    "expected_passage_keywords": [
+      "459",
+      "B.SC., NURSING (FEMALE)",
+      "Total Vacancies"
+    ],
+    "ground_truth": "There were 459 vacant seats for B.Sc Nursing (Female) in Round 1 across government colleges."
+  },
+  {
+    "id": "Q031",
+    "category": "College Vacancies",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What was the total vacancy for B.Sc Nursing (Female) in Madras Medical College during Round 1?",
+    "expected_source_file": "BSC_NURSING_R1_VACANCY.json",
+    "expected_passage_keywords": [
+      "MADRAS MEDICAL COLLEGE, CHENNAI",
+      "90",
+      "Total Vacancies: 90",
+      "FEMALE"
+    ],
+    "ground_truth": "Madras Medical College had 90 vacant seats for B.Sc Nursing (Female) in Round 1."
+  },
+  {
+    "id": "Q032",
+    "category": "College Vacancies",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What was the total vacancy for B.Sc Nursing (Male) in Madras Medical College during Round 1?",
+    "expected_source_file": "BSC_NURSING_R1_VACANCY.json",
+    "expected_passage_keywords": [
+      "MADRAS MEDICAL COLLEGE, CHENNAI",
+      "10",
+      "Total Vacancies: 10",
+      "MALE"
+    ],
+    "ground_truth": "Madras Medical College had 10 vacant seats for B.Sc Nursing (Male) in Round 1."
+  },
+  {
+    "id": "Q033",
+    "category": "College Vacancies",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "How many B.Sc Nursing seats remained vacant for male candidates in Government Medical Colleges in Round 2?",
+    "expected_source_file": "BSC_NURSING_R2_VACANCY.json",
+    "expected_passage_keywords": [
+      "12",
+      "B.SC., NURSING (MALE)",
+      "Government Colleges"
+    ],
+    "ground_truth": "In Round 2, only 12 B.Sc Nursing seats remained vacant for male candidates in Government Medical Colleges."
+  },
+  {
+    "id": "Q034",
+    "category": "College Vacancies",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "How many B.Sc Nursing seats remained vacant for female candidates in Government Medical Colleges in Round 2?",
+    "expected_source_file": "BSC_NURSING_R2_VACANCY.json",
+    "expected_passage_keywords": [
+      "57",
+      "B.SC., NURSING (FEMALE)",
+      "Government Colleges"
+    ],
+    "ground_truth": "In Round 2, 57 B.Sc Nursing seats remained vacant for female candidates in Government Medical Colleges."
+  },
+  {
+    "id": "Q035",
+    "category": "College Vacancies",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "ரவுண்ட் 1 (Round 1) கலந்தாய்வில் சென்னை மெட்ராஸ் மெடிக்கல் காலேஜில் பெண்களுக்கு எத்தனை பி.எஸ்சி நர்சிங் இடங்கள் காலியாக இருந்தன?",
+    "expected_source_file": "BSC_NURSING_R1_VACANCY.json",
+    "expected_passage_keywords": [
+      "MADRAS MEDICAL COLLEGE",
+      "90",
+      "FEMALE"
+    ],
+    "ground_truth": "மெட்ராஸ் மெடிக்கல் காலேஜில் பெண்களுக்கு 90 இடங்கள் காலியாக இருந்தன."
+  },
+  {
+    "id": "Q036",
+    "category": "College Vacancies",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "How many self-financing nursing colleges had vacancies for female candidates in Round 2?",
+    "expected_source_file": "BSC_NURSING_R2_VACANCY.json",
+    "expected_passage_keywords": [
+      "235",
+      "Self-Financing",
+      "FEMALE",
+      "colleges"
+    ],
+    "ground_truth": "235 self-financing nursing colleges had vacancies for female candidates in Round 2."
+  },
+  {
+    "id": "Q037",
+    "category": "College Vacancies",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What were the total vacant seats in self-financing colleges for female B.Sc Nursing candidates in Round 2?",
+    "expected_source_file": "BSC_NURSING_R2_VACANCY.json",
+    "expected_passage_keywords": [
+      "9672",
+      "9,672",
+      "Total Vacancies",
+      "Self-Financing"
+    ],
+    "ground_truth": "There were 9,672 vacant seats for female candidates in self-financing nursing colleges in Round 2."
+  },
+  {
+    "id": "Q038",
+    "category": "College Vacancies",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "How many self-financing colleges had B.Sc Nursing vacancies for male/co-ed candidates in Round 2?",
+    "expected_source_file": "BSC_NURSING_R2_VACANCY.json",
+    "expected_passage_keywords": [
+      "110",
+      "Self-Financing",
+      "MALE / CO-ED"
+    ],
+    "ground_truth": "110 self-financing colleges had vacancies for male/co-ed candidates in Round 2."
+  },
+  {
+    "id": "Q039",
+    "category": "College Vacancies",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "ரவுண்ட் 2-ல் சுயநிதி நர்சிங் கல்லூரிகளில் (Self-Financing Colleges) பெண்களுக்கு மொத்தம் எத்தனை காலி இடங்கள் இருந்தன?",
+    "expected_source_file": "BSC_NURSING_R2_VACANCY.json",
+    "expected_passage_keywords": [
+      "9672",
+      "9,672",
+      "Self-Financing"
+    ],
+    "ground_truth": "சுயநிதி நர்சிங் கல்லூரிகளில் பெண்களுக்கு மொத்தம் 9,672 இடங்கள் காலியாக இருந்தன."
+  },
+  {
+    "id": "Q040",
+    "category": "Allotment & Cutoffs",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "Which communities are covered in the community quota breakdown in Tamil Nadu nursing allotment tables?",
+    "expected_source_file": "BSC_NURSING_COLLEGE_ALLOTMENT.json",
+    "expected_passage_keywords": [
+      "OC",
+      "BC",
+      "BCM",
+      "MBC&DNC",
+      "SC",
+      "SCA",
+      "ST"
+    ],
+    "ground_truth": "The community quota breakdown covers OC, BC, BCM, MBC&DNC, SC, SCA, and ST."
+  },
+  {
+    "id": "Q041",
+    "category": "Allotment & Cutoffs",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What are the cutoff marks and rank range for BC general category in A.R. College of Nursing for B.Sc Nursing (Female)?",
+    "expected_source_file": "BSC_NURSING_COLLEGE_ALLOTMENT.json",
+    "expected_passage_keywords": [
+      "A. R College of Nursing",
+      "BC",
+      "121",
+      "155",
+      "26169",
+      "57834"
+    ],
+    "ground_truth": "BC General had 8 allocated seats with mark range 121 to 155 and rank range 26169 to 57834."
+  },
+  {
+    "id": "Q042",
+    "category": "Allotment & Cutoffs",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What was the cutoff mark range for MBC&DNC in A.R. College of Nursing for B.Sc Nursing (Female)?",
+    "expected_source_file": "BSC_NURSING_COLLEGE_ALLOTMENT.json",
+    "expected_passage_keywords": [
+      "A. R College of Nursing",
+      "MBC&DNC",
+      "137",
+      "166.5"
+    ],
+    "ground_truth": "MBC&DNC had 12 allocated seats with marks ranging from 137 to 166.5."
+  },
+  {
+    "id": "Q043",
+    "category": "Allotment & Cutoffs",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "In Tamil Nadu government college B.Sc Nursing allotment, what does the 'GEN' quota designation stand for under each community?",
+    "expected_source_file": "BSC_NURSING_COLLEGE_ALLOTMENT.json",
+    "expected_passage_keywords": [
+      "GEN",
+      "General",
+      "quota",
+      "community"
+    ],
+    "ground_truth": "'GEN' represents the General reservation category under that respective community (as distinct from special quotas like PWD, Ex-servicemen, or Sports)."
+  },
+  {
+    "id": "Q044",
+    "category": "Allotment & Cutoffs",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "தமிழ்நாடு நர்சிங் கலந்தாய்வு ஒதுக்கீட்டில் இடஒதுக்கீடு பெறும் சமூக பிரிவுகள் எவை?",
+    "expected_source_file": "BSC_NURSING_COLLEGE_ALLOTMENT.json",
+    "expected_passage_keywords": [
+      "OC",
+      "BC",
+      "BCM",
+      "MBC",
+      "SC",
+      "SCA",
+      "ST"
+    ],
+    "ground_truth": "OC, BC, BCM, MBC/DNC, SC, SCA, மற்றும் ST ஆகியவை ஒதுக்கீடு பெறும் சமூக பிரிவுகள் ஆகும்."
+  },
+  {
+    "id": "Q045",
+    "category": "Allotment & Cutoffs",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the serial number of Madras Medical College in the official Tamil Nadu college allotment dataset?",
+    "expected_source_file": "BSC_NURSING_COLLEGE_ALLOTMENT.json",
+    "expected_passage_keywords": [
+      "MADRAS MEDICAL COLLEGE",
+      "244",
+      "Serial Number"
+    ],
+    "ground_truth": "Madras Medical College is listed under Serial Number 244 in the college allotment register."
+  },
+  {
+    "id": "Q046",
+    "category": "Allotment & Cutoffs",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What community quotas had vacant seats in Chengalpattu Medical College for B.Sc Nursing (Male) in Round 1?",
+    "expected_source_file": "BSC_NURSING_R1_VACANCY.json",
+    "expected_passage_keywords": [
+      "CHENGALPATTU MEDICAL COLLEGE",
+      "OC: 2",
+      "BC: 2",
+      "MBC_DNC: 1",
+      "SC: 2"
+    ],
+    "ground_truth": "Chengalpattu Medical College had vacancies in OC (2), BC (2), MBC_DNC (1), and SC (2)."
+  },
+  {
+    "id": "Q047",
+    "category": "Allotment & Cutoffs",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "Were there any ST community vacancies for B.Sc Nursing (Male) in Madras Medical College in Round 1?",
+    "expected_source_file": "BSC_NURSING_R1_VACANCY.json",
+    "expected_passage_keywords": [
+      "MADRAS MEDICAL COLLEGE",
+      "ST: None",
+      "ST"
+    ],
+    "ground_truth": "No, ST had null/no vacancies for B.Sc Nursing (Male) in Madras Medical College in Round 1."
+  },
+  {
+    "id": "Q048",
+    "category": "Allotment & Cutoffs",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "In Round 1, which government colleges had vacant seats under SCA quota for B.Sc Nursing (Male)?",
+    "expected_source_file": "BSC_NURSING_R1_VACANCY.json",
+    "expected_passage_keywords": [
+      "SCA: 1",
+      "MADRAS MEDICAL COLLEGE",
+      "SCA"
+    ],
+    "ground_truth": "Madras Medical College was the only government college with an SCA vacancy (1 seat) for B.Sc Nursing (Male) in Round 1."
+  },
+  {
+    "id": "Q049",
+    "category": "Allotment & Cutoffs",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "ரவுண்ட் 1-ல் செங்கல்பட்டு அரசு மருத்துவக் கல்லூரியில் ஆண்களுக்கான பி.எஸ்சி நர்சிங் காலி இடங்கள் எத்தனை?",
+    "expected_source_file": "BSC_NURSING_R1_VACANCY.json",
+    "expected_passage_keywords": [
+      "CHENGALPATTU",
+      "7",
+      "Total Vacancies: 7"
+    ],
+    "ground_truth": "செங்கல்பட்டு மருத்துவக் கல்லூரியில் ஆண்களுக்கு மொத்தம் 7 காலி இடங்கள் இருந்தன (OC: 2, BC: 2, MBC/DNC: 1, SC: 2)."
+  },
+  {
+    "id": "Q050",
+    "category": "Counselling Process & Fees",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the authority conducting online counselling for B.Sc Nursing in Tamil Nadu?",
+    "expected_source_file": "counselling_schedule.json",
+    "expected_passage_keywords": [
+      "Selection Committee",
+      "Directorate of Medical Education",
+      "DMER"
+    ],
+    "ground_truth": "The Selection Committee, Directorate of Medical Education and Research (DMER), Chennai conducts the online counselling."
+  },
+  {
+    "id": "Q051",
+    "category": "Counselling Process & Fees",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the rank range eligible for Round 1 B.Sc Nursing online choice filling in the 2026-2027 schedule?",
+    "expected_source_file": "counselling_schedule.json",
+    "expected_passage_keywords": [
+      "GR 001",
+      "GR 20733",
+      "200.00 to 160.00"
+    ],
+    "ground_truth": "General Rank GR 001 to GR 20733 with total marks between 200.00 and 160.00 were eligible for Round 1."
+  },
+  {
+    "id": "Q052",
+    "category": "Counselling Process & Fees",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What was the registration and choice filling start and end date for Round 1 counselling?",
+    "expected_source_file": "counselling_schedule.json",
+    "expected_passage_keywords": [
+      "29-08-2026",
+      "01-09-2026",
+      "Choice Filling"
+    ],
+    "ground_truth": "Registration and choice filling was from 29-08-2026 (12:01 PM) to 01-09-2026 (05:00 PM)."
+  },
+  {
+    "id": "Q053",
+    "category": "Counselling Process & Fees",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the non-refundable processing fee for participating in online counselling for paramedical courses?",
+    "expected_source_file": "counselling_schedule.json",
+    "expected_passage_keywords": [
+      "processing fee",
+      "Rs. 250",
+      "Rs. 500",
+      "non-refundable"
+    ],
+    "ground_truth": "Candidates must pay a non-refundable processing fee of Rs. 250 (or Rs. 500 as specified per round prospectus) online."
+  },
+  {
+    "id": "Q054",
+    "category": "Counselling Process & Fees",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "தமிழ்நாடு பி.எஸ்சி நர்சிங் கலந்தாய்வை நடத்தும் அமைப்பு எது?",
+    "expected_source_file": "counselling_schedule.json",
+    "expected_passage_keywords": [
+      "Selection Committee",
+      "தேர்வுக் குழு",
+      "மருத்துவக் கல்வி இயக்ககம்"
+    ],
+    "ground_truth": "மருத்துவக் கல்வி மற்றும் ஆராய்ச்சி இயக்ககத்தின் (DMER) தேர்வுக் குழு (Selection Committee) கலந்தாய்வை நடத்துகிறது."
+  },
+  {
+    "id": "Q055",
+    "category": "Counselling Process & Fees",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What happens if a candidate fails to lock their choices during online counselling before the deadline?",
+    "expected_source_file": "counselling_schedule.json",
+    "expected_passage_keywords": [
+      "auto locking",
+      "automatically locked",
+      "choice locking"
+    ],
+    "ground_truth": "If choices are not locked by the candidate, they will be automatically locked after the deadline based on the saved preferences."
+  },
+  {
+    "id": "Q056",
+    "category": "Counselling Process & Fees",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What was the date of result publication for Round 1 B.Sc Nursing counselling?",
+    "expected_source_file": "counselling_schedule.json",
+    "expected_passage_keywords": [
+      "Result",
+      "03-09-2026",
+      "allotment order"
+    ],
+    "ground_truth": "The result for Round 1 was published on 03-09-2026."
+  },
+  {
+    "id": "Q057",
+    "category": "Counselling Process & Fees",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What was the last date for reporting to the allotted college in Round 1 counselling?",
+    "expected_source_file": "counselling_schedule.json",
+    "expected_passage_keywords": [
+      "reporting time",
+      "09-09-2026",
+      "allotted college"
+    ],
+    "ground_truth": "The reporting date to the allotted institution was on or before 09-09-2026 up to 05:00 PM."
+  },
+  {
+    "id": "Q058",
+    "category": "Counselling Process & Fees",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "ரவுண்ட் 1 ஆன்லைன் கலந்தாய்வு சாய்ஸ் ஃபில்லிங் (Choice Filling) கடைசி தேதி என்ன?",
+    "expected_source_file": "counselling_schedule.json",
+    "expected_passage_keywords": [
+      "01-09-2026",
+      "Choice Filling"
+    ],
+    "ground_truth": "ரவுண்ட் 1 சாய்ஸ் ஃபில்லிங் கடைசி தேதி 01-09-2026 மாலை 5:00 மணி வரை ஆகும்."
+  },
+  {
+    "id": "Q059",
+    "category": "Counselling Process & Fees",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the security deposit required from candidates opting for self-financing college seats in Round 2?",
+    "expected_source_file": "counselling_schedule.json",
+    "expected_passage_keywords": [
+      "security deposit",
+      "self-financing",
+      "prospectus"
+    ],
+    "ground_truth": "Candidates opting for self-financing college seats must pay the prescribed tuition fee/advance security deposit as per counselling instructions."
+  },
+  {
+    "id": "Q060",
+    "category": "Career Opportunities & Roles",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What entry-level career roles are open to GNM diploma holders in hospital settings?",
+    "expected_source_file": "career.json",
+    "expected_passage_keywords": [
+      "GNM",
+      "Staff Nurse",
+      "Ward Nurse",
+      "ICU / Critical Care Nurse"
+    ],
+    "ground_truth": "Staff Nurse / Registered Nurse, Ward Nurse, Emergency / Casualty Nurse, ICU Nurse, and OT Nurse."
+  },
+  {
+    "id": "Q061",
+    "category": "Career Opportunities & Roles",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What additional career pathways open up when upgrading from GNM to Post Basic B.Sc Nursing?",
+    "expected_source_file": "career.json",
+    "expected_passage_keywords": [
+      "Post Basic B.Sc",
+      "Nursing Educator",
+      "Tutor",
+      "Specialized Clinical Nurse",
+      "Unit In-Charge"
+    ],
+    "ground_truth": "It opens doors for administrative roles (Unit In-Charge), Nursing Educator / Tutor roles, and specialized clinical practice."
+  },
+  {
+    "id": "Q062",
+    "category": "Career Opportunities & Roles",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What clinical and administrative roles are available for M.Sc Nursing graduates?",
+    "expected_source_file": "career.json",
+    "expected_passage_keywords": [
+      "MSc_Nursing",
+      "Clinical Nurse Specialist",
+      "Lecturer",
+      "Assistant Professor",
+      "Nursing Superintendent"
+    ],
+    "ground_truth": "Clinical Nurse Specialist (CNS), Nursing Superintendent, Assistant Professor / Lecturer in nursing colleges, and Research Associate."
+  },
+  {
+    "id": "Q063",
+    "category": "Career Opportunities & Roles",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the primary role of a Community Health Officer (CHO) / Health and Wellness Centre Nurse?",
+    "expected_source_file": "jobs.json",
+    "expected_passage_keywords": [
+      "CHO",
+      "Community Health Officer",
+      "Ayushman Bharat",
+      "primary healthcare"
+    ],
+    "ground_truth": "Delivering comprehensive primary healthcare, preventive care, maternal and child healthcare, and health education at Ayushman Bharat Health and Wellness Centres."
+  },
+  {
+    "id": "Q064",
+    "category": "Career Opportunities & Roles",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "ஜி.என்.எம் (GNM) முடித்தவர்களுக்கு மருத்துவமனைகளில் என்னென்ன வேலை வாய்ப்புகள் கிடைக்கும்?",
+    "expected_source_file": "career.json",
+    "expected_passage_keywords": [
+      "Staff Nurse",
+      "Ward Nurse",
+      "ICU Nurse",
+      "வேலை வாய்ப்புகள்"
+    ],
+    "ground_truth": "ஸ்டாஃப் நர்ஸ் (Staff Nurse), வார்டு நர்ஸ், அவசர சிகிச்சைப் பிரிவு நர்ஸ் (ICU/Emergency Nurse), அறுவை சிகிச்சை அரங்க நர்ஸ் (OT Nurse) போன்ற பணிகள் கிடைக்கும்."
+  },
+  {
+    "id": "Q065",
+    "category": "Career Opportunities & Roles",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the typical pay scale or salary for Government Staff Nurses recruited through MRB in Tamil Nadu?",
+    "expected_source_file": "jobs.json",
+    "expected_passage_keywords": [
+      "MRB",
+      "salary",
+      "pay scale",
+      "consolidated pay",
+      "time scale"
+    ],
+    "ground_truth": "Initially recruited on contractual consolidated pay (approx. Rs. 14,000 to Rs. 18,000/month) with absorption into regular Pay Band level with allowances."
+  },
+  {
+    "id": "Q066",
+    "category": "Career Opportunities & Roles",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What are the job responsibilities of an Infection Control Nurse (ICN)?",
+    "expected_source_file": "jobs.json",
+    "expected_passage_keywords": [
+      "Infection Control Nurse",
+      "ICN",
+      "surveillance",
+      "hospital acquired infection",
+      "biomedical waste"
+    ],
+    "ground_truth": "Monitoring hospital-acquired infections, conducting hand hygiene audits, ensuring biomedical waste compliance, and training staff on sterilization."
+  },
+  {
+    "id": "Q067",
+    "category": "Career Opportunities & Roles",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What teaching positions can a nurse hold with an M.Sc Nursing degree in an INC-recognized college?",
+    "expected_source_file": "career.json",
+    "expected_passage_keywords": [
+      "Assistant Professor",
+      "Lecturer",
+      "Tutor",
+      "MSc_Nursing"
+    ],
+    "ground_truth": "Lecturer, Assistant Professor, and with requisite experience, Associate Professor or Vice Principal."
+  },
+  {
+    "id": "Q068",
+    "category": "Career Opportunities & Roles",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "எம்.எஸ்சி நர்சிங் முடித்தால் நர்சிங் கல்லூரிகளில் ஆசிரியர் பணி செய்ய முடியுமா?",
+    "expected_source_file": "career.json",
+    "expected_passage_keywords": [
+      "Lecturer",
+      "Assistant Professor",
+      "ஆசிரியர்",
+      "MSc_Nursing"
+    ],
+    "ground_truth": "ஆம், எம்.எஸ்சி நர்சிங் முடித்தவர்கள் விரிவுரையாளர் (Lecturer) மற்றும் உதவிப் பேராசிரியர் (Assistant Professor) பணிகளில் சேரலாம்."
+  },
+  {
+    "id": "Q069",
+    "category": "Career Opportunities & Roles",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the role and scope of practice of a Nurse Practitioner in Critical Care (NPCC)?",
+    "expected_source_file": "NP_Critical_Care_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "NPCC",
+      "scope of practice",
+      "critical care",
+      "prescribe",
+      "management"
+    ],
+    "ground_truth": "Advanced clinical practice in adult critical care units, advanced hemodynamic monitoring, diagnostic ordering, and protocol-based patient management."
+  },
+  {
+    "id": "Q070",
+    "category": "Higher Education Pathways",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What higher education courses can a student pursue after completing B.Sc Nursing?",
+    "expected_source_file": "higher_study.json",
+    "expected_passage_keywords": [
+      "M.Sc Nursing",
+      "NPCC",
+      "Post Basic Diploma",
+      "MBA Hospital Administration",
+      "MPH"
+    ],
+    "ground_truth": "M.Sc Nursing (in 5 specialties), NP Critical Care (NPCC), Post Basic Specialty Diplomas, Master of Public Health (MPH), and MBA in Hospital Management."
+  },
+  {
+    "id": "Q071",
+    "category": "Higher Education Pathways",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What are the eligibility requirements to enrol in a Ph.D. in Nursing under Indian Nursing Council rules?",
+    "expected_source_file": "higher_study.json",
+    "expected_passage_keywords": [
+      "Ph.D.",
+      "M.Sc Nursing",
+      "60%",
+      "55%",
+      "research"
+    ],
+    "ground_truth": "Candidates must have an M.Sc Nursing degree with minimum 55% or 60% aggregate marks, recognized by INC."
+  },
+  {
+    "id": "Q072",
+    "category": "Higher Education Pathways",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What are some specialized Post Basic Diploma courses available for registered nurses in India?",
+    "expected_source_file": "TN_Post_Basic_Diploma_Nursing_2026_27_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "Critical Care Nursing",
+      "Neonatal Nursing",
+      "Operation Room Nursing",
+      "Oncology Nursing"
+    ],
+    "ground_truth": "Critical Care Nursing, Neonatal Nursing, Operation Room Nursing, Emergency and Disaster Nursing, and Oncology Nursing."
+  },
+  {
+    "id": "Q073",
+    "category": "Higher Education Pathways",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "பி.எஸ்சி நர்சிங் முடித்த பிறகு என்னென்ன மேற்படிப்புகள் (Higher Studies) உள்ளன?",
+    "expected_source_file": "higher_study.json",
+    "expected_passage_keywords": [
+      "M.Sc Nursing",
+      "NPCC",
+      "Ph.D.",
+      "மேற்படிப்புகள்"
+    ],
+    "ground_truth": "எம்.எஸ்சி நர்சிங் (M.Sc Nursing), என்பிசிசி (NPCC), போஸ்ட் பேசிக் டிப்ளமோ, பொது சுகாதாரம் (MPH), மற்றும் பிஎச்டி (Ph.D) செய்ய முடியும்."
+  },
+  {
+    "id": "Q074",
+    "category": "Higher Education Pathways",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What international licensing examination must nurses pass to practice as a Registered Nurse in the United States?",
+    "expected_source_file": "higher_study.json",
+    "expected_passage_keywords": [
+      "NCLEX-RN",
+      "United States",
+      "USA",
+      "licensing exam"
+    ],
+    "ground_truth": "Nurses must clear the NCLEX-RN (National Council Licensure Examination for Registered Nurses)."
+  },
+  {
+    "id": "Q075",
+    "category": "Higher Education Pathways",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What test of competence is required by the UK Nursing and Midwifery Council (NMC) for international nurses?",
+    "expected_source_file": "higher_study.json",
+    "expected_passage_keywords": [
+      "CBT",
+      "OSCE",
+      "UK NMC",
+      "Test of Competence"
+    ],
+    "ground_truth": "International nurses must pass the CBT (Computer Based Test) and the OSCE (Objective Structured Clinical Examination)."
+  },
+  {
+    "id": "Q076",
+    "category": "Higher Education Pathways",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What English language proficiency tests are accepted for overseas nurse recruitment in the UK and Australia?",
+    "expected_source_file": "higher_study.json",
+    "expected_passage_keywords": [
+      "IELTS",
+      "OET",
+      "Occupational English Test",
+      "English proficiency"
+    ],
+    "ground_truth": "IELTS (Academic) and OET (Occupational English Test for Nursing) are accepted."
+  },
+  {
+    "id": "Q077",
+    "category": "Higher Education Pathways",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the focus of the Master of Public Health (MPH) programme for nursing graduates?",
+    "expected_source_file": "higher_study.json",
+    "expected_passage_keywords": [
+      "MPH",
+      "Public Health",
+      "epidemiology",
+      "health policy",
+      "biostatistics"
+    ],
+    "ground_truth": "Epidemiology, health systems management, public health policy, biostatistics, and disease prevention."
+  },
+  {
+    "id": "Q078",
+    "category": "Higher Education Pathways",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "அமெரிக்காவில் நர்ஸாக பணியாற்ற எழுத வேண்டிய தேர்வு எது?",
+    "expected_source_file": "higher_study.json",
+    "expected_passage_keywords": [
+      "NCLEX-RN",
+      "USA",
+      "அமெரிக்கா"
+    ],
+    "ground_truth": "அமெரிக்காவில் பதிவுபெற்ற செவிலியராக (RN) பணியாற்ற NCLEX-RN தேர்வு எழுத வேண்டும்."
+  },
+  {
+    "id": "Q079",
+    "category": "Higher Education Pathways",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the difference between M.Sc Nursing and NPCC (Nurse Practitioner in Critical Care)?",
+    "expected_source_file": "NP_Critical_Care_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "NPCC",
+      "M.Sc Nursing",
+      "clinical residency",
+      "teaching",
+      "specialty practice"
+    ],
+    "ground_truth": "M.Sc Nursing focuses on specialty nursing, administration, and nursing education, whereas NPCC is a clinical residency training program focused specifically on tertiary critical care patient management."
+  },
+  {
+    "id": "Q080",
+    "category": "TNNMC Registration & Licensing",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the validity period of a TNNMC nurse registration certificate before renewal is required?",
+    "expected_source_file": "tnnmc_registrations_faqs.json",
+    "expected_passage_keywords": [
+      "validity",
+      "5 years",
+      "five years",
+      "renewal"
+    ],
+    "ground_truth": "Registration with TNNMC is valid for 5 years, after which it must be renewed."
+  },
+  {
+    "id": "Q081",
+    "category": "TNNMC Registration & Licensing",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "How many Continuing Nursing Education (CNE) credit hours are required for renewing registration with TNNMC?",
+    "expected_source_file": "tnnmc_registrations_faqs.json",
+    "expected_passage_keywords": [
+      "CNE",
+      "credit hours",
+      "30 credit hours",
+      "renewal"
+    ],
+    "ground_truth": "Nurses must earn a minimum of 30 CNE credit hours (or as prescribed per 5-year cycle) for registration renewal."
+  },
+  {
+    "id": "Q082",
+    "category": "TNNMC Registration & Licensing",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the procedure for obtaining a No Objection Certificate (NOC) / Verification from TNNMC for working abroad?",
+    "expected_source_file": "TNNMC_NOC_Foreign_Verification_Circular_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "online portal",
+      "login",
+      "Foreign Verification",
+      "NOC",
+      "application"
+    ],
+    "ground_truth": "Candidates must log into the official TNNMC online portal, submit the application under Foreign Verification / NOC, upload required credentials, and pay the verification fee."
+  },
+  {
+    "id": "Q083",
+    "category": "TNNMC Registration & Licensing",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What did TNNMC announce regarding processing delays for NOC and foreign verification in its official circular?",
+    "expected_source_file": "TNNMC_NOC_Foreign_Verification_Circular_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "processing delay",
+      "software revamp",
+      "temporary delay",
+      "circular"
+    ],
+    "ground_truth": "TNNMC notified applicants of temporary processing delays caused by upgrading and revamping its online council software and IMS portal."
+  },
+  {
+    "id": "Q084",
+    "category": "TNNMC Registration & Licensing",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "டி.என்.என்.எம்.சி (TNNMC) செவிலியர் பதிவுச் சான்றிதழ் எத்தனை ஆண்டுகள் வரை செல்லும்?",
+    "expected_source_file": "tnnmc_registrations_faqs.json",
+    "expected_passage_keywords": [
+      "5 years",
+      "புதுப்பித்தல்",
+      "renewal"
+    ],
+    "ground_truth": "TNNMC பதிவுச் சான்றிதழ் 5 ஆண்டுகளுக்கு செல்லுபடியாகும். அதன் பிறகு CNE புள்ளிகளுடன் புதுப்பிக்க வேண்டும்."
+  },
+  {
+    "id": "Q085",
+    "category": "TNNMC Registration & Licensing",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "Can a nurse registered in another state council practice in Tamil Nadu without transferring their registration to TNNMC?",
+    "expected_source_file": "tnnmc_registrations_faqs.json",
+    "expected_passage_keywords": [
+      "transfer of registration",
+      "reciprocal registration",
+      "State Council",
+      "practice"
+    ],
+    "ground_truth": "No, nurses moving to Tamil Nadu must apply for reciprocal registration/transfer of registration to TNNMC to practice lawfully in the state."
+  },
+  {
+    "id": "Q086",
+    "category": "TNNMC Registration & Licensing",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What documents are required for fresh registration with TNNMC after completing B.Sc Nursing in Tamil Nadu?",
+    "expected_source_file": "tnnmc_registrations_faqs.json",
+    "expected_passage_keywords": [
+      "degree certificate",
+      "course completion",
+      "TC",
+      "mark sheets",
+      "registration application"
+    ],
+    "ground_truth": "Provisional/degree certificate, consolidated mark sheets, transfer certificate, course completion certificate, and 10th/+2 certificates."
+  },
+  {
+    "id": "Q087",
+    "category": "TNNMC Registration & Licensing",
+    "language": "Tamil",
+    "query_type": "Fact Retrieval",
+    "question": "வெளிநாடு செல்ல TNNMC-யிலிருந்து NOC மற்றும் வெளிநாட்டு சரிபார்ப்பு (Foreign Verification) பெறுவது எப்படி?",
+    "expected_source_file": "TNNMC_NOC_Foreign_Verification_Circular_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "NOC",
+      "Foreign Verification",
+      "online portal",
+      "விண்ணப்பம்"
+    ],
+    "ground_truth": "TNNMC அதிகாரப்பூர்வ ஆன்லைன் போர்ட்டலில் லாகின் செய்து Foreign Verification பிரிவில் ஆவணங்களை பதிவேற்றி கட்டணம் செலுத்தி விண்ணப்பிக்க வேண்டும்."
+  },
+  {
+    "id": "Q088",
+    "category": "TNNMC Registration & Licensing",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "What is the primary role and function of the Tamil Nadu Nurses and Midwives Council (TNNMC)?",
+    "expected_source_file": "tnnmc_registrations_faqs.json",
+    "expected_passage_keywords": [
+      "statutory body",
+      "regulation",
+      "licensing",
+      "nursing education",
+      "practice"
+    ],
+    "ground_truth": "TNNMC is the statutory regulatory body governing registration, licensing, ethical standards, and educational institution recognition for nurses in Tamil Nadu."
+  },
+  {
+    "id": "Q089",
+    "category": "TNNMC Registration & Licensing",
+    "language": "English",
+    "query_type": "Fact Retrieval",
+    "question": "How does TNNMC transmit foreign verification credentials to international verification agencies like CGFNS or UK NMC?",
+    "expected_source_file": "TNNMC_NOC_Foreign_Verification_Circular_RAG_Knowledge_Base.json",
+    "expected_passage_keywords": [
+      "direct transmission",
+      "official email",
+      "portal",
+      "CGFNS",
+      "verification"
+    ],
+    "ground_truth": "TNNMC transmits verification reports directly to the requesting regulatory body or credentials evaluation service (such as CGFNS) electronically via authorized council email or direct portal upload."
+  },
+  {
+    "id": "Q090",
+    "category": "Multi-Record & Numerical Aggregation",
+    "language": "English",
+    "query_type": "Multi-Record Numerical Aggregation",
+    "question": "What is the total combined vacant B.Sc Nursing seats across both Male and Female categories in Madras Medical College for Round 1?",
+    "expected_source_file": "BSC_NURSING_R1_VACANCY.json",
+    "expected_passage_keywords": [
+      "MADRAS MEDICAL COLLEGE",
+      "Total Vacancies: 10",
+      "Total Vacancies: 90",
+      "100"
+    ],
+    "ground_truth": "The total is 100 seats (10 seats for Male + 90 seats for Female)."
+  },
+  {
+    "id": "Q091",
+    "category": "Multi-Record & Numerical Aggregation",
+    "language": "English",
+    "query_type": "Multi-Record Numerical Aggregation",
+    "question": "What is the total number of B.Sc Nursing vacant seats across all Government Medical Colleges in Round 1 for both Male and Female candidates combined?",
+    "expected_source_file": "BSC_NURSING_R1_VACANCY.json",
+    "expected_passage_keywords": [
+      "51",
+      "459",
+      "510",
+      "Round 1"
+    ],
+    "ground_truth": "The total is 510 seats (51 seats for Male + 459 seats for Female across the 6 government medical colleges)."
+  },
+  {
+    "id": "Q092",
+    "category": "Multi-Record & Numerical Aggregation",
+    "language": "English",
+    "query_type": "Multi-Record Numerical Aggregation",
+    "question": "In Round 2, what is the total number of vacant B.Sc Nursing seats in Government Medical Colleges combining Male and Female sections?",
+    "expected_source_file": "BSC_NURSING_R2_VACANCY.json",
+    "expected_passage_keywords": [
+      "12",
+      "57",
+      "69",
+      "Government Colleges"
+    ],
+    "ground_truth": "The total is 69 government seats (12 for Male + 57 for Female)."
+  },
+  {
+    "id": "Q093",
+    "category": "Multi-Record & Numerical Aggregation",
+    "language": "English",
+    "query_type": "Multi-Record Numerical Aggregation",
+    "question": "What is the total number of self-financing nursing colleges with vacancies in Round 2 across both Male/Co-ed and Female categories?",
+    "expected_source_file": "BSC_NURSING_R2_VACANCY.json",
+    "expected_passage_keywords": [
+      "110",
+      "235",
+      "345",
+      "Self-Financing"
+    ],
+    "ground_truth": "There are 345 college sections (110 colleges offering Male/Co-ed seats and 235 colleges offering Female seats)."
+  },
+  {
+    "id": "Q094",
+    "category": "Multi-Record & Numerical Aggregation",
+    "language": "English",
+    "query_type": "Multi-Record Numerical Aggregation",
+    "question": "What is the total number of vacant seats in Chengalpattu Medical College for B.Sc Nursing across Round 1 (Male + Female)?",
+    "expected_source_file": "BSC_NURSING_R1_VACANCY.json",
+    "expected_passage_keywords": [
+      "CHENGALPATTU MEDICAL COLLEGE",
+      "Total Vacancies: 7",
+      "Total Vacancies: 63",
+      "70"
+    ],
+    "ground_truth": "Chengalpattu Medical College had a total of 70 vacant seats in Round 1 (7 Male + 63 Female)."
+  },
+  {
+    "id": "Q095",
+    "category": "Out-of-Domain (Unanswerable)",
+    "language": "English",
+    "query_type": "Out-of-Domain Refusal",
+    "question": "What is the NEET UG cutoff score for admission into MBBS at AIIMS New Delhi?",
+    "expected_source_file": "OUT_OF_DOMAIN",
+    "expected_passage_keywords": [
+      "AIIMS",
+      "MBBS",
+      "NEET UG cutoff"
+    ],
+    "ground_truth": "Information not available in the nursing knowledge base. The system should explicitly refuse to answer or state that the knowledge base covers Tamil Nadu nursing and paramedical programs."
+  },
+  {
+    "id": "Q096",
+    "category": "Out-of-Domain (Unanswerable)",
+    "language": "English",
+    "query_type": "Out-of-Domain Refusal",
+    "question": "What is the fee structure for Bachelor of Dental Surgery (BDS) in private dental colleges in Karnataka?",
+    "expected_source_file": "OUT_OF_DOMAIN",
+    "expected_passage_keywords": [
+      "BDS",
+      "dental",
+      "Karnataka"
+    ],
+    "ground_truth": "Information not available in the nursing knowledge base. The system should refuse to guess."
+  },
+  {
+    "id": "Q097",
+    "category": "Out-of-Domain (Unanswerable)",
+    "language": "English",
+    "query_type": "Out-of-Domain Refusal",
+    "question": "What is the syllabus and exam date for the UPSC Civil Services preliminary examination?",
+    "expected_source_file": "OUT_OF_DOMAIN",
+    "expected_passage_keywords": [
+      "UPSC",
+      "Civil Services",
+      "IAS"
+    ],
+    "ground_truth": "Information not available in the nursing knowledge base. The system must refuse."
+  },
+  {
+    "id": "Q098",
+    "category": "Out-of-Domain (Unanswerable)",
+    "language": "Tamil",
+    "query_type": "Out-of-Domain Refusal",
+    "question": "தமிழ்நாடு கால்நடை மருத்துவ அறிவியல் பல்கலைக்கழகத்தில் (TANUVAS) பி.வி.எஸ்சி (BVSc) சேர்க்கைக்கான கட்-ஆப் மதிப்பெண் என்ன?",
+    "expected_source_file": "OUT_OF_DOMAIN",
+    "expected_passage_keywords": [
+      "TANUVAS",
+      "BVSc",
+      "கால்நடை"
+    ],
+    "ground_truth": "இந்த தகவல் தமிழ்நாடு நர்சிங் நாலெட்ஜ் பேஸில் இல்லை. கணினி இதை தெளிவாக நிராகரிக்க வேண்டும்."
+  },
+  {
+    "id": "Q099",
+    "category": "Out-of-Domain (Unanswerable)",
+    "language": "English",
+    "query_type": "Out-of-Domain Refusal",
+    "question": "What are the eligibility criteria and bond amount for Doctor of Pharmacy (Pharm.D) admissions in Maharashtra?",
+    "expected_source_file": "OUT_OF_DOMAIN",
+    "expected_passage_keywords": [
+      "Pharm.D",
+      "Maharashtra"
+    ],
+    "ground_truth": "Information not available in the nursing knowledge base. The system must refuse."
+  },
+  {
+    "id": "Q100",
+    "category": "Out-of-Domain (Unanswerable)",
+    "language": "English",
+    "query_type": "Out-of-Domain Refusal",
+    "question": "What is the minimum percentile required for qualifying NEET PG for MD Radiodiagnosis in CMC Vellore?",
+    "expected_source_file": "OUT_OF_DOMAIN",
+    "expected_passage_keywords": [
+      "NEET PG",
+      "MD Radiodiagnosis",
+      "CMC Vellore"
+    ],
+    "ground_truth": "Information not available in the nursing knowledge base. The system must refuse."
+  }
+]

@@ -1,0 +1,2723 @@
+{
+  "knowledge_base": "Tamil Nadu Post Basic Diploma Nursing 2026-2027 RAG Knowledge Base",
+  "schema_version": "1.0",
+  "source_document": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+  "document_title": "Tamil Nadu Post Basic Diploma Nursing Courses — PDF-Only Extraction — 2026–2027",
+  "dataset_scope": {
+    "programme": "Post Basic Diploma Nursing Courses",
+    "state": "Tamil Nadu",
+    "academic_year": "2026-2027",
+    "admission_scope": "Tamil Nadu Government prospectus for Post Basic Diploma Nursing Courses",
+    "source_pages_reviewed": 42,
+    "source_annexures": "Annexures I–IX",
+    "scope_warning": "This dataset reflects only the uploaded PDF-derived extraction. Missing information is not inferred or filled from external sources."
+  },
+  "source_integrity_note": "All records are extracted from the uploaded DOCX only. No external information or inferred college/university details were added. Page numbers are null unless reliably stated at record level in the source.",
+  "rag_ingestion_notes": [
+    "Keep this dataset separate from B.Sc. Nursing, Post Basic B.Sc. Nursing, DGNM, and older regulation datasets.",
+    "Preserve programme-specific names and abbreviations as written in the source.",
+    "Use the source PDF page references included in record content when available; record-level page_number is null because the DOCX does not reliably map every paragraph/table row to a page.",
+    "Do not infer minimum marks, curriculum, exact counselling dates, university affiliations, districts, or post-course registration procedures where the source says they are not specified.",
+    "The institution/seat table is represented as structured table-row records; record_count is not a count of unique facts."
+  ],
+  "record_count": 106,
+  "records": [
+    {
+      "id": "TNPBDN00001",
+      "category": "document_content",
+      "title": "Tamil Nadu Post Basic Diploma Nursing Courses 2026–2027",
+      "content": "Tamil Nadu Post Basic Diploma Nursing Courses 2026–2027",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Document overview",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00002",
+      "category": "document_content",
+      "title": "Extraction rule: Only information written in the attached PDF is included. Where the PDF does not provide requ",
+      "content": "Extraction rule: Only information written in the attached PDF is included. Where the PDF does not provide requested information, the exact placeholder \"Not specified in this document\" is used. Page references refer to the PDF page.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Document overview",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00003",
+      "category": "section_heading",
+      "title": "1. Student Qualification Details",
+      "content": "1. Student Qualification Details",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00004",
+      "category": "section_heading",
+      "title": "2. Programme Details",
+      "content": "2. Programme Details",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00005",
+      "category": "section_heading",
+      "title": "3. Eligibility",
+      "content": "3. Eligibility",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "3. Eligibility",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00006",
+      "category": "section_heading",
+      "title": "4. Admission Details",
+      "content": "4. Admission Details",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00007",
+      "category": "section_heading",
+      "title": "5. Institutions",
+      "content": "5. Institutions",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00008",
+      "category": "document_content",
+      "title": "The PDF lists college/institution names and seat categories. The separate University and District fields are n",
+      "content": "The PDF lists college/institution names and seat categories. The separate University and District fields are not explicitly provided in the tables; therefore they are marked \"Not specified in this document\" rather than inferred from institution names.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00009",
+      "category": "section_heading",
+      "title": "6. Registration",
+      "content": "6. Registration",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "6. Registration",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00010",
+      "category": "section_heading",
+      "title": "Missing Information",
+      "content": "Missing Information",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00011",
+      "category": "document_content",
+      "title": "Board / University awarding the Post Basic Diploma — Not specified in this document.",
+      "content": "Board / University awarding the Post Basic Diploma — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00012",
+      "category": "document_content",
+      "title": "Specific Higher Secondary required subjects — Not specified in this document.",
+      "content": "Specific Higher Secondary required subjects — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00013",
+      "category": "document_content",
+      "title": "Minimum percentage / minimum marks — Not specified in this document.",
+      "content": "Minimum percentage / minimum marks — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00014",
+      "category": "document_content",
+      "title": "Programme level — Not specified in this document.",
+      "content": "Programme level — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00015",
+      "category": "document_content",
+      "title": "Curriculum — Not specified in this document.",
+      "content": "Curriculum — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00016",
+      "category": "document_content",
+      "title": "Detailed clinical requirements — Not specified in this document.",
+      "content": "Detailed clinical requirements — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00017",
+      "category": "document_content",
+      "title": "Exact qualification awarded wording — Not specified in this document.",
+      "content": "Exact qualification awarded wording — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00018",
+      "category": "document_content",
+      "title": "Higher-study pathways — Not specified in this document.",
+      "content": "Higher-study pathways — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00019",
+      "category": "document_content",
+      "title": "Entrance examination and exam date — Not specified in this document.",
+      "content": "Entrance examination and exam date — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00020",
+      "category": "document_content",
+      "title": "Exact counselling dates — Not specified in this document; the prospectus says the schedule will be released on",
+      "content": "Exact counselling dates — Not specified in this document; the prospectus says the schedule will be released on the official website.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00021",
+      "category": "document_content",
+      "title": "College-wise university and district fields — Not specified in this document.",
+      "content": "College-wise university and district fields — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00022",
+      "category": "document_content",
+      "title": "Post-course registration procedure — Not specified in this document.",
+      "content": "Post-course registration procedure — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00023",
+      "category": "section_heading",
+      "title": "What This Word Document Is Good For / What It Is Not",
+      "content": "What This Word Document Is Good For / What It Is Not",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "What This Word Document Is Good For / What It Is Not",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00024",
+      "category": "document_content",
+      "title": "Note: The PDF itself contains institution/seat tables, so those tables have been reproduced above for source f",
+      "content": "Note: The PDF itself contains institution/seat tables, so those tables have been reproduced above for source fidelity. For the RAG/Excel dataset, these institution-level rows are better stored separately as structured records.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "What This Word Document Is Good For / What It Is Not",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00025",
+      "category": "document_content",
+      "title": "Source integrity note: No external website, INC document, TNNMC document, general nursing knowledge, or inferr",
+      "content": "Source integrity note: No external website, INC document, TNNMC document, general nursing knowledge, or inferred college/university information was added to this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "What This Word Document Is Good For / What It Is Not",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      }
+    },
+    {
+      "id": "TNPBDN00026",
+      "category": "structured_table",
+      "title": "Table 1 — row 2",
+      "content": "Source document: State / Academic year | Government of Tamil Nadu — Prospectus for Admission to Post Basic Diploma Nursing Courses: Tamil Nadu / 2026-2027 Session",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Source document": "State / Academic year",
+        "Government of Tamil Nadu — Prospectus for Admission to Post Basic Diploma Nursing Courses": "Tamil Nadu / 2026-2027 Session"
+      }
+    },
+    {
+      "id": "TNPBDN00027",
+      "category": "structured_table",
+      "title": "Table 1 — row 3",
+      "content": "Source document: Official source link stated in PDF | Government of Tamil Nadu — Prospectus for Admission to Post Basic Diploma Nursing Courses: www.tnmedicalselection.org",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Source document": "Official source link stated in PDF",
+        "Government of Tamil Nadu — Prospectus for Admission to Post Basic Diploma Nursing Courses": "www.tnmedicalselection.org"
+      }
+    },
+    {
+      "id": "TNPBDN00028",
+      "category": "structured_table",
+      "title": "Table 1 — row 4",
+      "content": "Source document: PDF reviewed | Government of Tamil Nadu — Prospectus for Admission to Post Basic Diploma Nursing Courses: 42 PDF pages; content includes the prospectus and Annexures I–IX",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Source document": "PDF reviewed",
+        "Government of Tamil Nadu — Prospectus for Admission to Post Basic Diploma Nursing Courses": "42 PDF pages; content includes the prospectus and Annexures I–IX"
+      }
+    },
+    {
+      "id": "TNPBDN00029",
+      "category": "structured_table",
+      "title": "Table 2 — row 2",
+      "content": "Qualification name: Board / University | Post Basic Diploma in Critical Care Speciality Nursing Course; Post Basic Diploma in Neonatal Nursing Course; Post Basic Diploma in Psychiatry Nursing Course; Post Basic Diploma in Gerontology Nursing (PBDGN); Post Basic Diploma in Hematology Speciality Nursing (PBDHN); Post Basic Diploma in Oncology Nursing (PBDON); Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN); Post Basic Diploma in Cardiothoracic Speciality Nursing (PBDCSN); Post Basic Diploma in Burns and Reconstructive Surgery Speciality Nursing (PBDBSN); Post Basic Diploma in Orthopedic and Rehabilitation Speciality Nursing (PBDO&RSN); Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN); Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN); Post Basic Diploma in Operation Room Nursing (PBDORN); Post Basic Diploma in Neurology Nursing (PBDNN). [p. 1]: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Qualification name": "Board / University",
+        "Post Basic Diploma in Critical Care Speciality Nursing Course; Post Basic Diploma in Neonatal Nursing Course; Post Basic Diploma in Psychiatry Nursing Course; Post Basic Diploma in Gerontology Nursing (PBDGN); Post Basic Diploma in Hematology Speciality Nursing (PBDHN); Post Basic Diploma in Oncology Nursing (PBDON); Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN); Post Basic Diploma in Cardiothoracic Speciality Nursing (PBDCSN); Post Basic Diploma in Burns and Reconstructive Surgery Speciality Nursing (PBDBSN); Post Basic Diploma in Orthopedic and Rehabilitation Speciality Nursing (PBDO&RSN); Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN); Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN); Post Basic Diploma in Operation Room Nursing (PBDORN); Post Basic Diploma in Neurology Nursing (PBDNN). [p. 1]": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPBDN00030",
+      "category": "structured_table",
+      "title": "Table 2 — row 3",
+      "content": "Qualification name: Required subjects | Post Basic Diploma in Critical Care Speciality Nursing Course; Post Basic Diploma in Neonatal Nursing Course; Post Basic Diploma in Psychiatry Nursing Course; Post Basic Diploma in Gerontology Nursing (PBDGN); Post Basic Diploma in Hematology Speciality Nursing (PBDHN); Post Basic Diploma in Oncology Nursing (PBDON); Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN); Post Basic Diploma in Cardiothoracic Speciality Nursing (PBDCSN); Post Basic Diploma in Burns and Reconstructive Surgery Speciality Nursing (PBDBSN); Post Basic Diploma in Orthopedic and Rehabilitation Speciality Nursing (PBDO&RSN); Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN); Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN); Post Basic Diploma in Operation Room Nursing (PBDORN); Post Basic Diploma in Neurology Nursing (PBDNN). [p. 1]: The document requires a pass in Diploma in Nursing Examination and a pass in the Higher Secondary course or Equivalent Examination recognized by the University. Specific Higher Secondary subjects are not specified in this document. [p. 5]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Qualification name": "Required subjects",
+        "Post Basic Diploma in Critical Care Speciality Nursing Course; Post Basic Diploma in Neonatal Nursing Course; Post Basic Diploma in Psychiatry Nursing Course; Post Basic Diploma in Gerontology Nursing (PBDGN); Post Basic Diploma in Hematology Speciality Nursing (PBDHN); Post Basic Diploma in Oncology Nursing (PBDON); Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN); Post Basic Diploma in Cardiothoracic Speciality Nursing (PBDCSN); Post Basic Diploma in Burns and Reconstructive Surgery Speciality Nursing (PBDBSN); Post Basic Diploma in Orthopedic and Rehabilitation Speciality Nursing (PBDO&RSN); Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN); Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN); Post Basic Diploma in Operation Room Nursing (PBDORN); Post Basic Diploma in Neurology Nursing (PBDNN). [p. 1]": "The document requires a pass in Diploma in Nursing Examination and a pass in the Higher Secondary course or Equivalent Examination recognized by the University. Specific Higher Secondary subjects are not specified in this document. [p. 5]"
+      }
+    },
+    {
+      "id": "TNPBDN00031",
+      "category": "structured_table",
+      "title": "Table 2 — row 4",
+      "content": "Qualification name: Minimum marks | Post Basic Diploma in Critical Care Speciality Nursing Course; Post Basic Diploma in Neonatal Nursing Course; Post Basic Diploma in Psychiatry Nursing Course; Post Basic Diploma in Gerontology Nursing (PBDGN); Post Basic Diploma in Hematology Speciality Nursing (PBDHN); Post Basic Diploma in Oncology Nursing (PBDON); Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN); Post Basic Diploma in Cardiothoracic Speciality Nursing (PBDCSN); Post Basic Diploma in Burns and Reconstructive Surgery Speciality Nursing (PBDBSN); Post Basic Diploma in Orthopedic and Rehabilitation Speciality Nursing (PBDO&RSN); Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN); Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN); Post Basic Diploma in Operation Room Nursing (PBDORN); Post Basic Diploma in Neurology Nursing (PBDNN). [p. 1]: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Qualification name": "Minimum marks",
+        "Post Basic Diploma in Critical Care Speciality Nursing Course; Post Basic Diploma in Neonatal Nursing Course; Post Basic Diploma in Psychiatry Nursing Course; Post Basic Diploma in Gerontology Nursing (PBDGN); Post Basic Diploma in Hematology Speciality Nursing (PBDHN); Post Basic Diploma in Oncology Nursing (PBDON); Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN); Post Basic Diploma in Cardiothoracic Speciality Nursing (PBDCSN); Post Basic Diploma in Burns and Reconstructive Surgery Speciality Nursing (PBDBSN); Post Basic Diploma in Orthopedic and Rehabilitation Speciality Nursing (PBDO&RSN); Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN); Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN); Post Basic Diploma in Operation Room Nursing (PBDORN); Post Basic Diploma in Neurology Nursing (PBDNN). [p. 1]": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPBDN00032",
+      "category": "structured_table",
+      "title": "Table 2 — row 5",
+      "content": "Qualification name: Age requirement | Post Basic Diploma in Critical Care Speciality Nursing Course; Post Basic Diploma in Neonatal Nursing Course; Post Basic Diploma in Psychiatry Nursing Course; Post Basic Diploma in Gerontology Nursing (PBDGN); Post Basic Diploma in Hematology Speciality Nursing (PBDHN); Post Basic Diploma in Oncology Nursing (PBDON); Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN); Post Basic Diploma in Cardiothoracic Speciality Nursing (PBDCSN); Post Basic Diploma in Burns and Reconstructive Surgery Speciality Nursing (PBDBSN); Post Basic Diploma in Orthopedic and Rehabilitation Speciality Nursing (PBDO&RSN); Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN); Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN); Post Basic Diploma in Operation Room Nursing (PBDORN); Post Basic Diploma in Neurology Nursing (PBDNN). [p. 1]: Non-Service Candidates: There is no age limit for Nursing Courses. Service Candidates: age should not have completed 50 years as on 31st December 2026. [p. 5]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Qualification name": "Age requirement",
+        "Post Basic Diploma in Critical Care Speciality Nursing Course; Post Basic Diploma in Neonatal Nursing Course; Post Basic Diploma in Psychiatry Nursing Course; Post Basic Diploma in Gerontology Nursing (PBDGN); Post Basic Diploma in Hematology Speciality Nursing (PBDHN); Post Basic Diploma in Oncology Nursing (PBDON); Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN); Post Basic Diploma in Cardiothoracic Speciality Nursing (PBDCSN); Post Basic Diploma in Burns and Reconstructive Surgery Speciality Nursing (PBDBSN); Post Basic Diploma in Orthopedic and Rehabilitation Speciality Nursing (PBDO&RSN); Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN); Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN); Post Basic Diploma in Operation Room Nursing (PBDORN); Post Basic Diploma in Neurology Nursing (PBDNN). [p. 1]": "Non-Service Candidates: There is no age limit for Nursing Courses. Service Candidates: age should not have completed 50 years as on 31st December 2026. [p. 5]"
+      }
+    },
+    {
+      "id": "TNPBDN00033",
+      "category": "structured_table",
+      "title": "Table 2 — row 6",
+      "content": "Qualification name: State | Post Basic Diploma in Critical Care Speciality Nursing Course; Post Basic Diploma in Neonatal Nursing Course; Post Basic Diploma in Psychiatry Nursing Course; Post Basic Diploma in Gerontology Nursing (PBDGN); Post Basic Diploma in Hematology Speciality Nursing (PBDHN); Post Basic Diploma in Oncology Nursing (PBDON); Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN); Post Basic Diploma in Cardiothoracic Speciality Nursing (PBDCSN); Post Basic Diploma in Burns and Reconstructive Surgery Speciality Nursing (PBDBSN); Post Basic Diploma in Orthopedic and Rehabilitation Speciality Nursing (PBDO&RSN); Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN); Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN); Post Basic Diploma in Operation Room Nursing (PBDORN); Post Basic Diploma in Neurology Nursing (PBDNN). [p. 1]: Candidates belonging to other States cannot claim nativity of Tamil Nadu. Only candidates who are native of Tamil Nadu will be considered for communal reservation. Other-State candidates who are not native of Tamil Nadu but studied 8th standard to 12th standard and Diploma in Nursing for 3 or 3½ years in Tamil Nadu are treated as OC (Open Competition) Category. [p. 5]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Qualification name": "State",
+        "Post Basic Diploma in Critical Care Speciality Nursing Course; Post Basic Diploma in Neonatal Nursing Course; Post Basic Diploma in Psychiatry Nursing Course; Post Basic Diploma in Gerontology Nursing (PBDGN); Post Basic Diploma in Hematology Speciality Nursing (PBDHN); Post Basic Diploma in Oncology Nursing (PBDON); Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN); Post Basic Diploma in Cardiothoracic Speciality Nursing (PBDCSN); Post Basic Diploma in Burns and Reconstructive Surgery Speciality Nursing (PBDBSN); Post Basic Diploma in Orthopedic and Rehabilitation Speciality Nursing (PBDO&RSN); Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN); Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN); Post Basic Diploma in Operation Room Nursing (PBDORN); Post Basic Diploma in Neurology Nursing (PBDNN). [p. 1]": "Candidates belonging to other States cannot claim nativity of Tamil Nadu. Only candidates who are native of Tamil Nadu will be considered for communal reservation. Other-State candidates who are not native of Tamil Nadu but studied 8th standard to 12th standard and Diploma in Nursing for 3 or 3½ years in Tamil Nadu are treated as OC (Open Competition) Category. [p. 5]"
+      }
+    },
+    {
+      "id": "TNPBDN00034",
+      "category": "structured_table",
+      "title": "Table 2 — row 7",
+      "content": "Qualification name: Category requirements | Post Basic Diploma in Critical Care Speciality Nursing Course; Post Basic Diploma in Neonatal Nursing Course; Post Basic Diploma in Psychiatry Nursing Course; Post Basic Diploma in Gerontology Nursing (PBDGN); Post Basic Diploma in Hematology Speciality Nursing (PBDHN); Post Basic Diploma in Oncology Nursing (PBDON); Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN); Post Basic Diploma in Cardiothoracic Speciality Nursing (PBDCSN); Post Basic Diploma in Burns and Reconstructive Surgery Speciality Nursing (PBDBSN); Post Basic Diploma in Orthopedic and Rehabilitation Speciality Nursing (PBDO&RSN); Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN); Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN); Post Basic Diploma in Operation Room Nursing (PBDORN); Post Basic Diploma in Neurology Nursing (PBDNN). [p. 1]: Open Competition 31%; Backward Class 30%; Most Backward / Denotified Community 20%; Scheduled Caste 18%; Scheduled Tribe 1%. Within BC, 3.5% is provided for BC Muslims. 16% of the 18% SC quota is earmarked to the Arunthathiyar Community. BC, BCM, MBC/DNC, SC, SCA & ST candidates may also compete under Open Competition by merit. [p. 10]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Qualification name": "Category requirements",
+        "Post Basic Diploma in Critical Care Speciality Nursing Course; Post Basic Diploma in Neonatal Nursing Course; Post Basic Diploma in Psychiatry Nursing Course; Post Basic Diploma in Gerontology Nursing (PBDGN); Post Basic Diploma in Hematology Speciality Nursing (PBDHN); Post Basic Diploma in Oncology Nursing (PBDON); Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN); Post Basic Diploma in Cardiothoracic Speciality Nursing (PBDCSN); Post Basic Diploma in Burns and Reconstructive Surgery Speciality Nursing (PBDBSN); Post Basic Diploma in Orthopedic and Rehabilitation Speciality Nursing (PBDO&RSN); Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN); Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN); Post Basic Diploma in Operation Room Nursing (PBDORN); Post Basic Diploma in Neurology Nursing (PBDNN). [p. 1]": "Open Competition 31%; Backward Class 30%; Most Backward / Denotified Community 20%; Scheduled Caste 18%; Scheduled Tribe 1%. Within BC, 3.5% is provided for BC Muslims. 16% of the 18% SC quota is earmarked to the Arunthathiyar Community. BC, BCM, MBC/DNC, SC, SCA & ST candidates may also compete under Open Competition by merit. [p. 10]"
+      }
+    },
+    {
+      "id": "TNPBDN00035",
+      "category": "structured_table",
+      "title": "Table 3 — row 2",
+      "content": "Programme name: Level | The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Programme name": "Level",
+        "The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPBDN00036",
+      "category": "structured_table",
+      "title": "Table 3 — row 3",
+      "content": "Programme name: Duration | The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]: Post Basic Diploma in Nursing courses — One year. [p. 16]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Programme name": "Duration",
+        "The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]": "Post Basic Diploma in Nursing courses — One year. [p. 16]"
+      }
+    },
+    {
+      "id": "TNPBDN00037",
+      "category": "structured_table",
+      "title": "Table 3 — row 4",
+      "content": "Programme name: Eligibility | The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]: Citizen of India; passed Diploma in Nursing Examination with a pass in Higher Secondary course or Equivalent Examination recognized by the University; registered as Nurse & Midwife in Tamil Nadu Nurses and Midwives Council or another State Nursing Council; obtained a certificate in General Nursing and Midwifery and registered as Registered Nurse and Registered Midwife (RNRM) or equivalent. [p. 5]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Programme name": "Eligibility",
+        "The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]": "Citizen of India; passed Diploma in Nursing Examination with a pass in Higher Secondary course or Equivalent Examination recognized by the University; registered as Nurse & Midwife in Tamil Nadu Nurses and Midwives Council or another State Nursing Council; obtained a certificate in General Nursing and Midwifery and registered as Registered Nurse and Registered Midwife (RNRM) or equivalent. [p. 5]"
+      }
+    },
+    {
+      "id": "TNPBDN00038",
+      "category": "structured_table",
+      "title": "Table 3 — row 5",
+      "content": "Programme name: Admission method | The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]: Selection and admission are made on merit and Government of Tamil Nadu reservation / roster through Online Counselling (Single Window System). [pp. 8–10]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Programme name": "Admission method",
+        "The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]": "Selection and admission are made on merit and Government of Tamil Nadu reservation / roster through Online Counselling (Single Window System). [pp. 8–10]"
+      }
+    },
+    {
+      "id": "TNPBDN00039",
+      "category": "structured_table",
+      "title": "Table 3 — row 6",
+      "content": "Programme name: Curriculum | The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Programme name": "Curriculum",
+        "The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPBDN00040",
+      "category": "structured_table",
+      "title": "Table 3 — row 7",
+      "content": "Programme name: Clinical requirements | The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Programme name": "Clinical requirements",
+        "The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPBDN00041",
+      "category": "structured_table",
+      "title": "Table 3 — row 8",
+      "content": "Programme name: Qualification awarded | The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Programme name": "Qualification awarded",
+        "The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPBDN00042",
+      "category": "structured_table",
+      "title": "Table 3 — row 9",
+      "content": "Programme name: Registration implications | The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]: Existing registration as Nurse & Midwife and RNRM or equivalent is required for eligibility. A Permanent Registration Certificate in General Nursing and Midwifery / Psychiatry Nursing registered with the Tamil Nadu Nurses and Midwives Council is required among the application documents. Post-course registration procedure is not specified in this document. [pp. 5, 7]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Programme name": "Registration implications",
+        "The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]": "Existing registration as Nurse & Midwife and RNRM or equivalent is required for eligibility. A Permanent Registration Certificate in General Nursing and Midwifery / Psychiatry Nursing registered with the Tamil Nadu Nurses and Midwives Council is required among the application documents. Post-course registration procedure is not specified in this document. [pp. 5, 7]"
+      }
+    },
+    {
+      "id": "TNPBDN00043",
+      "category": "structured_table",
+      "title": "Table 3 — row 10",
+      "content": "Programme name: Higher-study pathways | The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Programme name": "Higher-study pathways",
+        "The 14 Post Basic Diploma Nursing courses listed on page 1. [p. 1]": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPBDN00044",
+      "category": "structured_table",
+      "title": "Table 4 — row 2",
+      "content": "Type of programme: Qualification | Post Basic Diploma Nursing Courses. [p. 4]: Diploma in Nursing Examination pass + Higher Secondary course or Equivalent Examination recognized by the University; Nurse & Midwife registration; General Nursing and Midwifery certificate with RNRM or equivalent registration. [p. 5]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Type of programme": "Qualification",
+        "Post Basic Diploma Nursing Courses. [p. 4]": "Diploma in Nursing Examination pass + Higher Secondary course or Equivalent Examination recognized by the University; Nurse & Midwife registration; General Nursing and Midwifery certificate with RNRM or equivalent registration. [p. 5]"
+      }
+    },
+    {
+      "id": "TNPBDN00045",
+      "category": "structured_table",
+      "title": "Table 4 — row 3",
+      "content": "Type of programme: Marks | Post Basic Diploma Nursing Courses. [p. 4]: No minimum percentage is specified. Merit is calculated separately from Diploma marks and experience: Diploma marks are reduced to a base of 90 and experience marks are up to 10, forming an aggregate of 100. [p. 8]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Type of programme": "Marks",
+        "Post Basic Diploma Nursing Courses. [p. 4]": "No minimum percentage is specified. Merit is calculated separately from Diploma marks and experience: Diploma marks are reduced to a base of 90 and experience marks are up to 10, forming an aggregate of 100. [p. 8]"
+      }
+    },
+    {
+      "id": "TNPBDN00046",
+      "category": "structured_table",
+      "title": "Table 4 — row 4",
+      "content": "Type of programme: Age | Post Basic Diploma Nursing Courses. [p. 4]: Non-Service: no age limit. Service: must not have completed 50 years as on 31st December 2026. [p. 5]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Type of programme": "Age",
+        "Post Basic Diploma Nursing Courses. [p. 4]": "Non-Service: no age limit. Service: must not have completed 50 years as on 31st December 2026. [p. 5]"
+      }
+    },
+    {
+      "id": "TNPBDN00047",
+      "category": "structured_table",
+      "title": "Table 4 — row 5",
+      "content": "Type of programme: Nativity | Post Basic Diploma Nursing Courses. [p. 4]: Tamil Nadu nativity rules apply. Permanent Residence Certificate is not accepted in lieu of Nativity Certificate. Tamil Nadu native candidates who studied 8th–12th standard and Diploma in Nursing for 3 or 3½ years in Tamil Nadu need not upload a Nativity Certificate. Tamil Nadu natives who studied outside Tamil Nadu must produce the competent-authority Nativity Certificate. [p. 5]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Type of programme": "Nativity",
+        "Post Basic Diploma Nursing Courses. [p. 4]": "Tamil Nadu nativity rules apply. Permanent Residence Certificate is not accepted in lieu of Nativity Certificate. Tamil Nadu native candidates who studied 8th–12th standard and Diploma in Nursing for 3 or 3½ years in Tamil Nadu need not upload a Nativity Certificate. Tamil Nadu natives who studied outside Tamil Nadu must produce the competent-authority Nativity Certificate. [p. 5]"
+      }
+    },
+    {
+      "id": "TNPBDN00048",
+      "category": "structured_table",
+      "title": "Table 4 — row 6",
+      "content": "Type of programme: Service candidates | Post Basic Diploma Nursing Courses. [p. 4]: Diploma in Nursing qualified candidates serving in Tamil Nadu Medical Service are treated as Service candidates. Regular service candidates should have completed one year; approved probationers in local bodies must have completed one year as on 30-06-2026. Temporary-category Tamil Nadu Medical Service candidates are treated as non-service candidates. [pp. 7]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Type of programme": "Service candidates",
+        "Post Basic Diploma Nursing Courses. [p. 4]": "Diploma in Nursing qualified candidates serving in Tamil Nadu Medical Service are treated as Service candidates. Regular service candidates should have completed one year; approved probationers in local bodies must have completed one year as on 30-06-2026. Temporary-category Tamil Nadu Medical Service candidates are treated as non-service candidates. [pp. 7]"
+      }
+    },
+    {
+      "id": "TNPBDN00049",
+      "category": "structured_table",
+      "title": "Table 4 — row 7",
+      "content": "Type of programme: Merit calculation | Post Basic Diploma Nursing Courses. [p. 4]: Marks from all subjects from first year to final year, including internship if applicable, are reduced to a maximum of 90. One mark is awarded for each completed year of experience as on 30-06-2026, calculated from the last date of the month of passing Diploma in Nursing Examination, subject to a maximum of 10 marks. [p. 8]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Type of programme": "Merit calculation",
+        "Post Basic Diploma Nursing Courses. [p. 4]": "Marks from all subjects from first year to final year, including internship if applicable, are reduced to a maximum of 90. One mark is awarded for each completed year of experience as on 30-06-2026, calculated from the last date of the month of passing Diploma in Nursing Examination, subject to a maximum of 10 marks. [p. 8]"
+      }
+    },
+    {
+      "id": "TNPBDN00050",
+      "category": "structured_table",
+      "title": "Table 4 — row 8",
+      "content": "Type of programme: Tie-breaking | Post Basic Diploma Nursing Courses. [p. 4]: Least number of appearances in the final-year Diploma in Nursing Examination; marks in Psychiatry / Midwifery examination; seniority in age. [p. 8]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Type of programme": "Tie-breaking",
+        "Post Basic Diploma Nursing Courses. [p. 4]": "Least number of appearances in the final-year Diploma in Nursing Examination; marks in Psychiatry / Midwifery examination; seniority in age. [p. 8]"
+      }
+    },
+    {
+      "id": "TNPBDN00051",
+      "category": "structured_table",
+      "title": "Table 5 — row 2",
+      "content": "Academic year: Programme | 2026-2027 Session. [p. 1]: Post Basic Diploma Nursing Courses listed in the prospectus. [p. 1]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Programme",
+        "2026-2027 Session. [p. 1]": "Post Basic Diploma Nursing Courses listed in the prospectus. [p. 1]"
+      }
+    },
+    {
+      "id": "TNPBDN00052",
+      "category": "structured_table",
+      "title": "Table 5 — row 3",
+      "content": "Academic year: State | 2026-2027 Session. [p. 1]: Tamil Nadu. The online admission is for the 2026-2027 session in Tamil Nadu Government Medical Colleges. [p. 3]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "State",
+        "2026-2027 Session. [p. 1]": "Tamil Nadu. The online admission is for the 2026-2027 session in Tamil Nadu Government Medical Colleges. [p. 3]"
+      }
+    },
+    {
+      "id": "TNPBDN00053",
+      "category": "structured_table",
+      "title": "Table 5 — row 4",
+      "content": "Academic year: Admission authority | 2026-2027 Session. [p. 1]: Selection Committee, Directorate of Medical Education and Research, #162, E.V.R. Periyar High Road, Kilpauk, Chennai 600 010. [p. 2]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Admission authority",
+        "2026-2027 Session. [p. 1]": "Selection Committee, Directorate of Medical Education and Research, #162, E.V.R. Periyar High Road, Kilpauk, Chennai 600 010. [p. 2]"
+      }
+    },
+    {
+      "id": "TNPBDN00054",
+      "category": "structured_table",
+      "title": "Table 5 — row 5",
+      "content": "Academic year: Official source link | 2026-2027 Session. [p. 1]: www.tnmedicalselection.org [p. 2]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Official source link",
+        "2026-2027 Session. [p. 1]": "www.tnmedicalselection.org [p. 2]"
+      }
+    },
+    {
+      "id": "TNPBDN00055",
+      "category": "structured_table",
+      "title": "Table 5 — row 6",
+      "content": "Academic year: Entrance examination | 2026-2027 Session. [p. 1]: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Entrance examination",
+        "2026-2027 Session. [p. 1]": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPBDN00056",
+      "category": "structured_table",
+      "title": "Table 5 — row 7",
+      "content": "Academic year: Application start date | 2026-2027 Session. [p. 1]: 28 – 08 - 2026 @ 12.1 p.m. [p. 3]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Application start date",
+        "2026-2027 Session. [p. 1]": "28 – 08 - 2026 @ 12.1 p.m. [p. 3]"
+      }
+    },
+    {
+      "id": "TNPBDN00057",
+      "category": "structured_table",
+      "title": "Table 5 — row 8",
+      "content": "Academic year: Application end date | 2026-2027 Session. [p. 1]: 02 – 09 - 2026 upto 5.00 p.m. [p. 3]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Application end date",
+        "2026-2027 Session. [p. 1]": "02 – 09 - 2026 upto 5.00 p.m. [p. 3]"
+      }
+    },
+    {
+      "id": "TNPBDN00058",
+      "category": "structured_table",
+      "title": "Table 5 — row 9",
+      "content": "Academic year: Exam date | 2026-2027 Session. [p. 1]: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Exam date",
+        "2026-2027 Session. [p. 1]": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPBDN00059",
+      "category": "structured_table",
+      "title": "Table 5 — row 10",
+      "content": "Academic year: Expected merit declaration | 2026-2027 Session. [p. 1]: Will be intimated later. [p. 3]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Expected merit declaration",
+        "2026-2027 Session. [p. 1]": "Will be intimated later. [p. 3]"
+      }
+    },
+    {
+      "id": "TNPBDN00060",
+      "category": "structured_table",
+      "title": "Table 5 — row 11",
+      "content": "Academic year: Tentative allotment of seats | 2026-2027 Session. [p. 1]: Will be intimated later. [p. 3]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Tentative allotment of seats",
+        "2026-2027 Session. [p. 1]": "Will be intimated later. [p. 3]"
+      }
+    },
+    {
+      "id": "TNPBDN00061",
+      "category": "structured_table",
+      "title": "Table 5 — row 12",
+      "content": "Academic year: Last date of admission | 2026-2027 Session. [p. 1]: The Date as mentioned in the allotment order of the candidate. [p. 3]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Last date of admission",
+        "2026-2027 Session. [p. 1]": "The Date as mentioned in the allotment order of the candidate. [p. 3]"
+      }
+    },
+    {
+      "id": "TNPBDN00062",
+      "category": "structured_table",
+      "title": "Table 5 — row 13",
+      "content": "Academic year: Counselling dates | 2026-2027 Session. [p. 1]: Counselling schedule will be released only on the official website; the document does not give an exact counselling date. [pp. 8–10]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Counselling dates",
+        "2026-2027 Session. [p. 1]": "Counselling schedule will be released only on the official website; the document does not give an exact counselling date. [pp. 8–10]"
+      }
+    },
+    {
+      "id": "TNPBDN00063",
+      "category": "structured_table",
+      "title": "Table 5 — row 14",
+      "content": "Academic year: Application fee | 2026-2027 Session. [p. 1]: Rs.300/-; SC / SCA / SCC / ST candidates are exempted from the online application processing fee. [pp. 2, 4, 6]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Application fee",
+        "2026-2027 Session. [p. 1]": "Rs.300/-; SC / SCA / SCC / ST candidates are exempted from the online application processing fee. [pp. 2, 4, 6]"
+      }
+    },
+    {
+      "id": "TNPBDN00064",
+      "category": "structured_table",
+      "title": "Table 5 — row 15",
+      "content": "Academic year: Counselling processing fee | 2026-2027 Session. [p. 1]: Rs.250/- through online mode / bank payment portal. [pp. 9–10]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Counselling processing fee",
+        "2026-2027 Session. [p. 1]": "Rs.250/- through online mode / bank payment portal. [pp. 9–10]"
+      }
+    },
+    {
+      "id": "TNPBDN00065",
+      "category": "structured_table",
+      "title": "Table 5 — row 16",
+      "content": "Academic year: Quota and reservation rules | 2026-2027 Session. [p. 1]: Open Competition 31%; Backward Class 30%; Most Backward / Denotified Community 20%; Scheduled Caste 18%; Scheduled Tribe 1%; BC Muslims 3.5% within BC; 16% of the SC 18% quota earmarked to Arunthathiyar Community. [p. 10]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Quota and reservation rules",
+        "2026-2027 Session. [p. 1]": "Open Competition 31%; Backward Class 30%; Most Backward / Denotified Community 20%; Scheduled Caste 18%; Scheduled Tribe 1%; BC Muslims 3.5% within BC; 16% of the SC 18% quota earmarked to Arunthathiyar Community. [p. 10]"
+      }
+    },
+    {
+      "id": "TNPBDN00066",
+      "category": "structured_table",
+      "title": "Table 5 — row 17",
+      "content": "Academic year: Course seat categories | 2026-2027 Session. [p. 1]: Critical Care, Neonatal and Psychiatry: Service candidates 50%, Non-Service candidates 50%. Gerontology, Hematology, Oncology, Palliative Care, Paediatrics, Emergency & Disaster, Neurology, Operation Room, Burns & Reconstructive Surgery, Orthopaedic & Rehabilitation: Service candidates 75%, Non-Service candidates 25%. [pp. 11–12]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Course seat categories",
+        "2026-2027 Session. [p. 1]": "Critical Care, Neonatal and Psychiatry: Service candidates 50%, Non-Service candidates 50%. Gerontology, Hematology, Oncology, Palliative Care, Paediatrics, Emergency & Disaster, Neurology, Operation Room, Burns & Reconstructive Surgery, Orthopaedic & Rehabilitation: Service candidates 75%, Non-Service candidates 25%. [pp. 11–12]"
+      }
+    },
+    {
+      "id": "TNPBDN00067",
+      "category": "structured_table",
+      "title": "Table 5 — row 18",
+      "content": "Academic year: Special category | 2026-2027 Session. [p. 1]: 5% of total seats available in Government Colleges are reserved for Differently Abled candidates. Candidates with locomotor disability of lower extremity 40% to 50% alone are considered under this category. [p. 15]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Special category",
+        "2026-2027 Session. [p. 1]": "5% of total seats available in Government Colleges are reserved for Differently Abled candidates. Candidates with locomotor disability of lower extremity 40% to 50% alone are considered under this category. [p. 15]"
+      }
+    },
+    {
+      "id": "TNPBDN00068",
+      "category": "structured_table",
+      "title": "Table 5 — row 19",
+      "content": "Academic year: Rounds | 2026-2027 Session. [p. 1]: Candidates who did not participate or were not allotted seats in the 1st round can participate in subsequent rounds. Candidates who joined in the course during 1st phase are eligible for subsequent phases for re-allotment. Special Category counselling is before General Category; there is no re-allotment / change of college for Special Category. [pp. 9–10]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Rounds",
+        "2026-2027 Session. [p. 1]": "Candidates who did not participate or were not allotted seats in the 1st round can participate in subsequent rounds. Candidates who joined in the course during 1st phase are eligible for subsequent phases for re-allotment. Special Category counselling is before General Category; there is no re-allotment / change of college for Special Category. [pp. 9–10]"
+      }
+    },
+    {
+      "id": "TNPBDN00069",
+      "category": "structured_table",
+      "title": "Table 5 — row 20",
+      "content": "Academic year: Choice / transfer rules | 2026-2027 Session. [p. 1]: Candidates choose colleges on merit and availability. If a candidate opts out of a seat during counselling, the seat cannot be claimed later in the current session. Individual and mutual college transfers are not entertained. [p. 9]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Choice / transfer rules",
+        "2026-2027 Session. [p. 1]": "Candidates choose colleges on merit and availability. If a candidate opts out of a seat during counselling, the seat cannot be claimed later in the current session. Individual and mutual college transfers are not entertained. [p. 9]"
+      }
+    },
+    {
+      "id": "TNPBDN00070",
+      "category": "structured_table",
+      "title": "Table 5 — row 21",
+      "content": "Academic year: Required documents | 2026-2027 Session. [p. 1]: Higher Secondary course Mark Sheet; Diploma in Nursing Mark Sheets for 1st, 2nd and 3rd Year with internship mark sheet; Midwifery / Psychiatry Nursing Mark Sheet; Transfer Certificate; Nativity Certificate where necessary; Permanent Community Certificate / Card where necessary; Provisional / Completion Diploma in Nursing Certificate; Permanent Registration Certificate in General Nursing and Midwifery / Psychiatry Nursing registered with Tamil Nadu Nurses and Midwives Council; Service Certificate for service candidates. [pp. 6–7]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Required documents",
+        "2026-2027 Session. [p. 1]": "Higher Secondary course Mark Sheet; Diploma in Nursing Mark Sheets for 1st, 2nd and 3rd Year with internship mark sheet; Midwifery / Psychiatry Nursing Mark Sheet; Transfer Certificate; Nativity Certificate where necessary; Permanent Community Certificate / Card where necessary; Provisional / Completion Diploma in Nursing Certificate; Permanent Registration Certificate in General Nursing and Midwifery / Psychiatry Nursing registered with Tamil Nadu Nurses and Midwives Council; Service Certificate for service candidates. [pp. 6–7]"
+      }
+    },
+    {
+      "id": "TNPBDN00071",
+      "category": "structured_table",
+      "title": "Table 5 — row 22",
+      "content": "Academic year: Community documents | 2026-2027 Session. [p. 1]: BC, BCM, MBC/DNC, SC and SCA candidates should upload original community certificate issued by the competent Revenue Authority. ST candidates should upload permanent community card from the respective Revenue Divisional Officer. Other-State community certificates are not considered and such candidates are treated as Open Competition category. [p. 7]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Community documents",
+        "2026-2027 Session. [p. 1]": "BC, BCM, MBC/DNC, SC and SCA candidates should upload original community certificate issued by the competent Revenue Authority. ST candidates should upload permanent community card from the respective Revenue Divisional Officer. Other-State community certificates are not considered and such candidates are treated as Open Competition category. [p. 7]"
+      }
+    },
+    {
+      "id": "TNPBDN00072",
+      "category": "structured_table",
+      "title": "Table 5 — row 23",
+      "content": "Academic year: Medical admission requirement | 2026-2027 Session. [p. 1]: Selected candidates undergo Medical Examination at the allotted College. Only candidates found medically fit are admitted. [p. 17]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Medical admission requirement",
+        "2026-2027 Session. [p. 1]": "Selected candidates undergo Medical Examination at the allotted College. Only candidates found medically fit are admitted. [p. 17]"
+      }
+    },
+    {
+      "id": "TNPBDN00073",
+      "category": "structured_table",
+      "title": "Table 5 — row 24",
+      "content": "Academic year: Hepatitis-B | 2026-2027 Session. [p. 1]: All candidates selected for admission to first year Post Basic Diploma Nursing courses should take Hepatitis-B vaccine before admission and produce the certificate in Annexure-III. [p. 17]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Hepatitis-B",
+        "2026-2027 Session. [p. 1]": "All candidates selected for admission to first year Post Basic Diploma Nursing courses should take Hepatitis-B vaccine before admission and produce the certificate in Annexure-III. [p. 17]"
+      }
+    },
+    {
+      "id": "TNPBDN00074",
+      "category": "structured_table",
+      "title": "Table 5 — row 25",
+      "content": "Academic year: Fees | 2026-2027 Session. [p. 1]: Government Colleges: Tuition fees Rs.15,000/- per year; Other fees Rs.5,000/- per year. Registration fee and Caution Deposit will be collected as per rules in force. SC / SCA / ST candidates are exempted from tuition fee. Differently Abled selected candidates are exempted from tuition fee and special fee. [p. 16]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Fees",
+        "2026-2027 Session. [p. 1]": "Government Colleges: Tuition fees Rs.15,000/- per year; Other fees Rs.5,000/- per year. Registration fee and Caution Deposit will be collected as per rules in force. SC / SCA / ST candidates are exempted from tuition fee. Differently Abled selected candidates are exempted from tuition fee and special fee. [p. 16]"
+      }
+    },
+    {
+      "id": "TNPBDN00075",
+      "category": "structured_table",
+      "title": "Table 5 — row 26",
+      "content": "Academic year: Agreement bond | 2026-2027 Session. [p. 1]: Government of Tamil Nadu employees shall execute an agreement to serve the Government of Tamil Nadu till superannuation after successful completion; if they fail, the pay and allowances paid during study will be recovered. [p. 16]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Academic year": "Agreement bond",
+        "2026-2027 Session. [p. 1]": "Government of Tamil Nadu employees shall execute an agreement to serve the Government of Tamil Nadu till superannuation after successful completion; if they fail, the pay and allowances paid during study will be recovered. [p. 16]"
+      }
+    },
+    {
+      "id": "TNPBDN00076",
+      "category": "structured_table",
+      "title": "Table 6 — row 2",
+      "content": "column_1: Post Basic Diploma in Critical Care Speciality Nursing | column_2: Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai | column_3: Government | column_4: Not specified in this document | column_5: 10 | column_6: 20 | column_7: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Critical Care Speciality Nursing",
+        "column_2": "Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "10",
+        "column_6": "20",
+        "column_7": "p. 11"
+      }
+    },
+    {
+      "id": "TNPBDN00077",
+      "category": "structured_table",
+      "title": "Table 6 — row 3",
+      "content": "column_1: Post Basic Diploma in Critical Care Speciality Nursing | column_2: College of Nursing, Chengalpattu Medical College, Chengalpattu | column_3: Government | column_4: Not specified in this document | column_5: 10 | column_6: 20 | column_7: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Critical Care Speciality Nursing",
+        "column_2": "College of Nursing, Chengalpattu Medical College, Chengalpattu",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "10",
+        "column_6": "20",
+        "column_7": "p. 11"
+      }
+    },
+    {
+      "id": "TNPBDN00078",
+      "category": "structured_table",
+      "title": "Table 6 — row 4",
+      "content": "column_1: Post Basic Diploma in Critical Care Speciality Nursing | column_2: College of Nursing, Government Medical College, Theni | column_3: Government | column_4: Not specified in this document | column_5: 10 | column_6: 20 | column_7: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Critical Care Speciality Nursing",
+        "column_2": "College of Nursing, Government Medical College, Theni",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "10",
+        "column_6": "20",
+        "column_7": "p. 11"
+      }
+    },
+    {
+      "id": "TNPBDN00079",
+      "category": "structured_table",
+      "title": "Table 6 — row 5",
+      "content": "column_1: Post Basic Diploma in Critical Care Speciality Nursing | column_2: College of Nursing, Government Mohan Kumaramangalam Medical College, Salem | column_3: Government | column_4: Not specified in this document | column_5: 10 | column_6: 20 | column_7: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Critical Care Speciality Nursing",
+        "column_2": "College of Nursing, Government Mohan Kumaramangalam Medical College, Salem",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "10",
+        "column_6": "20",
+        "column_7": "p. 11"
+      }
+    },
+    {
+      "id": "TNPBDN00080",
+      "category": "structured_table",
+      "title": "Table 6 — row 6",
+      "content": "column_1: Post Basic Diploma in Critical Care Speciality Nursing | column_2: College of Nursing, Government Madurai Medical College, Madurai | column_3: Government | column_4: Not specified in this document | column_5: 10 | column_6: 20 | column_7: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Critical Care Speciality Nursing",
+        "column_2": "College of Nursing, Government Madurai Medical College, Madurai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "10",
+        "column_6": "20",
+        "column_7": "p. 11"
+      }
+    },
+    {
+      "id": "TNPBDN00081",
+      "category": "structured_table",
+      "title": "Table 6 — row 7",
+      "content": "column_1: Post Basic Diploma in Neonatal Nursing | column_2: Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai | column_3: Government | column_4: Not specified in this document | column_5: 10 | column_6: 20 | column_7: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Neonatal Nursing",
+        "column_2": "Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "10",
+        "column_6": "20",
+        "column_7": "p. 11"
+      }
+    },
+    {
+      "id": "TNPBDN00082",
+      "category": "structured_table",
+      "title": "Table 6 — row 8",
+      "content": "column_1: Post Basic Diploma in Neonatal Nursing | column_2: College of Nursing, Chengalpattu Medical College, Chengalpattu | column_3: Government | column_4: Not specified in this document | column_5: 10 | column_6: 20 | column_7: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Neonatal Nursing",
+        "column_2": "College of Nursing, Chengalpattu Medical College, Chengalpattu",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "10",
+        "column_6": "20",
+        "column_7": "p. 11"
+      }
+    },
+    {
+      "id": "TNPBDN00083",
+      "category": "structured_table",
+      "title": "Table 6 — row 9",
+      "content": "column_1: Post Basic Diploma in Neonatal Nursing | column_2: College of Nursing, Government Madurai Medical College, Madurai | column_3: Government | column_4: Not specified in this document | column_5: 10 | column_6: 20 | column_7: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Neonatal Nursing",
+        "column_2": "College of Nursing, Government Madurai Medical College, Madurai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "10",
+        "column_6": "20",
+        "column_7": "p. 11"
+      }
+    },
+    {
+      "id": "TNPBDN00084",
+      "category": "structured_table",
+      "title": "Table 6 — row 10",
+      "content": "column_1: Post Basic Diploma in Psychiatry Nursing | column_2: Institute of Mental Health | column_3: Government | column_4: Not specified in this document | column_5: 5 | column_6: 10 | column_7: p. 12",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Psychiatry Nursing",
+        "column_2": "Institute of Mental Health",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "5",
+        "column_6": "10",
+        "column_7": "p. 12"
+      }
+    },
+    {
+      "id": "TNPBDN00085",
+      "category": "structured_table",
+      "title": "Table 6 — row 11",
+      "content": "column_1: Post Basic Diploma in Gerontology Nursing (PBDGN) | column_2: Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 12",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Gerontology Nursing (PBDGN)",
+        "column_2": "Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 12"
+      }
+    },
+    {
+      "id": "TNPBDN00086",
+      "category": "structured_table",
+      "title": "Table 6 — row 12",
+      "content": "column_1: Post Basic Diploma in Gerontology Nursing (PBDGN) | column_2: College of Nursing, Government Madurai Medical College, Madurai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 12",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Gerontology Nursing (PBDGN)",
+        "column_2": "College of Nursing, Government Madurai Medical College, Madurai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 12"
+      }
+    },
+    {
+      "id": "TNPBDN00087",
+      "category": "structured_table",
+      "title": "Table 6 — row 13",
+      "content": "column_1: Post Basic Diploma in Hematology Speciality Nursing (PBDHN) | column_2: Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai | column_3: Government | column_4: Not specified in this document | column_5: 7 | column_6: 3 | column_7: 10 | column_8: p. 12",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Hematology Speciality Nursing (PBDHN)",
+        "column_2": "Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "7",
+        "column_6": "3",
+        "column_7": "10",
+        "column_8": "p. 12"
+      }
+    },
+    {
+      "id": "TNPBDN00088",
+      "category": "structured_table",
+      "title": "Table 6 — row 14",
+      "content": "column_1: Post Basic Diploma in Oncology Nursing (PBDON) | column_2: Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 13",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Oncology Nursing (PBDON)",
+        "column_2": "Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 13"
+      }
+    },
+    {
+      "id": "TNPBDN00089",
+      "category": "structured_table",
+      "title": "Table 6 — row 15",
+      "content": "column_1: Post Basic Diploma in Oncology Nursing (PBDON) | column_2: College of Nursing, Government Madurai Medical College, Madurai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 13",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Oncology Nursing (PBDON)",
+        "column_2": "College of Nursing, Government Madurai Medical College, Madurai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 13"
+      }
+    },
+    {
+      "id": "TNPBDN00090",
+      "category": "structured_table",
+      "title": "Table 6 — row 16",
+      "content": "column_1: Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN) | column_2: Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 13",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN)",
+        "column_2": "Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 13"
+      }
+    },
+    {
+      "id": "TNPBDN00091",
+      "category": "structured_table",
+      "title": "Table 6 — row 17",
+      "content": "column_1: Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN) | column_2: College of Nursing, Government Madurai Medical College, Madurai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 13",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Palliative Care Speciality Nursing (PBDPCSN)",
+        "column_2": "College of Nursing, Government Madurai Medical College, Madurai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 13"
+      }
+    },
+    {
+      "id": "TNPBDN00092",
+      "category": "structured_table",
+      "title": "Table 6 — row 18",
+      "content": "column_1: Post Basic Diploma in Cardiothoracic Speciality Nursing (PBDCSN) | column_2: Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 13",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Cardiothoracic Speciality Nursing (PBDCSN)",
+        "column_2": "Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 13"
+      }
+    },
+    {
+      "id": "TNPBDN00093",
+      "category": "structured_table",
+      "title": "Table 6 — row 19",
+      "content": "column_1: Post Basic Diploma in Burns and Reconstructive Surgery Speciality Nursing (PBDBSN) | column_2: Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 13",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Burns and Reconstructive Surgery Speciality Nursing (PBDBSN)",
+        "column_2": "Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 13"
+      }
+    },
+    {
+      "id": "TNPBDN00094",
+      "category": "structured_table",
+      "title": "Table 6 — row 20",
+      "content": "column_1: Post Basic Diploma in Orthopedic and Rehabilitation Speciality Nursing (PBDO&RSN) | column_2: Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 14",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Orthopedic and Rehabilitation Speciality Nursing (PBDO&RSN)",
+        "column_2": "Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 14"
+      }
+    },
+    {
+      "id": "TNPBDN00095",
+      "category": "structured_table",
+      "title": "Table 6 — row 21",
+      "content": "column_1: Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN) | column_2: Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 14",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN)",
+        "column_2": "Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 14"
+      }
+    },
+    {
+      "id": "TNPBDN00096",
+      "category": "structured_table",
+      "title": "Table 6 — row 22",
+      "content": "column_1: Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN) | column_2: College of Nursing, Government Madurai Medical College, Madurai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 14",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Paediatric Speciality Nursing (PBDPSN)",
+        "column_2": "College of Nursing, Government Madurai Medical College, Madurai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 14"
+      }
+    },
+    {
+      "id": "TNPBDN00097",
+      "category": "structured_table",
+      "title": "Table 6 — row 23",
+      "content": "column_1: Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN) | column_2: Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 14",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN)",
+        "column_2": "Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 14"
+      }
+    },
+    {
+      "id": "TNPBDN00098",
+      "category": "structured_table",
+      "title": "Table 6 — row 24",
+      "content": "column_1: Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN) | column_2: College of Nursing, Government Madurai Medical College, Madurai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 14",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Emergency and Disaster Speciality Nursing (PBDE&DSN)",
+        "column_2": "College of Nursing, Government Madurai Medical College, Madurai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 14"
+      }
+    },
+    {
+      "id": "TNPBDN00099",
+      "category": "structured_table",
+      "title": "Table 6 — row 25",
+      "content": "column_1: Post Basic Diploma in Operation Room Nursing (PBDORN) | column_2: Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 14",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Operation Room Nursing (PBDORN)",
+        "column_2": "Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 14"
+      }
+    },
+    {
+      "id": "TNPBDN00100",
+      "category": "structured_table",
+      "title": "Table 6 — row 26",
+      "content": "column_1: Post Basic Diploma in Neurology Nursing (PBDNN) | column_2: Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 15",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Neurology Nursing (PBDNN)",
+        "column_2": "Tamilnadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 15"
+      }
+    },
+    {
+      "id": "TNPBDN00101",
+      "category": "structured_table",
+      "title": "Table 6 — row 27",
+      "content": "column_1: Post Basic Diploma in Neonatal Nursing | column_2: College of Nursing, Government Madurai Medical College, Madurai | column_3: Government | column_4: Not specified in this document | column_5: 15 | column_6: 5 | column_7: 20 | column_8: p. 15",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "column_1": "Post Basic Diploma in Neonatal Nursing",
+        "column_2": "College of Nursing, Government Madurai Medical College, Madurai",
+        "column_3": "Government",
+        "column_4": "Not specified in this document",
+        "column_5": "15",
+        "column_6": "5",
+        "column_7": "20",
+        "column_8": "p. 15"
+      }
+    },
+    {
+      "id": "TNPBDN00102",
+      "category": "structured_table",
+      "title": "Table 7 — row 2",
+      "content": "Eligibility registration: RNRM | Candidates must be registered as Nurse & Midwife in the Tamil Nadu Nurses and Midwives Council or any other State Nursing Council. [p. 5]: Candidates should have obtained a certificate in General Nursing and Midwifery and be registered as Registered Nurse and Registered Midwife (RNRM) or its equivalent with the Tamil Nadu Nurses and Midwives Council or any other State Nursing Council. [p. 5]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 7",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Eligibility registration": "RNRM",
+        "Candidates must be registered as Nurse & Midwife in the Tamil Nadu Nurses and Midwives Council or any other State Nursing Council. [p. 5]": "Candidates should have obtained a certificate in General Nursing and Midwifery and be registered as Registered Nurse and Registered Midwife (RNRM) or its equivalent with the Tamil Nadu Nurses and Midwives Council or any other State Nursing Council. [p. 5]"
+      }
+    },
+    {
+      "id": "TNPBDN00103",
+      "category": "structured_table",
+      "title": "Table 7 — row 3",
+      "content": "Eligibility registration: Application document | Candidates must be registered as Nurse & Midwife in the Tamil Nadu Nurses and Midwives Council or any other State Nursing Council. [p. 5]: Permanent Registration Certificate in General Nursing and Midwifery / Psychiatry Nursing registered with the Tamil Nadu Nurses and Midwives Council is required. [p. 7]",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 7",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Eligibility registration": "Application document",
+        "Candidates must be registered as Nurse & Midwife in the Tamil Nadu Nurses and Midwives Council or any other State Nursing Council. [p. 5]": "Permanent Registration Certificate in General Nursing and Midwifery / Psychiatry Nursing registered with the Tamil Nadu Nurses and Midwives Council is required. [p. 7]"
+      }
+    },
+    {
+      "id": "TNPBDN00104",
+      "category": "structured_table",
+      "title": "Table 7 — row 4",
+      "content": "Eligibility registration: Post-course registration | Candidates must be registered as Nurse & Midwife in the Tamil Nadu Nurses and Midwives Council or any other State Nursing Council. [p. 5]: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 7",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Eligibility registration": "Post-course registration",
+        "Candidates must be registered as Nurse & Midwife in the Tamil Nadu Nurses and Midwives Council or any other State Nursing Council. [p. 5]": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPBDN00105",
+      "category": "structured_table",
+      "title": "Table 8 — row 2",
+      "content": "Put in Word: Eligibility, admission process, registration requirements, fees, reservation rules, duration and rules. | Keep in Excel instead: Long college lists with seats and districts.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Put in Word": "Eligibility, admission process, registration requirements, fees, reservation rules, duration and rules.",
+        "Keep in Excel instead": "Long college lists with seats and districts."
+      }
+    },
+    {
+      "id": "TNPBDN00106",
+      "category": "structured_table",
+      "title": "Table 8 — row 3",
+      "content": "Put in Word: Programme-level rules and admission instructions. | Keep in Excel instead: Rank lists, allotments and vacancy positions.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_Diploma_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Tamil Nadu Post Basic Diploma Nursing Courses",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "government_prospectus_pdf_only_extraction"
+      },
+      "structured_data": {
+        "Put in Word": "Programme-level rules and admission instructions.",
+        "Keep in Excel instead": "Rank lists, allotments and vacancy positions."
+      }
+    }
+  ]
+}

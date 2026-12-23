@@ -1,0 +1,384 @@
+{
+  "document_type": "counselling_schedule",
+  "document_title": "Selection Committee Counselling Schedule",
+  "source_file": "SCHEDULE.docx",
+  "source_authority": "Directorate of Medical Education & Research, Chennai – 10",
+  "academic_session": "2026-2027",
+  "course_scope": [
+    "B.Sc. Nursing",
+    "B.Pharm",
+    "BASLP",
+    "Allied & Healthcare UG Degree Courses"
+  ],
+  "timezone": "Asia/Kolkata",
+  "versioning": {
+    "version": 1,
+    "publication_status": "tentative_as_stated_in_source",
+    "revision_date": null,
+    "supersedes_version": null,
+    "notes": "No publication or revision date was specified in the source document. Update this metadata only when verified from an official notice."
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "authority": "Directorate of Medical Education & Research, Chennai – 10",
+      "title": "Tentative Online Counselling Schedule for B.Sc Nursing, B Pharm, BASLP, Allied & Healthcare UG Degree Courses",
+      "session": "2026–2027",
+      "scope": "Special category and general category candidates; government seats in government colleges",
+      "schedule": [
+        {
+          "process": "Registration / Payment and Choice Filling & Locking",
+          "from": "29-08-2026 12:01 PM",
+          "to": "01-09-2026 05:00 PM",
+          "rank_range": "GR 001 to GR 20733",
+          "total_mark_range": "200.00 to 160.00"
+        },
+        {
+          "process": "Result",
+          "date": "03-09-2026"
+        },
+        {
+          "process": "Download of Provisional Allotment Order",
+          "date": "04-09-2026"
+        },
+        {
+          "process": "Reporting",
+          "from": "04-09-2026",
+          "to": "08-09-2026 05:00 PM"
+        }
+      ],
+      "notes": [
+        "All candidates of special category in the Eligible List available on the official website must participate irrespective of rank."
+      ],
+      "instructions": [
+        "Do not share login ID, password, or OTP.",
+        "Processing fee: non-refundable Rs. 250 via debit card, credit card, or net banking.",
+        "Candidates should be careful while filling choices.",
+        "Seat matrix will be available on the official websites.",
+        "The Selection Committee is not responsible for connectivity errors.",
+        "Admission is based on rank applying the rule of reservation through online counselling.",
+        "Differently abled candidates are instructed to lock the courses opted for irrespective of rank.",
+        "Counselling procedures will be published on the official website.",
+        "Locked choices cannot be changed later; changes of branch or college are not permitted after exercising options.",
+        "Selected candidates must submit a self-declaration form at reporting.",
+        "Candidates must download the provisional allotment order and join within the stipulated time.",
+        "Candidates must present original certificates and scanned copies at joining.",
+        "Failure to report by the deadline results in cancellation without further notice."
+      ]
+    },
+    {
+      "round": 2,
+      "authority": "Directorate of Medical Education & Research, Chennai – 10",
+      "title": "Tentative Round 2 Online Counselling Schedule for B.Sc Nursing, B Pharm, BASLP, Allied & Healthcare UG Degree Courses",
+      "session": "2026–2027",
+      "scope": "Re-allotment/allotment for government seats in government colleges and government quota seats in self-financing colleges",
+      "schedule": [
+        {
+          "process": "Registration / Payment",
+          "from": "11-09-2026 01:00 PM",
+          "to": "12-09-2026 05:00 PM",
+          "rank_range": "GR 001 to GR 65475",
+          "total_mark_range": "200.00 to 75.50"
+        },
+        {
+          "process": "Choice Filling & Locking",
+          "from": "13-09-2026 10:00 AM",
+          "to": "15-09-2026 05:00 PM"
+        },
+        {
+          "process": "Result of Round-2",
+          "date": "17-09-2026"
+        },
+        {
+          "process": "Download of Provisional Allotment Order",
+          "from": "18-09-2026",
+          "to": "21-09-2026 03:00 PM"
+        },
+        {
+          "process": "Reporting",
+          "deadline": "21-09-2026 05:00 PM"
+        }
+      ],
+      "issuing_authority": "Additional Director of Medical Education & Research / Secretary, Selection Committee, Directorate of Medical Education & Research, Kilpauk, Chennai-10",
+      "instructions": [
+        "Do not share login ID, password, or OTP.",
+        "Processing fee: non-refundable Rs. 250 via debit card, credit card, or net banking.",
+        "Candidates who registered in previous rounds and paid Rs. 250 need not pay again.",
+        "Candidates seeking re-allotment must register, fill fresh choices, and lock them; the Round 1 seat becomes available for choice filling.",
+        "Candidates upgraded from a Round 1 seat must vacate the previous seat and cannot retain it.",
+        "Candidates registered but not allotted in government medical colleges in phase one, and candidates who did not register in phase one, may participate.",
+        "Re-allotment from self-financing colleges to government colleges is allowed in subsequent rounds.",
+        "Re-allotment within self-financing colleges is not allowed in subsequent rounds.",
+        "Candidates should be careful while filling choices.",
+        "Seat matrix will be available on the official websites.",
+        "The Selection Committee is not responsible for connectivity errors.",
+        "Admission is based on rank applying the rule of reservation through online counselling.",
+        "Counselling procedures will be published on the official website.",
+        "Locked choices cannot be changed later; changes of branch or college are not permitted after exercising options.",
+        "Selected candidates must submit a self-declaration form at reporting.",
+        "Candidates must download the provisional allotment order and join within the stipulated time.",
+        "Candidates must present original certificates and scanned copies at joining.",
+        "Failure to report by the deadline results in cancellation without further notice."
+      ]
+    }
+  ],
+  "general_instructions": [
+    "In case of doubt, the English version is final."
+  ],
+  "source_content": {
+    "paragraphs": [
+      "SELECTION COMMITTEE R1",
+      "DIRECTORATE OF MEDICAL EDUCATION & RESEARCH, CHENNAI – 10",
+      "TENTATIVE ONLINE COUNSELLING SCHEDULE FOR B SC NURSING, B PHARM, BASLP, ALLIED & HEALTHCARE UG DEGREE COURSE FOR ALL SPECIAL CATEGORY & GENERAL CATEGORY CANDIDATES ONLY FOR GOVERNMENT SEATS IN GOVERNMENT COLLEGES (2026–2027 SESSION)",
+      "Counselling Schedule (Round 1)",
+      "NOTE:",
+      "All candidates of special category in the Eligible List available irrespective of their ranks in the official website have to participate in this counselling.",
+      "INSTRUCTIONS",
+      "DON’T SHARE YOUR LOGIN ID, PASSWORD AND OTP WITH OTHERS",
+      "Processing Fee:",
+      "Candidates who are participating in the online counselling for B.Sc Nursing, B Pharm, BASLP and Allied & Healthcare Degree Courses will have to remit a non-refundable amount of Rs. 250/- through online as a processing fee, via Debit Card / Credit Card / Net Banking.",
+      "(Tamil: இணையதள வழியாக கலந்தாய்வில் பங்குபெறுபவர்கள் அதற்கான செயல்முறை கட்டணமாக ரூபாய் இருநூற்று ஐம்பதை வங்கிக்கு பணம் செலுத்தும் இணையமுகப்பு மூலம் இணையதளத்தில் செலுத்தவேண்டும்.)",
+      "Choice Filling Caution:",
+      "Candidates should be careful while choice filling.",
+      "(Tamil: விண்ணப்பதாரர்கள் பட்டப்படிப்புகளுக்கான இடங்கள் மற்றும் கல்லூரியை தேர்வு செய்யும்போது கவனத்துடன் இருக்க வேண்டும்.)",
+      "Seat Matrix:",
+      "Seat Matrix for B.Sc Nursing, B Pharm, BASLP and Allied & Healthcare Degree Courses will be available on the official websites.",
+      "(Tamil: மருத்துவம் சார்ந்த பட்டப்படிப்புகளுக்கான இடங்கள் மற்றும் கல்லூரிகள் இணையதளத்தில் வெளியிடப்படும்.)",
+      "Connectivity:",
+      "Selection committee does not take responsibility for connectivity errors.",
+      "(Tamil: இணையதள இணைப்பு பிழைக்கு தேர்வுக்குழு பொறுப்பேற்காது.)",
+      "Basis of Admission:",
+      "Admission to B.Sc Nursing, B Pharm, BASLP and Allied & Healthcare Degree courses shall be made by the ONLINE COUNSELLING on the basis of rank by applying the rule of reservation.",
+      "(Tamil: மருத்துவம் சார்ந்த பட்ட படிப்புகளுக்கான சேர்க்கை இணையதள கலந்தாய்வு மூலமாக தரவரிசையின் அடிப்படை மற்றும் இடஒதுக்கீடு விதிகளின் படியும் நடைபெறும்.)",
+      "Differently Abled Candidates:",
+      "Differently abled candidates are instructed to choice lock the courses opted by them irrespective of their ranks.",
+      "(Tamil: மாற்றுத்திறனாளி விண்ணப்பதாரர்கள் தங்கள் தரவரிசைப்படி அவர்கள் தேர்ந்தெடுத்த படிப்புகளை தேர்வு செய்ய அறிவுறுத்தப்படுகிறார்கள்.)",
+      "Counselling Procedures:",
+      "The procedures for the online counselling will be published on the official website.",
+      "(Tamil: இணையதள கலந்தாய்வு வழிமுறை இணையதளத்தில் வெளியிடப்படும்.)",
+      "Locking of Choices:",
+      "Once the candidate locks his/her choice during the online counselling, it cannot be changed later. Request for change of Branch / College, from one to another is not permitted after an option has been exercised.",
+      "Tamil: விண்ணப்பதாரர்கள் இணையதள கலந்தாய்வின் போது ஒருமுறை தங்களுடைய விருப்ப கல்லூரிகள் மற்றும் படப்பிரிவுகளை உறுதி செய்து விட்டால் (Choice lock) பின்னர் மாற்ற இயலாது.)",
+      "Self-Declaration Form:",
+      "The candidate selected for admission should give a self-declaration form at the time of reporting to the concerned College stating that he/she is liable for forfeiture of selection/admission if suppression of facts or misinterpretation is found at any time during or after admission to the course.",
+      "(Tamil: தேர்வு செய்யப்பட்ட விண்ணப்பதாரர் தனக்கான கல்லூரியில் சேரும் போது, அவர் சேர்க்கையில் ஏதேனும் தகுதி குறைபாடுகள் மற்றும் தவறானவை என கண்டறியப்பட்டால் அவர் எந்த நேரத்திலும் கல்லூரியிலிருந்து விலக்கப்படலாம் என சுய அறிவிப்பு (Self declaration) அளிக்கப்பட வேண்டும்.)",
+      "Provisional Allotment Order & Joining:",
+      "The allotted candidates should download their provisional allotment order and join the course in the concerned medical college/institution on or before the stipulated date and time.",
+      "(Tamil: முதலாம் கட்ட கலந்தாய்வில் இடம் கிடைத்த விண்ணப்பதாரர்கள், தங்களது தற்காலிக ஒதுக்கீட்டு ஆணையை இணையதள முகவரியிலிருந்து பதிவிறக்கம் செய்ய வேண்டும். பின்னர் அதில் குறிப்பிட்டுள்ள மருத்துவக் கல்லூரியிலோ அல்லது மருத்துவ நிலையத்திலோ குறிப்பிட்ட நாள் மற்றும் நேரத்திற்குள் சேரவேண்டும்.)",
+      "Reporting & Verification:",
+      "The candidates should produce their ORIGINAL CERTIFICATES in person at the time of joining in their selected Colleges along with scanned copies of original certificates to the concerned Colleges.",
+      "(Tamil: ஒதுக்கீடு பெற்ற விண்ணப்பதாரர்கள் தங்களது அசல்  சான்றிதழ்கள் மற்றும் அவற்றின் நகல்களுடன் ஒதுக்கீடு பெற்ற கல்லூரியில் குறிப்பிட்ட நாளில் நேரடியாகச் சென்று சேர வேண்டும்.)",
+      "Forfeiture / Cancellation:",
+      "If you do not report to the Head of the Institution to which you are allotted on or before the time and date specified, your selection and / or admission will be cancelled without any further notice.",
+      "(Tamil: குறித்த தேதி மற்றும் நேரத்தில் தேர்ந்தெடுக்கப்பட்ட கல்லூரிக்கு செல்லாவிட்டால், அவ்விண்ணப்பதாரருடைய சேர்க்கை எவ்வித முன்னறிவிப்புமின்றி ரத்து செய்யப்படும்.)",
+      "Note on Language:",
+      "In case of doubt, the English version is final.",
+      "(Tamil: ஏதாவது சந்தேகம் ஏற்பட்டால் ஆங்கில வடிவில் கொடுக்கப்பட்ட விவரங்களே இறுதியானது.)",
+      "SELECTION COMMITTEE R2",
+      "DIRECTORATE OF MEDICAL EDUCATION & RESEARCH, CHENNAI – 10",
+      "TENTATIVE ROUND 2 ONLINE COUNSELLING SCHEDULE FOR B SC NURSING, B PHARM, BASLP, ALLIED & HEALTHCARE UG DEGREE COURSES",
+      "RE-ALLOTMENT / ALLOTMENT FOR GOVERNMENT SEATS IN GOVERNMENT COLLEGES & ALLOTMENT FOR GOVERNMENT QUOTA SEATS IN SELF-FINANCING COLLEGES (2026–2027 SESSION)",
+      "Counselling Schedule (Round 2)",
+      "Issuing Authority: Additional Director of Medical Education & Research / Secretary, Selection Committee, Directorate of Medical Education & Research, Kilpauk, Chennai-10.",
+      "INSTRUCTIONS",
+      "DON’T SHARE YOUR LOGIN ID, PASSWORD AND OTP WITH OTHERS",
+      "Processing Fee:",
+      "Candidates participating in the online counselling for B.Sc Nursing, B Pharm, BASLP, and Allied & Healthcare Degree Courses must remit a non-refundable amount of Rs. 250/- online as a processing fee via Debit Card / Credit Card / Net Banking.",
+      "Exemption from Fee:",
+      "Candidates who have already registered for previous rounds of online counselling and paid Rs. 250/- as a registration fee need not pay again.",
+      "Re-Allotment Registration:",
+      "Candidates willing to seek re-allotment of courses/colleges must register, fill fresh choices, and lock them. Their previously allotted seat (from Round 1) will be open for choice filling in the 2nd round. (Tamil translation provided in document)",
+      "Vacation of Round 1 Seat on Upgradation:",
+      "Any candidate opting for upgradation from a Round 1 allotted seat who gets an allotment in this round must vacate the previous seat and cannot claim to retain it.",
+      "Eligibility to Participate:",
+      "Candidates registered but not allotted in Government Medical Colleges during the first phase, as well as those who did not register during the first phase, can participate in this online counselling.",
+      "Re-Allotment Between Types of Colleges:",
+      "Re-allotment from Self-Financing colleges to Government Colleges is allowed in subsequent rounds of counselling.",
+      "Re-Allotment Within Self-Financing Colleges:",
+      "Re-allotment within Self-Financing Colleges is NOT allowed in subsequent rounds of counselling.",
+      "Careful Choice Filling: Candidates should be careful while filling choices.",
+      "Seat Matrix:\nThe Seat Matrix for B.Sc Nursing, B Pharm, BASLP, and Allied & Healthcare Degree Courses will be available on the official websites.",
+      "Connectivity Issues:",
+      "The Selection Committee takes no responsibility for connectivity errors.",
+      "Rules of Admission:",
+      "Admission will be conducted through online counselling on the basis of rank by applying the rule of reservation.",
+      "Procedure Publication:",
+      "The procedures for online counselling will be published on the official website.",
+      "Locking Choices:",
+      "Once choices are locked, they cannot be changed later. Requests for change of branch/college are not permitted after options are exercised.",
+      "Self-Declaration Form:",
+      "Selected candidates must submit a self-declaration form when reporting to the college stating that they are liable for forfeiture of selection/admission if suppression of facts or misinterpretation is found at any time.",
+      "Provisional Allotment Order:",
+      "Allotted candidates must download their provisional allotment order and join the course in the concerned institution on or before the stipulated date and time.",
+      "Reporting & Document Submission:",
+      "Candidates must produce their original certificates in person along with scanned copies at the time of joining the allotted college.",
+      "Non-Reporting / Cancellation:",
+      "Failure to report to the Head of the Institution on or before the specified date and time will result in cancellation of selection/admission without further notice.",
+      "Note on Language:",
+      "In case of doubt, the English version is final."
+    ],
+    "tables": [
+      [
+        [
+          "Round",
+          "Process",
+          "From Date & Time",
+          "To Date & Time",
+          "Rank",
+          "Total Mark"
+        ],
+        [
+          "1",
+          "Registration / Payment\n\n\nChoice Filling & Locking",
+          "29-08-2026 @ 12:01 P.M.",
+          "01-09-2026 @ 05:00 P.M.",
+          "FROM GR 001 TO GR 20733",
+          "FROM 200.00 TO 160.00"
+        ],
+        [
+          "",
+          "Result",
+          "03-09-2026",
+          "—",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Download of Provisional Allotment Order",
+          "04-09-2026",
+          "—",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Reporting Date & Time",
+          "FROM 04-09-2026",
+          "TO 08-09-2026 @ 05:00 P.M.",
+          "",
+          ""
+        ]
+      ],
+      [
+        [
+          "Round",
+          "Process",
+          "From Date & Time",
+          "To Date & Time",
+          "Rank",
+          "Total Mark"
+        ],
+        [
+          "2",
+          "Registration / Payment",
+          "11-09-2026 @ 01:00 P.M.",
+          "12-09-2026 @ 05:00 P.M.",
+          "FROM GR 001 TO GR 65475",
+          "FROM 200.00 TO 75.50"
+        ],
+        [
+          "",
+          "Choice Filling & Locking",
+          "13-09-2026 @ 10:00 A.M.",
+          "15-09-2026 @ 05:00 P.M.",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Result of Round-2",
+          "17-09-2026",
+          "—",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Download of Provisional Allotment Order",
+          "From 18-09-2026",
+          "To 21-09-2026 upto 03:00 P.M.",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Reporting Date & Time",
+          "—",
+          "On or Before 21-09-2026 upto 05:00 P.M.",
+          "",
+          ""
+        ]
+      ]
+    ]
+  },
+  "rag_guidance": {
+    "preserve_exact_dates": true,
+    "do_not_assume_schedule_is_current": true,
+    "prefer_latest_verified_official_revision_for_current_deadlines": true,
+    "retain_older_versions_for_historical_queries": true,
+    "temporal_status_rule": "Derive upcoming, ongoing, or past from event dates at query time; do not confuse temporal status with publication status.",
+    "publication_status_values": [
+      "tentative",
+      "confirmed",
+      "revised",
+      "cancelled"
+    ],
+    "temporal_status_values": [
+      "upcoming",
+      "ongoing",
+      "past"
+    ]
+  },
+  "normalized_events": {
+    "1": [
+      {
+        "event": "Registration / Payment and Choice Filling & Locking",
+        "start_datetime": "2026-08-29T12:01:00+05:30",
+        "end_datetime": "2026-09-01T17:00:00+05:30",
+        "rank_range": "GR 001 to GR 20733",
+        "total_mark_range": "200.00 to 160.00"
+      },
+      {
+        "event": "Result",
+        "date": "2026-09-03"
+      },
+      {
+        "event": "Download of Provisional Allotment Order",
+        "date": "2026-09-04"
+      },
+      {
+        "event": "Reporting",
+        "start_date": "2026-09-04",
+        "end_datetime": "2026-09-08T17:00:00+05:30"
+      }
+    ],
+    "2": [
+      {
+        "event": "Registration / Payment",
+        "start_datetime": "2026-09-11T13:00:00+05:30",
+        "end_datetime": "2026-09-12T17:00:00+05:30",
+        "rank_range": "GR 001 to GR 65475",
+        "total_mark_range": "200.00 to 75.50"
+      },
+      {
+        "event": "Choice Filling & Locking",
+        "start_datetime": "2026-09-13T10:00:00+05:30",
+        "end_datetime": "2026-09-15T17:00:00+05:30"
+      },
+      {
+        "event": "Result of Round-2",
+        "date": "2026-09-17"
+      },
+      {
+        "event": "Download of Provisional Allotment Order",
+        "start_date": "2026-09-18",
+        "end_datetime": "2026-09-21T15:00:00+05:30"
+      },
+      {
+        "event": "Reporting Deadline",
+        "datetime": "2026-09-21T17:00:00+05:30"
+      }
+    ]
+  }
+}

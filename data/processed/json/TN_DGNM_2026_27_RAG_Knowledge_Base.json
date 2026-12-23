@@ -1,0 +1,4186 @@
+{
+  "knowledge_base": "Tamil Nadu DGNM 2026-2027 RAG Knowledge Base",
+  "schema_version": "1.0",
+  "source_document": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+  "document_title": "Tamil Nadu DGNM 2026–2027 PDF-Only Extracted Student & Admission Document",
+  "dataset_scope": {
+    "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+    "state": "Tamil Nadu",
+    "academic_year": "2026-2027",
+    "scope_description": "Tamil Nadu DGNM admission prospectus details extracted only from the supplied PDF-extraction DOCX, including eligibility, admission and counselling, reservations, fees, documents, institutions, seat matrix, and source-stated omissions.",
+    "source_restriction": "No outside knowledge added. Information not specified in the source remains explicitly marked as not specified."
+  },
+  "rag_ingestion_notes": [
+    "Use this knowledge base for Tamil Nadu DGNM 2026-2027 admission questions.",
+    "Do not merge with B.Sc. Nursing or Nurse Practitioner in Critical Care datasets; programme scope differs.",
+    "Preserve source-stated eligibility rules, dates, percentages, fees, seat counts, and exceptions exactly.",
+    "Institution table fields University and District are marked as not specified where the source extraction does not provide separate fields; do not infer them.",
+    "Page numbers are included only where the source extraction provides a reliable page reference.",
+    "The source contains admission-prospectus information; curriculum, post-course registration, qualification awarded, higher-study pathways and other absent details are not supplied by this document."
+  ],
+  "record_count": 128,
+  "records": [
+    {
+      "id": "TNDGNM00001",
+      "category": "source_details",
+      "title": "Programme name",
+      "content": "Programme name: Diploma in General Nursing and Midwifery (DGNM) Course (p. 1).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "programme name"
+      ],
+      "structured_data": {
+        "field": "Programme name",
+        "value": "Diploma in General Nursing and Midwifery (DGNM) Course (p. 1)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "1. Source Details",
+        "table_number": 1,
+        "row_number": 1,
+        "page_number": "1"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00002",
+      "category": "source_details",
+      "title": "State",
+      "content": "State: Tamil Nadu (p. 1).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "state"
+      ],
+      "structured_data": {
+        "field": "State",
+        "value": "Tamil Nadu (p. 1)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "1. Source Details",
+        "table_number": 1,
+        "row_number": 2,
+        "page_number": "1"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00003",
+      "category": "source_details",
+      "title": "Academic year",
+      "content": "Academic year: 2026-2027 session (p. 1).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "academic year"
+      ],
+      "structured_data": {
+        "field": "Academic year",
+        "value": "2026-2027 session (p. 1)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "1. Source Details",
+        "table_number": 1,
+        "row_number": 3,
+        "page_number": "1"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00004",
+      "category": "source_details",
+      "title": "Official source link stated in the PDF",
+      "content": "Official source link stated in the PDF: www.tnmedicalselection.org (p. 1).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "official source link stated in the pdf"
+      ],
+      "structured_data": {
+        "field": "Official source link stated in the PDF",
+        "value": "www.tnmedicalselection.org (p. 1)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "1. Source Details",
+        "table_number": 1,
+        "row_number": 4,
+        "page_number": "1"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00005",
+      "category": "source_details",
+      "title": "Admission authority shown in the PDF",
+      "content": "Admission authority shown in the PDF: Selection Committee, Directorate of Medical Education and Research, # 162, E.V.R. Periyar High Road, Kilpauk, Chennai - 600 010 (p. 1).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "admission authority shown in the pdf"
+      ],
+      "structured_data": {
+        "field": "Admission authority shown in the PDF",
+        "value": "Selection Committee, Directorate of Medical Education and Research, # 162, E.V.R. Periyar High Road, Kilpauk, Chennai - 600 010 (p. 1)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "1. Source Details",
+        "table_number": 1,
+        "row_number": 5,
+        "page_number": "1"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00006",
+      "category": "source_details",
+      "title": "Source restriction",
+      "content": "Source restriction: Only the attached PDF was used. No outside knowledge was used.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "source restriction"
+      ],
+      "structured_data": {
+        "field": "Source restriction",
+        "value": "Only the attached PDF was used. No outside knowledge was used."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "1. Source Details",
+        "table_number": 1,
+        "row_number": 6,
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00007",
+      "category": "student_qualification",
+      "title": "Qualification name",
+      "content": "Qualification name: Diploma in General Nursing and Midwifery (DGNM) Course (p. 1).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "qualification name"
+      ],
+      "structured_data": {
+        "field": "Qualification name",
+        "value": "Diploma in General Nursing and Midwifery (DGNM) Course (p. 1)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 1,
+        "page_number": "1"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00008",
+      "category": "student_qualification",
+      "title": "Board/University",
+      "content": "Board/University: The PDF states that the course is affiliated to Board of Nursing, Directorate of Medical Education and Research, Chennai-10 (p. 2).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "board/university"
+      ],
+      "structured_data": {
+        "field": "Board/University",
+        "value": "The PDF states that the course is affiliated to Board of Nursing, Directorate of Medical Education and Research, Chennai-10 (p. 2)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 2,
+        "page_number": "2"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00009",
+      "category": "student_qualification",
+      "title": "Required subjects — 65% of seats",
+      "content": "Required subjects — 65% of seats: Physics, Chemistry, Biology with any other subject; OR Physics, Chemistry, Botany, Zoology (p. 7–8).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "required subjects — 65% of seats"
+      ],
+      "structured_data": {
+        "field": "Required subjects — 65% of seats",
+        "value": "Physics, Chemistry, Biology with any other subject; OR Physics, Chemistry, Botany, Zoology (p. 7–8)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 3,
+        "page_number": "7–8"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00010",
+      "category": "student_qualification",
+      "title": "Required subjects — 25% of seats",
+      "content": "Required subjects — 25% of seats: Vocational Nursing; OR Foundation Science as Vocational subject (p. 8).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "required subjects — 25% of seats"
+      ],
+      "structured_data": {
+        "field": "Required subjects — 25% of seats",
+        "value": "Vocational Nursing; OR Foundation Science as Vocational subject (p. 8)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 4,
+        "page_number": "8"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00011",
+      "category": "student_qualification",
+      "title": "Required subjects — 10% of seats",
+      "content": "Required subjects — 10% of seats: Subject not specified in items (i) and (ii) above (p. 8).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "required subjects — 10% of seats"
+      ],
+      "structured_data": {
+        "field": "Required subjects — 10% of seats",
+        "value": "Subject not specified in items (i) and (ii) above (p. 8)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 5,
+        "page_number": "8"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00012",
+      "category": "student_qualification",
+      "title": "Other qualifying-exam requirement",
+      "content": "Other qualifying-exam requirement: Candidates should have passed in all the subjects of the qualifying examination of the Higher Secondary Certificate Examination conducted by the Tamil Nadu State Board / any other equivalent Board in the specified subject groups (p. 7).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "other qualifying-exam requirement"
+      ],
+      "structured_data": {
+        "field": "Other qualifying-exam requirement",
+        "value": "Candidates should have passed in all the subjects of the qualifying examination of the Higher Secondary Certificate Examination conducted by the Tamil Nadu State Board / any other equivalent Board in the specified subject groups (p. 7)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 6,
+        "page_number": "7"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00013",
+      "category": "student_qualification",
+      "title": "First language",
+      "content": "First language: Candidates should have studied “Tamil” as the first language (p. 7).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "first language"
+      ],
+      "structured_data": {
+        "field": "First language",
+        "value": "Candidates should have studied “Tamil” as the first language (p. 7)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 7,
+        "page_number": "7"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00014",
+      "category": "student_qualification",
+      "title": "Minimum marks — OC, BC, BCM & MBC / DNC",
+      "content": "Minimum marks — OC, BC, BCM & MBC / DNC: A pass in HSC with 40% of aggregate of marks (p. 8).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "minimum marks — oc, bc, bcm & mbc / dnc"
+      ],
+      "structured_data": {
+        "field": "Minimum marks — OC, BC, BCM & MBC / DNC",
+        "value": "A pass in HSC with 40% of aggregate of marks (p. 8)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 8,
+        "page_number": "8"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00015",
+      "category": "student_qualification",
+      "title": "Minimum marks — SC / SCA / ST",
+      "content": "Minimum marks — SC / SCA / ST: A pass in Higher Secondary Course (p. 8).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "minimum marks — sc / sca / st"
+      ],
+      "structured_data": {
+        "field": "Minimum marks — SC / SCA / ST",
+        "value": "A pass in Higher Secondary Course (p. 8)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 9,
+        "page_number": "8"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00016",
+      "category": "student_qualification",
+      "title": "Age requirement",
+      "content": "Age requirement: Candidates should have completed 17 years of age as on 31st December 2026. Those born few days later can also be included, i.e. maximum 15 days (p. 7).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "age requirement"
+      ],
+      "structured_data": {
+        "field": "Age requirement",
+        "value": "Candidates should have completed 17 years of age as on 31st December 2026. Those born few days later can also be included, i.e. maximum 15 days (p. 7)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 10,
+        "page_number": "7"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00017",
+      "category": "student_qualification",
+      "title": "State / Nativity",
+      "content": "State / Nativity: Candidate should be native of Tamil Nadu (p. 5).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "state / nativity"
+      ],
+      "structured_data": {
+        "field": "State / Nativity",
+        "value": "Candidate should be native of Tamil Nadu (p. 5)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 11,
+        "page_number": "5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00018",
+      "category": "student_qualification",
+      "title": "Nativity certificate",
+      "content": "Nativity certificate: Candidates claiming Tamil Nadu nativity should submit the nativity certificate issued by the competent Revenue Authority of Government of Tamil Nadu (p. 5).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "nativity certificate"
+      ],
+      "structured_data": {
+        "field": "Nativity certificate",
+        "value": "Candidates claiming Tamil Nadu nativity should submit the nativity certificate issued by the competent Revenue Authority of Government of Tamil Nadu (p. 5)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 12,
+        "page_number": "5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00019",
+      "category": "student_qualification",
+      "title": "Other-State candidates",
+      "content": "Other-State candidates: Candidates belonging to other States cannot claim nativity of Tamil Nadu (p. 5).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "other-state candidates"
+      ],
+      "structured_data": {
+        "field": "Other-State candidates",
+        "value": "Candidates belonging to other States cannot claim nativity of Tamil Nadu (p. 5)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 13,
+        "page_number": "5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00020",
+      "category": "student_qualification",
+      "title": "Permanent Residence Certificate",
+      "content": "Permanent Residence Certificate: Permanent Residence Certificate in lieu of Nativity Certificate will not be accepted (p. 5).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "permanent residence certificate"
+      ],
+      "structured_data": {
+        "field": "Permanent Residence Certificate",
+        "value": "Permanent Residence Certificate in lieu of Nativity Certificate will not be accepted (p. 5)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 14,
+        "page_number": "5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00021",
+      "category": "student_qualification",
+      "title": "Open Schooling",
+      "content": "Open Schooling: Candidates who have passed the HSC in Open Schooling are eligible to apply for DGNM (p. 8).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "open schooling"
+      ],
+      "structured_data": {
+        "field": "Open Schooling",
+        "value": "Candidates who have passed the HSC in Open Schooling are eligible to apply for DGNM (p. 8)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 15,
+        "page_number": "8"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00022",
+      "category": "student_qualification",
+      "title": "Third Gender",
+      "content": "Third Gender: Third Gender candidates who identify themselves as “Female” by self-declaration supported by the certificate (ID card) issued by the Tamil Nadu Third Gender Welfare Board (TNTGWB) are eligible to apply against seats in Government Colleges (Women only) (p. 7).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "third gender"
+      ],
+      "structured_data": {
+        "field": "Third Gender",
+        "value": "Third Gender candidates who identify themselves as “Female” by self-declaration supported by the certificate (ID card) issued by the Tamil Nadu Third Gender Welfare Board (TNTGWB) are eligible to apply against seats in Government Colleges (Women only) (p. 7)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 16,
+        "page_number": "7"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00023",
+      "category": "student_qualification",
+      "title": "Category requirements",
+      "content": "Category requirements: Open Competition 31%; Backward Class 30%; Most Backward Community 20%; Scheduled Caste 18%; Scheduled Tribe 1% (p. 17).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "category requirements"
+      ],
+      "structured_data": {
+        "field": "Category requirements",
+        "value": "Open Competition 31%; Backward Class 30%; Most Backward Community 20%; Scheduled Caste 18%; Scheduled Tribe 1% (p. 17)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 17,
+        "page_number": "17"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00024",
+      "category": "student_qualification",
+      "title": "BC Muslim reservation",
+      "content": "BC Muslim reservation: Within 30% reservation for BC, 3.5% reservation will be provided for BC Muslims (p. 17).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "bc muslim reservation"
+      ],
+      "structured_data": {
+        "field": "BC Muslim reservation",
+        "value": "Within 30% reservation for BC, 3.5% reservation will be provided for BC Muslims (p. 17)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 18,
+        "page_number": "17"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00025",
+      "category": "student_qualification",
+      "title": "Arunthathiyar reservation",
+      "content": "Arunthathiyar reservation: 16% of seats out of 18% quota earmarked to SC shall be allotted to the Arunthathiyar community (p. 17).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "arunthathiyar reservation"
+      ],
+      "structured_data": {
+        "field": "Arunthathiyar reservation",
+        "value": "16% of seats out of 18% quota earmarked to SC shall be allotted to the Arunthathiyar community (p. 17)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 19,
+        "page_number": "17"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00026",
+      "category": "student_qualification",
+      "title": "Community certificates from other States",
+      "content": "Community certificates from other States: Community Certificates obtained from other States will not be considered and such candidates will be treated as Open Competition Candidates (p. 13).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "community certificates from other states"
+      ],
+      "structured_data": {
+        "field": "Community certificates from other States",
+        "value": "Community Certificates obtained from other States will not be considered and such candidates will be treated as Open Competition Candidates (p. 13)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 20,
+        "page_number": "13"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00027",
+      "category": "student_qualification",
+      "title": "Community list",
+      "content": "Community list: Annexure IX contains the lists of Backward Classes, Backward Class (Muslims), Most Backwards / Denotified Communities, Scheduled Castes and Scheduled Tribes in Tamil Nadu (p. 46–59).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "community list"
+      ],
+      "structured_data": {
+        "field": "Community list",
+        "value": "Annexure IX contains the lists of Backward Classes, Backward Class (Muslims), Most Backwards / Denotified Communities, Scheduled Castes and Scheduled Tribes in Tamil Nadu (p. 46–59)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Student Qualification Details",
+        "table_number": 2,
+        "row_number": 21,
+        "page_number": "46–59"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00028",
+      "category": "programme_details",
+      "title": "Programme name",
+      "content": "Programme name: Diploma in General Nursing and Midwifery (DGNM) Course (p. 1).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "programme name"
+      ],
+      "structured_data": {
+        "field": "Programme name",
+        "value": "Diploma in General Nursing and Midwifery (DGNM) Course (p. 1)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "3. Programme Details",
+        "table_number": 3,
+        "row_number": 1,
+        "page_number": "1"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00029",
+      "category": "programme_details",
+      "title": "Level",
+      "content": "Level: Diploma course. The prospectus title identifies it as a “Diploma in General Nursing and Midwifery (DGNM) Course” (p. 1).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "level"
+      ],
+      "structured_data": {
+        "field": "Level",
+        "value": "Diploma course. The prospectus title identifies it as a “Diploma in General Nursing and Midwifery (DGNM) Course” (p. 1)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "3. Programme Details",
+        "table_number": 3,
+        "row_number": 2,
+        "page_number": "1"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00030",
+      "category": "programme_details",
+      "title": "Duration",
+      "content": "Duration: Three years including six months Internship (As per norms fixed by Indian Nursing Council / Government) (p. 22).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "duration"
+      ],
+      "structured_data": {
+        "field": "Duration",
+        "value": "Three years including six months Internship (As per norms fixed by Indian Nursing Council / Government) (p. 22)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "3. Programme Details",
+        "table_number": 3,
+        "row_number": 3,
+        "page_number": "22"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00031",
+      "category": "programme_details",
+      "title": "Eligibility",
+      "content": "Eligibility: Eligibility requirements are given in Clause 2–8, including Indian citizenship, Tamil Nadu nativity, age, Tamil first language, specified qualifying-examination subjects, and minimum eligibility marks (p. 5–8).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "eligibility"
+      ],
+      "structured_data": {
+        "field": "Eligibility",
+        "value": "Eligibility requirements are given in Clause 2–8, including Indian citizenship, Tamil Nadu nativity, age, Tamil first language, specified qualifying-examination subjects, and minimum eligibility marks (p. 5–8)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "3. Programme Details",
+        "table_number": 3,
+        "row_number": 4,
+        "page_number": "5–8"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00032",
+      "category": "programme_details",
+      "title": "Admission method",
+      "content": "Admission method: Admission to DGNM shall be made by online counselling on the basis of merit by applying the rule of reservation (p. 15).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "admission method"
+      ],
+      "structured_data": {
+        "field": "Admission method",
+        "value": "Admission to DGNM shall be made by online counselling on the basis of merit by applying the rule of reservation (p. 15)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "3. Programme Details",
+        "table_number": 3,
+        "row_number": 5,
+        "page_number": "15"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00033",
+      "category": "programme_details",
+      "title": "Curriculum",
+      "content": "Curriculum: Not specified in this document.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "curriculum"
+      ],
+      "structured_data": {
+        "field": "Curriculum",
+        "value": "Not specified in this document."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "3. Programme Details",
+        "table_number": 3,
+        "row_number": 6,
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00034",
+      "category": "programme_details",
+      "title": "Clinical requirements",
+      "content": "Clinical requirements: Six months Internship is included in the three-year course (p. 22). Other clinical requirements are Not specified in this document.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "clinical requirements"
+      ],
+      "structured_data": {
+        "field": "Clinical requirements",
+        "value": "Six months Internship is included in the three-year course (p. 22). Other clinical requirements are Not specified in this document."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "3. Programme Details",
+        "table_number": 3,
+        "row_number": 7,
+        "page_number": "22"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00035",
+      "category": "programme_details",
+      "title": "Qualification awarded",
+      "content": "Qualification awarded: Not specified in this document.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "qualification awarded"
+      ],
+      "structured_data": {
+        "field": "Qualification awarded",
+        "value": "Not specified in this document."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "3. Programme Details",
+        "table_number": 3,
+        "row_number": 8,
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00036",
+      "category": "programme_details",
+      "title": "Registration implications",
+      "content": "Registration implications: Professional / Nursing Council registration after completion is Not specified in this document.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "registration implications"
+      ],
+      "structured_data": {
+        "field": "Registration implications",
+        "value": "Professional / Nursing Council registration after completion is Not specified in this document."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "3. Programme Details",
+        "table_number": 3,
+        "row_number": 9,
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00037",
+      "category": "programme_details",
+      "title": "Higher-study pathways",
+      "content": "Higher-study pathways: Not specified in this document.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "higher-study pathways"
+      ],
+      "structured_data": {
+        "field": "Higher-study pathways",
+        "value": "Not specified in this document."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "3. Programme Details",
+        "table_number": 3,
+        "row_number": 10,
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00038",
+      "category": "eligibility",
+      "title": "Type of programme",
+      "content": "Type of programme: Diploma in General Nursing and Midwifery (DGNM) Course (p. 1).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "type of programme"
+      ],
+      "structured_data": {
+        "field": "Type of programme",
+        "value": "Diploma in General Nursing and Midwifery (DGNM) Course (p. 1)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 1,
+        "page_number": "1"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00039",
+      "category": "eligibility",
+      "title": "Citizenship",
+      "content": "Citizenship: The candidate should be a citizen of India (p. 5).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "citizenship"
+      ],
+      "structured_data": {
+        "field": "Citizenship",
+        "value": "The candidate should be a citizen of India (p. 5)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 2,
+        "page_number": "5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00040",
+      "category": "eligibility",
+      "title": "Nativity",
+      "content": "Nativity: Candidate should be native of Tamil Nadu (p. 5).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "nativity"
+      ],
+      "structured_data": {
+        "field": "Nativity",
+        "value": "Candidate should be native of Tamil Nadu (p. 5)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 3,
+        "page_number": "5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00041",
+      "category": "eligibility",
+      "title": "Age",
+      "content": "Age: Completed 17 years as on 31st December 2026; those born few days later can also be included, maximum 15 days (p. 7).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "age"
+      ],
+      "structured_data": {
+        "field": "Age",
+        "value": "Completed 17 years as on 31st December 2026; those born few days later can also be included, maximum 15 days (p. 7)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 4,
+        "page_number": "7"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00042",
+      "category": "eligibility",
+      "title": "Language",
+      "content": "Language: Candidates should have studied “Tamil” as the first language (p. 7).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "language"
+      ],
+      "structured_data": {
+        "field": "Language",
+        "value": "Candidates should have studied “Tamil” as the first language (p. 7)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 5,
+        "page_number": "7"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00043",
+      "category": "eligibility",
+      "title": "Qualification",
+      "content": "Qualification: Passed all subjects of HSC Examination conducted by Tamil Nadu State Board / any other equivalent Board in the specified subject groups (p. 7).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "qualification"
+      ],
+      "structured_data": {
+        "field": "Qualification",
+        "value": "Passed all subjects of HSC Examination conducted by Tamil Nadu State Board / any other equivalent Board in the specified subject groups (p. 7)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 6,
+        "page_number": "7"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00044",
+      "category": "eligibility",
+      "title": "65% seat subject group",
+      "content": "65% seat subject group: Physics, Chemistry, Biology with any other subject; OR Physics, Chemistry, Botany, Zoology (p. 7–8).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "65% seat subject group"
+      ],
+      "structured_data": {
+        "field": "65% seat subject group",
+        "value": "Physics, Chemistry, Biology with any other subject; OR Physics, Chemistry, Botany, Zoology (p. 7–8)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 7,
+        "page_number": "7–8"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00045",
+      "category": "eligibility",
+      "title": "25% seat subject group",
+      "content": "25% seat subject group: Vocational Nursing; OR Foundation Science as Vocational subject (p. 8).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "25% seat subject group"
+      ],
+      "structured_data": {
+        "field": "25% seat subject group",
+        "value": "Vocational Nursing; OR Foundation Science as Vocational subject (p. 8)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 8,
+        "page_number": "8"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00046",
+      "category": "eligibility",
+      "title": "10% seat subject group",
+      "content": "10% seat subject group: Subject not specified in items (i) and (ii) above (p. 8).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "10% seat subject group"
+      ],
+      "structured_data": {
+        "field": "10% seat subject group",
+        "value": "Subject not specified in items (i) and (ii) above (p. 8)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 9,
+        "page_number": "8"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00047",
+      "category": "eligibility",
+      "title": "Seat reversion",
+      "content": "Seat reversion: If adequate eligible candidates are not available in items (ii) and (iii), the seats will be reverted back to item (i) (p. 8).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "seat reversion"
+      ],
+      "structured_data": {
+        "field": "Seat reversion",
+        "value": "If adequate eligible candidates are not available in items (ii) and (iii), the seats will be reverted back to item (i) (p. 8)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 10,
+        "page_number": "8"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00048",
+      "category": "eligibility",
+      "title": "Minimum marks — OC, BC, BCM & MBC / DNC",
+      "content": "Minimum marks — OC, BC, BCM & MBC / DNC: A pass in HSC with 40% of aggregate of marks (p. 8).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "minimum marks — oc, bc, bcm & mbc / dnc"
+      ],
+      "structured_data": {
+        "field": "Minimum marks — OC, BC, BCM & MBC / DNC",
+        "value": "A pass in HSC with 40% of aggregate of marks (p. 8)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 11,
+        "page_number": "8"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00049",
+      "category": "eligibility",
+      "title": "Minimum marks — SC / SCA / ST",
+      "content": "Minimum marks — SC / SCA / ST: A pass in Higher Secondary Course (p. 8).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "minimum marks — sc / sca / st"
+      ],
+      "structured_data": {
+        "field": "Minimum marks — SC / SCA / ST",
+        "value": "A pass in Higher Secondary Course (p. 8)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 12,
+        "page_number": "8"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00050",
+      "category": "eligibility",
+      "title": "Normalization",
+      "content": "Normalization: Marks obtained by students in relevant subjects from different Boards / Authority shall be equated with Tamil Nadu State Board marks by normalization (p. 8–9).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "normalization"
+      ],
+      "structured_data": {
+        "field": "Normalization",
+        "value": "Marks obtained by students in relevant subjects from different Boards / Authority shall be equated with Tamil Nadu State Board marks by normalization (p. 8–9)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 13,
+        "page_number": "8–9"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00051",
+      "category": "eligibility",
+      "title": "Common merit list",
+      "content": "Common merit list: After normalization, qualified students of different Boards will be merged into a common merit list (p. 10).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "common merit list"
+      ],
+      "structured_data": {
+        "field": "Common merit list",
+        "value": "After normalization, qualified students of different Boards will be merged into a common merit list (p. 10)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 14,
+        "page_number": "10"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00052",
+      "category": "eligibility",
+      "title": "CBSE / CISCE",
+      "content": "CBSE / CISCE: For candidates qualified from National Boards such as CBSE and CISCE etc., the highest marks obtained at the National Level alone will be considered for normalization (p. 10).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "cbse / cisce"
+      ],
+      "structured_data": {
+        "field": "CBSE / CISCE",
+        "value": "For candidates qualified from National Boards such as CBSE and CISCE etc., the highest marks obtained at the National Level alone will be considered for normalization (p. 10)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Eligibility",
+        "table_number": 4,
+        "row_number": 15,
+        "page_number": "10"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00053",
+      "category": "admission_details",
+      "title": "Academic year",
+      "content": "Academic year: 2026-2027 session (p. 1).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "academic year"
+      ],
+      "structured_data": {
+        "field": "Academic year",
+        "value": "2026-2027 session (p. 1)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 1,
+        "page_number": "1"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00054",
+      "category": "admission_details",
+      "title": "Programme",
+      "content": "Programme: Diploma in General Nursing and Midwifery (DGNM) Course (p. 1).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "programme"
+      ],
+      "structured_data": {
+        "field": "Programme",
+        "value": "Diploma in General Nursing and Midwifery (DGNM) Course (p. 1)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 2,
+        "page_number": "1"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00055",
+      "category": "admission_details",
+      "title": "State",
+      "content": "State: Tamil Nadu (p. 1).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "state"
+      ],
+      "structured_data": {
+        "field": "State",
+        "value": "Tamil Nadu (p. 1)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 3,
+        "page_number": "1"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00056",
+      "category": "admission_details",
+      "title": "Admission authority",
+      "content": "Admission authority: Selection Committee, Directorate of Medical Education and Research, # 162, E.V.R. Periyar High Road, Kilpauk, Chennai - 600 010 (p. 1).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "admission authority"
+      ],
+      "structured_data": {
+        "field": "Admission authority",
+        "value": "Selection Committee, Directorate of Medical Education and Research, # 162, E.V.R. Periyar High Road, Kilpauk, Chennai - 600 010 (p. 1)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 4,
+        "page_number": "1"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00057",
+      "category": "admission_details",
+      "title": "Website",
+      "content": "Website: www.tnmedicalselection.org (p. 1–2).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "website"
+      ],
+      "structured_data": {
+        "field": "Website",
+        "value": "www.tnmedicalselection.org (p. 1–2)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 5,
+        "page_number": "1–2"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00058",
+      "category": "admission_details",
+      "title": "Notification date",
+      "content": "Notification date: 21-06-2026 (p. 2).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "notification date"
+      ],
+      "structured_data": {
+        "field": "Notification date",
+        "value": "21-06-2026 (p. 2)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 6,
+        "page_number": "2"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00059",
+      "category": "admission_details",
+      "title": "Application start",
+      "content": "Application start: 21-06-2026 at 12.01 P.m. (p. 2).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "application start"
+      ],
+      "structured_data": {
+        "field": "Application start",
+        "value": "21-06-2026 at 12.01 P.m. (p. 2)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 7,
+        "page_number": "2"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00060",
+      "category": "admission_details",
+      "title": "Application end",
+      "content": "Application end: 03-07-2026 at 05.00 p.m. (p. 2).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "application end"
+      ],
+      "structured_data": {
+        "field": "Application end",
+        "value": "03-07-2026 at 05.00 p.m. (p. 2)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 8,
+        "page_number": "2"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00061",
+      "category": "admission_details",
+      "title": "Entrance examination",
+      "content": "Entrance examination: Not specified in this document.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "entrance examination"
+      ],
+      "structured_data": {
+        "field": "Entrance examination",
+        "value": "Not specified in this document."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 9,
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00062",
+      "category": "admission_details",
+      "title": "Exam date",
+      "content": "Exam date: Not specified in this document.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "exam date"
+      ],
+      "structured_data": {
+        "field": "Exam date",
+        "value": "Not specified in this document."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 10,
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00063",
+      "category": "admission_details",
+      "title": "Expected merit declaration",
+      "content": "Expected merit declaration: Will be intimated later (p. 2).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "expected merit declaration"
+      ],
+      "structured_data": {
+        "field": "Expected merit declaration",
+        "value": "Will be intimated later (p. 2)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 11,
+        "page_number": "2"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00064",
+      "category": "admission_details",
+      "title": "Tentative allotment of seats",
+      "content": "Tentative allotment of seats: Will be intimated later (p. 2).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "tentative allotment of seats"
+      ],
+      "structured_data": {
+        "field": "Tentative allotment of seats",
+        "value": "Will be intimated later (p. 2)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 12,
+        "page_number": "2"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00065",
+      "category": "admission_details",
+      "title": "Last date of joining",
+      "content": "Last date of joining: The time as mentioned in the allotment order of the candidate (p. 2).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "last date of joining"
+      ],
+      "structured_data": {
+        "field": "Last date of joining",
+        "value": "The time as mentioned in the allotment order of the candidate (p. 2)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 13,
+        "page_number": "2"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00066",
+      "category": "admission_details",
+      "title": "Counselling dates",
+      "content": "Counselling dates: Online Counselling schedule will be available only on the website; candidates should lock their choices of Colleges as per the schedule (p. 15). Specific counselling dates are Not specified in this document.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "counselling dates"
+      ],
+      "structured_data": {
+        "field": "Counselling dates",
+        "value": "Online Counselling schedule will be available only on the website; candidates should lock their choices of Colleges as per the schedule (p. 15). Specific counselling dates are Not specified in this document."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 14,
+        "page_number": "15"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00067",
+      "category": "admission_details",
+      "title": "Counselling method",
+      "content": "Counselling method: Online counselling on the basis of merit by applying the rule of reservation (p. 15).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "counselling method"
+      ],
+      "structured_data": {
+        "field": "Counselling method",
+        "value": "Online counselling on the basis of merit by applying the rule of reservation (p. 15)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 15,
+        "page_number": "15"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00068",
+      "category": "admission_details",
+      "title": "Special-category counselling",
+      "content": "Special-category counselling: Counselling for Eminent Sports Person, Children of Ex-Servicemen & Persons with Disability will be done before the General Category; no re-allotment / change of College for special category (p. 15).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "special-category counselling"
+      ],
+      "structured_data": {
+        "field": "Special-category counselling",
+        "value": "Counselling for Eminent Sports Person, Children of Ex-Servicemen & Persons with Disability will be done before the General Category; no re-allotment / change of College for special category (p. 15)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 16,
+        "page_number": "15"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00069",
+      "category": "admission_details",
+      "title": "Counselling processing fee",
+      "content": "Counselling processing fee: Rs.250/- through online mode via bank payment portal to participate in online counselling (p. 15).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "counselling processing fee"
+      ],
+      "structured_data": {
+        "field": "Counselling processing fee",
+        "value": "Rs.250/- through online mode via bank payment portal to participate in online counselling (p. 15)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 17,
+        "page_number": "15"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00070",
+      "category": "admission_details",
+      "title": "Online application fee",
+      "content": "Online application fee: Rs.300/- via bank portal; for SC / SCA / ST candidates, the online application fee is exempted (p. 10).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "online application fee"
+      ],
+      "structured_data": {
+        "field": "Online application fee",
+        "value": "Rs.300/- via bank portal; for SC / SCA / ST candidates, the online application fee is exempted (p. 10)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 18,
+        "page_number": "10"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00071",
+      "category": "admission_details",
+      "title": "Merit calculation",
+      "content": "Merit calculation: Ranking is based on merit on the basis of marks obtained by eligible candidates; marks through different Boards are taken into account after normalization (p. 14).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "merit calculation"
+      ],
+      "structured_data": {
+        "field": "Merit calculation",
+        "value": "Ranking is based on merit on the basis of marks obtained by eligible candidates; marks through different Boards are taken into account after normalization (p. 14)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 19,
+        "page_number": "14"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00072",
+      "category": "admission_details",
+      "title": "Weighted marks",
+      "content": "Weighted marks: For a maximum of 100: (Sub 1 + Sub 2 + Sub 3 + Sub 4) / 4. For a maximum of 200: (Sub 1 + Sub 2 + Sub 3 + Sub 4) / 8 (p. 14).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "weighted marks"
+      ],
+      "structured_data": {
+        "field": "Weighted marks",
+        "value": "For a maximum of 100: (Sub 1 + Sub 2 + Sub 3 + Sub 4) / 4. For a maximum of 200: (Sub 1 + Sub 2 + Sub 3 + Sub 4) / 8 (p. 14)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 20,
+        "page_number": "14"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00073",
+      "category": "admission_details",
+      "title": "Tie-breaking order",
+      "content": "Tie-breaking order: Percentage of marks in Nursing as Vocational / Academic Subject; Biology or Botany and Zoology together; Physics and Chemistry together; number of attempts in Higher Secondary Course; Date of Birth with weightage to seniority in age; computerized random number, with higher value considered (p. 14–15).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "tie-breaking order"
+      ],
+      "structured_data": {
+        "field": "Tie-breaking order",
+        "value": "Percentage of marks in Nursing as Vocational / Academic Subject; Biology or Botany and Zoology together; Physics and Chemistry together; number of attempts in Higher Secondary Course; Date of Birth with weightage to seniority in age; computerized random number, with higher value considered (p. 14–15)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 21,
+        "page_number": "14–15"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00074",
+      "category": "admission_details",
+      "title": "Reservation",
+      "content": "Reservation: Open Competition 31%; Backward Class 30%; Most Backward Community 20%; Scheduled Caste 18%; Scheduled Tribe 1% (p. 17).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "reservation"
+      ],
+      "structured_data": {
+        "field": "Reservation",
+        "value": "Open Competition 31%; Backward Class 30%; Most Backward Community 20%; Scheduled Caste 18%; Scheduled Tribe 1% (p. 17)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 22,
+        "page_number": "17"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00075",
+      "category": "admission_details",
+      "title": "BC Muslim reservation",
+      "content": "BC Muslim reservation: Within 30% reservation for BC, 3.5% reservation will be provided for BC Muslims (p. 17).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "bc muslim reservation"
+      ],
+      "structured_data": {
+        "field": "BC Muslim reservation",
+        "value": "Within 30% reservation for BC, 3.5% reservation will be provided for BC Muslims (p. 17)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 23,
+        "page_number": "17"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00076",
+      "category": "admission_details",
+      "title": "Arunthathiyar reservation",
+      "content": "Arunthathiyar reservation: 16% of seats out of 18% quota earmarked to SC shall be allotted to the Arunthathiyar community (p. 17).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "arunthathiyar reservation"
+      ],
+      "structured_data": {
+        "field": "Arunthathiyar reservation",
+        "value": "16% of seats out of 18% quota earmarked to SC shall be allotted to the Arunthathiyar community (p. 17)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 24,
+        "page_number": "17"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00077",
+      "category": "admission_details",
+      "title": "Special-category seats",
+      "content": "Special-category seats: Special-category seats are allotted following Horizontal Reservation; seats are allotted as per merit order in the concerned special category and deducted in the concerned compartment (OC / BC / BCM / MBC / DNC / SC / SCA / ST), with remaining seats allotted to General Category (p. 19).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "special-category seats"
+      ],
+      "structured_data": {
+        "field": "Special-category seats",
+        "value": "Special-category seats are allotted following Horizontal Reservation; seats are allotted as per merit order in the concerned special category and deducted in the concerned compartment (OC / BC / BCM / MBC / DNC / SC / SCA / ST), with remaining seats allotted to General Category (p. 19)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 25,
+        "page_number": "19"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00078",
+      "category": "admission_details",
+      "title": "Government College admission",
+      "content": "Government College admission: Students will be admitted in Government Colleges on merit basis (p. 19).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "government college admission"
+      ],
+      "structured_data": {
+        "field": "Government College admission",
+        "value": "Students will be admitted in Government Colleges on merit basis (p. 19)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 26,
+        "page_number": "19"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00079",
+      "category": "admission_details",
+      "title": "Government College stipend",
+      "content": "Government College stipend: First Year: Rs.600/- per month; Second Year: Rs.700/- per month; Third Year: Rs.800/- per month; Rs.800/- shall be paid for the period of internship training. The rate is liable to be revised at any time without prior notice (p. 19).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "government college stipend"
+      ],
+      "structured_data": {
+        "field": "Government College stipend",
+        "value": "First Year: Rs.600/- per month; Second Year: Rs.700/- per month; Third Year: Rs.800/- per month; Rs.800/- shall be paid for the period of internship training. The rate is liable to be revised at any time without prior notice (p. 19)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 27,
+        "page_number": "19"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00080",
+      "category": "admission_details",
+      "title": "Government quota in self-financing colleges",
+      "content": "Government quota in self-financing colleges: 65% of total seats in Non-Minority Institution and 50% of total seats in Minority Institution, subject to the Policy of the State Government and court orders; actual number of seats offered will be displayed at counselling (p. 19).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "government quota in self-financing colleges"
+      ],
+      "structured_data": {
+        "field": "Government quota in self-financing colleges",
+        "value": "65% of total seats in Non-Minority Institution and 50% of total seats in Minority Institution, subject to the Policy of the State Government and court orders; actual number of seats offered will be displayed at counselling (p. 19)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 28,
+        "page_number": "19"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00081",
+      "category": "admission_details",
+      "title": "Differently Abled reservation",
+      "content": "Differently Abled reservation: 5% of the total number of seats available in Government Colleges are reserved for Persons with Benchmark Disability. Candidates with locomotor disability of lower extremity 40% to 50% alone will be considered (p. 20).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "differently abled reservation"
+      ],
+      "structured_data": {
+        "field": "Differently Abled reservation",
+        "value": "5% of the total number of seats available in Government Colleges are reserved for Persons with Benchmark Disability. Candidates with locomotor disability of lower extremity 40% to 50% alone will be considered (p. 20)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 29,
+        "page_number": "20"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00082",
+      "category": "admission_details",
+      "title": "Eminent Sports Person seats",
+      "content": "Eminent Sports Person seats: No. of seats reserved: 3 (p. 20).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "eminent sports person seats"
+      ],
+      "structured_data": {
+        "field": "Eminent Sports Person seats",
+        "value": "No. of seats reserved: 3 (p. 20)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 30,
+        "page_number": "20"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00083",
+      "category": "admission_details",
+      "title": "Rounds",
+      "content": "Rounds: Candidates who applied but did not participate or were not allotted seats in 1st round can participate in subsequent rounds. Candidates who joined in the course during 1st phase only are eligible for subsequent phases for re-allotment; dates are published on the website and no individual intimation is sent (p. 16).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "rounds"
+      ],
+      "structured_data": {
+        "field": "Rounds",
+        "value": "Candidates who applied but did not participate or were not allotted seats in 1st round can participate in subsequent rounds. Candidates who joined in the course during 1st phase only are eligible for subsequent phases for re-allotment; dates are published on the website and no individual intimation is sent (p. 16)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 31,
+        "page_number": "16"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00084",
+      "category": "admission_details",
+      "title": "Vacancies / additional seats",
+      "content": "Vacancies / additional seats: Vacancies after the first round and additional seats due to approval / permission of new Colleges may be filled through subsequent online counselling if necessary (p. 16).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "vacancies / additional seats"
+      ],
+      "structured_data": {
+        "field": "Vacancies / additional seats",
+        "value": "Vacancies after the first round and additional seats due to approval / permission of new Colleges may be filled through subsequent online counselling if necessary (p. 16)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 32,
+        "page_number": "16"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00085",
+      "category": "admission_details",
+      "title": "Re-allotment restriction",
+      "content": "Re-allotment restriction: No re-allotment for any course within Self-Financing Colleges (p. 17).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "re-allotment restriction"
+      ],
+      "structured_data": {
+        "field": "Re-allotment restriction",
+        "value": "No re-allotment for any course within Self-Financing Colleges (p. 17)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 33,
+        "page_number": "17"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00086",
+      "category": "admission_details",
+      "title": "Transfer",
+      "content": "Transfer: Individual request for transfer of College will not be entertained. Mutual transfer will not be entertained (p. 17).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "transfer"
+      ],
+      "structured_data": {
+        "field": "Transfer",
+        "value": "Individual request for transfer of College will not be entertained. Mutual transfer will not be entertained (p. 17)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 34,
+        "page_number": "17"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00087",
+      "category": "admission_details",
+      "title": "Required documents",
+      "content": "Required documents: H.S.C. / equivalent examination mark sheet(s); Transfer Certificate obtained after completion of H.S.C. or equivalent course in both sides; Nativity Certificate; Community Certificate Card; prescribed certificates for Special Category seats; 10th standard Mark Sheet; and certificate for proof of study from 6th standard to 12th standard if studied in Tamil Nadu (p. 11–12).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "required documents"
+      ],
+      "structured_data": {
+        "field": "Required documents",
+        "value": "H.S.C. / equivalent examination mark sheet(s); Transfer Certificate obtained after completion of H.S.C. or equivalent course in both sides; Nativity Certificate; Community Certificate Card; prescribed certificates for Special Category seats; 10th standard Mark Sheet; and certificate for proof of study from 6th standard to 12th standard if studied in Tamil Nadu (p. 11–12)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 35,
+        "page_number": "11–12"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00088",
+      "category": "admission_details",
+      "title": "ST certificate",
+      "content": "ST certificate: ST candidates should upload original Community Certificate from a competent authority not below the rank of Revenue Divisional Officer; without supporting evidence, they are treated as Open Competition Candidates (p. 12).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "st certificate"
+      ],
+      "structured_data": {
+        "field": "ST certificate",
+        "value": "ST candidates should upload original Community Certificate from a competent authority not below the rank of Revenue Divisional Officer; without supporting evidence, they are treated as Open Competition Candidates (p. 12)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 36,
+        "page_number": "12"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00089",
+      "category": "admission_details",
+      "title": "Originals at joining",
+      "content": "Originals at joining: Selected candidates should submit all originals for verification at the time of joining; if originals are not submitted, selection will be cancelled (p. 23).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "originals at joining"
+      ],
+      "structured_data": {
+        "field": "Originals at joining",
+        "value": "Selected candidates should submit all originals for verification at the time of joining; if originals are not submitted, selection will be cancelled (p. 23)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 37,
+        "page_number": "23"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00090",
+      "category": "admission_details",
+      "title": "Medical examination",
+      "content": "Medical examination: Candidates undergo medical examination by the Medical Board constituted at the allotted Training Centre; only medically fit candidates will be admitted and permitted to pay the fee (p. 23).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "medical examination"
+      ],
+      "structured_data": {
+        "field": "Medical examination",
+        "value": "Candidates undergo medical examination by the Medical Board constituted at the allotted Training Centre; only medically fit candidates will be admitted and permitted to pay the fee (p. 23)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 38,
+        "page_number": "23"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00091",
+      "category": "admission_details",
+      "title": "Hostel",
+      "content": "Hostel: All selected candidates should stay compulsorily in the Hostel during the entire period of study (p. 23).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "hostel"
+      ],
+      "structured_data": {
+        "field": "Hostel",
+        "value": "All selected candidates should stay compulsorily in the Hostel during the entire period of study (p. 23)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 39,
+        "page_number": "23"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00092",
+      "category": "admission_details",
+      "title": "Hepatitis-B vaccination",
+      "content": "Hepatitis-B vaccination: All selected candidates should take the Hepatitis-B-Vaccine before admission and produce a certificate as in Annexure–V (p. 24).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "hepatitis-b vaccination"
+      ],
+      "structured_data": {
+        "field": "Hepatitis-B vaccination",
+        "value": "All selected candidates should take the Hepatitis-B-Vaccine before admission and produce a certificate as in Annexure–V (p. 24)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 40,
+        "page_number": "24"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00093",
+      "category": "admission_details",
+      "title": "Fee — Government Colleges",
+      "content": "Fee — Government Colleges: All joined candidates should pay mess fees and other fees (p. 22).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "fee — government colleges"
+      ],
+      "structured_data": {
+        "field": "Fee — Government Colleges",
+        "value": "All joined candidates should pay mess fees and other fees (p. 22)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 41,
+        "page_number": "22"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00094",
+      "category": "admission_details",
+      "title": "Fee — Government quota in self-financing colleges",
+      "content": "Fee — Government quota in self-financing colleges: Rs.35,000/- per annum. The fee includes Tuition fee, Admission fee, Special fee, Laboratory / Computer / Internet fee, Library fee, Sports fee, Maintenance and Amenities fee, Extracurricular activities fee, and other recurring expenditure. It does not include Hostel, Transport, Mess charges, etc. (p. 23).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "fee — government quota in self-financing colleges"
+      ],
+      "structured_data": {
+        "field": "Fee — Government quota in self-financing colleges",
+        "value": "Rs.35,000/- per annum. The fee includes Tuition fee, Admission fee, Special fee, Laboratory / Computer / Internet fee, Library fee, Sports fee, Maintenance and Amenities fee, Extracurricular activities fee, and other recurring expenditure. It does not include Hostel, Transport, Mess charges, etc. (p. 23)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Admission Details",
+        "table_number": 5,
+        "row_number": 42,
+        "page_number": "23"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00095",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Madras Medical College, Chennai",
+      "content": "S.No.: 1 | Training Centre: Madras Medical College, Chennai | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 92 | TAHDCO Stipendiary Seats: 8 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "1",
+        "Training Centre": "Madras Medical College, Chennai",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "92",
+        "TAHDCO Stipendiary Seats": "8",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 2,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00096",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Stanley Medical College, Chennai",
+      "content": "S.No.: 2 | Training Centre: Stanley Medical College, Chennai | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 92 | TAHDCO Stipendiary Seats: 8 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "2",
+        "Training Centre": "Stanley Medical College, Chennai",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "92",
+        "TAHDCO Stipendiary Seats": "8",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 3,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00097",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Kilpauk Medical College, Chennai",
+      "content": "S.No.: 3 | Training Centre: Kilpauk Medical College, Chennai | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 94 | TAHDCO Stipendiary Seats: 6 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "3",
+        "Training Centre": "Kilpauk Medical College, Chennai",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "94",
+        "TAHDCO Stipendiary Seats": "6",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 4,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00098",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Madurai Medical College, Madurai",
+      "content": "S.No.: 4 | Training Centre: Madurai Medical College, Madurai | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 92 | TAHDCO Stipendiary Seats: 8 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "4",
+        "Training Centre": "Madurai Medical College, Madurai",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "92",
+        "TAHDCO Stipendiary Seats": "8",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 5,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00099",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Thanjavur Medical College, Thanjavur",
+      "content": "S.No.: 5 | Training Centre: Thanjavur Medical College, Thanjavur | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 95 | TAHDCO Stipendiary Seats: 5 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "5",
+        "Training Centre": "Thanjavur Medical College, Thanjavur",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "95",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 6,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00100",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Tirunelveli Medical College, Tirunelveli",
+      "content": "S.No.: 6 | Training Centre: Tirunelveli Medical College, Tirunelveli | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 95 | TAHDCO Stipendiary Seats: 5 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "6",
+        "Training Centre": "Tirunelveli Medical College, Tirunelveli",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "95",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 7,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00101",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — K.A.P.V. Viswanatham Medical College, Trichy",
+      "content": "S.No.: 7 | Training Centre: K.A.P.V. Viswanatham Medical College, Trichy | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 95 | TAHDCO Stipendiary Seats: 5 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "7",
+        "Training Centre": "K.A.P.V. Viswanatham Medical College, Trichy",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "95",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 8,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00102",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Govt. Mohan Kumaramangalam Medical College, Salem",
+      "content": "S.No.: 8 | Training Centre: Govt. Mohan Kumaramangalam Medical College, Salem | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 95 | TAHDCO Stipendiary Seats: 5 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "8",
+        "Training Centre": "Govt. Mohan Kumaramangalam Medical College, Salem",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "95",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 9,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00103",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Coimbatore Medical College, Coimbatore",
+      "content": "S.No.: 9 | Training Centre: Coimbatore Medical College, Coimbatore | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 95 | TAHDCO Stipendiary Seats: 5 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "9",
+        "Training Centre": "Coimbatore Medical College, Coimbatore",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "95",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 10,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00104",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Kasthurba Gandhi Hospital for Women & Children, Chennai",
+      "content": "S.No.: 10 | Training Centre: Kasthurba Gandhi Hospital for Women & Children, Chennai | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 45 | TAHDCO Stipendiary Seats: 5 | Total: 50",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "10",
+        "Training Centre": "Kasthurba Gandhi Hospital for Women & Children, Chennai",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "45",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "50"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 11,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00105",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Vellore Medical College, Vellore",
+      "content": "S.No.: 11 | Training Centre: Vellore Medical College, Vellore | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 95 | TAHDCO Stipendiary Seats: 5 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "11",
+        "Training Centre": "Vellore Medical College, Vellore",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "95",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 12,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00106",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Thoothukudi Medical College, Thoothukudi",
+      "content": "S.No.: 12 | Training Centre: Thoothukudi Medical College, Thoothukudi | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 95 | TAHDCO Stipendiary Seats: 5 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "12",
+        "Training Centre": "Thoothukudi Medical College, Thoothukudi",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "95",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 13,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00107",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Kanyakumari Medical College, Kanyakumari",
+      "content": "S.No.: 13 | Training Centre: Kanyakumari Medical College, Kanyakumari | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 45 | TAHDCO Stipendiary Seats: 5 | Total: 50",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "13",
+        "Training Centre": "Kanyakumari Medical College, Kanyakumari",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "45",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "50"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 14,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00108",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Chengalpattu Medical College, Chengalpattu",
+      "content": "S.No.: 14 | Training Centre: Chengalpattu Medical College, Chengalpattu | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 95 | TAHDCO Stipendiary Seats: 5 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "14",
+        "Training Centre": "Chengalpattu Medical College, Chengalpattu",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "95",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 15,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00109",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Theni Medical College, Theni",
+      "content": "S.No.: 15 | Training Centre: Theni Medical College, Theni | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 95 | TAHDCO Stipendiary Seats: 5 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "15",
+        "Training Centre": "Theni Medical College, Theni",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "95",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 16,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00110",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — District Head Quarters Hospital, Kancheepuram",
+      "content": "S.No.: 16 | Training Centre: District Head Quarters Hospital, Kancheepuram | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 45 | TAHDCO Stipendiary Seats: 5 | Total: 50",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "16",
+        "Training Centre": "District Head Quarters Hospital, Kancheepuram",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "45",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "50"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 17,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00111",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Cuddalore District Head Quarters Hospital, Cuddalore",
+      "content": "S.No.: 17 | Training Centre: Cuddalore District Head Quarters Hospital, Cuddalore | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 45 | TAHDCO Stipendiary Seats: 5 | Total: 50",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "17",
+        "Training Centre": "Cuddalore District Head Quarters Hospital, Cuddalore",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "45",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "50"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 18,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00112",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Ramanathapuram District Head Quarters Hospital, Ramanathapuram",
+      "content": "S.No.: 18 | Training Centre: Ramanathapuram District Head Quarters Hospital, Ramanathapuram | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 95 | TAHDCO Stipendiary Seats: 5 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "18",
+        "Training Centre": "Ramanathapuram District Head Quarters Hospital, Ramanathapuram",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "95",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 19,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00113",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Dindigul District Head Quarters Hospital, Dindigul",
+      "content": "S.No.: 19 | Training Centre: Dindigul District Head Quarters Hospital, Dindigul | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 45 | TAHDCO Stipendiary Seats: 5 | Total: 50",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "19",
+        "Training Centre": "Dindigul District Head Quarters Hospital, Dindigul",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "45",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "50"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 20,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00114",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Uthagamandalam District Head Quarters Hospital, Uthagamandalam",
+      "content": "S.No.: 20 | Training Centre: Uthagamandalam District Head Quarters Hospital, Uthagamandalam | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 45 | TAHDCO Stipendiary Seats: 5 | Total: 50",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "20",
+        "Training Centre": "Uthagamandalam District Head Quarters Hospital, Uthagamandalam",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "45",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "50"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 21,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00115",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Tirupur District Head Quarters Hospital, Tirupur",
+      "content": "S.No.: 21 | Training Centre: Tirupur District Head Quarters Hospital, Tirupur | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 95 | TAHDCO Stipendiary Seats: 5 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "21",
+        "Training Centre": "Tirupur District Head Quarters Hospital, Tirupur",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "95",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 22,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00116",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Nagapattinam District Head Quarters Hospital, Nagapattinam",
+      "content": "S.No.: 22 | Training Centre: Nagapattinam District Head Quarters Hospital, Nagapattinam | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 95 | TAHDCO Stipendiary Seats: 5 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "22",
+        "Training Centre": "Nagapattinam District Head Quarters Hospital, Nagapattinam",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "95",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 23,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00117",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Virudhunagar District Head Quarters Hospital, Virudhunagar",
+      "content": "S.No.: 23 | Training Centre: Virudhunagar District Head Quarters Hospital, Virudhunagar | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 95 | TAHDCO Stipendiary Seats: 5 | Total: 100",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "23",
+        "Training Centre": "Virudhunagar District Head Quarters Hospital, Virudhunagar",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "95",
+        "TAHDCO Stipendiary Seats": "5",
+        "Total": "100"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 24,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00118",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — IRT School of Nursing, Perundurai (Subject to approval of the Government)",
+      "content": "S.No.: 24 | Training Centre: IRT School of Nursing, Perundurai (Subject to approval of the Government) | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 40 | TAHDCO Stipendiary Seats: 20 | Total: 60",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "24",
+        "Training Centre": "IRT School of Nursing, Perundurai (Subject to approval of the Government)",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "40",
+        "TAHDCO Stipendiary Seats": "20",
+        "Total": "60"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 25,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00119",
+      "category": "institution_seat_matrix",
+      "title": "Institution seat matrix — Government Medical College, Cuddalore District, Chidambaram.",
+      "content": "S.No.: 25 | Training Centre: Government Medical College, Cuddalore District, Chidambaram. | Type: Government medical institution | University: Not specified in this document | District: Not specified in this document | Programme: Diploma in Nursing Course | College-wise Stipendiary Seats: 20 | TAHDCO Stipendiary Seats: 0 | Total: 20",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "training centre",
+        "seat matrix"
+      ],
+      "structured_data": {
+        "S.No.": "25",
+        "Training Centre": "Government Medical College, Cuddalore District, Chidambaram.",
+        "Type": "Government medical institution",
+        "University": "Not specified in this document",
+        "District": "Not specified in this document",
+        "Programme": "Diploma in Nursing Course",
+        "College-wise Stipendiary Seats": "20",
+        "TAHDCO Stipendiary Seats": "0",
+        "Total": "20"
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "table_number": 6,
+        "row_number": 26,
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00120",
+      "category": "registration",
+      "title": "Online application registration",
+      "content": "Online application registration: Candidates unable to access the online application may appear in person with parent or guardian and all original certificates at a facilitation centre available in the nearest Government Medical Colleges / Tamil Nadu Government Dental College for registration purpose (p. 3).",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "online application registration"
+      ],
+      "structured_data": {
+        "field": "Online application registration",
+        "value": "Candidates unable to access the online application may appear in person with parent or guardian and all original certificates at a facilitation centre available in the nearest Government Medical Colleges / Tamil Nadu Government Dental College for registration purpose (p. 3)."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "7. Registration",
+        "table_number": 7,
+        "row_number": 1,
+        "page_number": "3"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00121",
+      "category": "registration",
+      "title": "Professional / Nursing Council registration",
+      "content": "Professional / Nursing Council registration: Not specified in this document.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "professional / nursing council registration"
+      ],
+      "structured_data": {
+        "field": "Professional / Nursing Council registration",
+        "value": "Not specified in this document."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "7. Registration",
+        "table_number": 7,
+        "row_number": 2,
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00122",
+      "category": "registration",
+      "title": "Registration procedure after course completion",
+      "content": "Registration procedure after course completion: Not specified in this document.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "registration procedure after course completion"
+      ],
+      "structured_data": {
+        "field": "Registration procedure after course completion",
+        "value": "Not specified in this document."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "7. Registration",
+        "table_number": 7,
+        "row_number": 3,
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00123",
+      "category": "registration",
+      "title": "Registration eligibility after course completion",
+      "content": "Registration eligibility after course completion: Not specified in this document.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "registration eligibility after course completion"
+      ],
+      "structured_data": {
+        "field": "Registration eligibility after course completion",
+        "value": "Not specified in this document."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "7. Registration",
+        "table_number": 7,
+        "row_number": 4,
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00124",
+      "category": "document_use_notes",
+      "title": "Good for",
+      "content": "Good for: Eligibility, admission process, counselling rules, reservation rules, required documents, fees, duration, internship statement, government institution seat matrix, and rules stated in this 2026-2027 prospectus.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "good for"
+      ],
+      "structured_data": {
+        "field": "Good for",
+        "value": "Eligibility, admission process, counselling rules, reservation rules, required documents, fees, duration, internship statement, government institution seat matrix, and rules stated in this 2026-2027 prospectus."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "8. Document Use Note",
+        "table_number": 8,
+        "row_number": 1,
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00125",
+      "category": "document_use_notes",
+      "title": "Keep in Excel instead",
+      "content": "Keep in Excel instead: Long rank lists, allotments, vacancy positions, and institution-level datasets when there are thousands of rows.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "keep in excel instead"
+      ],
+      "structured_data": {
+        "field": "Keep in Excel instead",
+        "value": "Long rank lists, allotments, vacancy positions, and institution-level datasets when there are thousands of rows."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "8. Document Use Note",
+        "table_number": 8,
+        "row_number": 2,
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00126",
+      "category": "document_use_notes",
+      "title": "Source rule",
+      "content": "Source rule: This document contains only information extracted from the attached DGNM NURSING.pdf. No outside knowledge was added.",
+      "keywords": [
+        "DGNM",
+        "Tamil Nadu",
+        "2026-2027",
+        "source rule"
+      ],
+      "structured_data": {
+        "field": "Source rule",
+        "value": "This document contains only information extracted from the attached DGNM NURSING.pdf. No outside knowledge was added."
+      },
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "8. Document Use Note",
+        "table_number": 8,
+        "row_number": 3,
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "key_value",
+        "verification_status": "source_extracted",
+        "programme": "Diploma in General Nursing and Midwifery (DGNM)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00127",
+      "category": "institution_seat_matrix",
+      "title": "Institution field extraction limitation",
+      "content": "For the requested fields, the PDF does not separately specify a university or district column. Therefore those fields are marked “Not specified in this document” rather than inferred from institution names.",
+      "keywords": [
+        "DGNM",
+        "institution",
+        "university",
+        "district",
+        "source limitation"
+      ],
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "source_note",
+        "verification_status": "source_extracted",
+        "programme": "DGNM",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNDGNM00128",
+      "category": "institution_seat_matrix",
+      "title": "Total DGNM stipendiary seats",
+      "content": "Total: College wise Stipendiary Seats 1935; TAHDCO Stipendiary Seats 145; Total 2080 (p. 40).",
+      "structured_data": {
+        "college_wise_stipendiary_seats": 1935,
+        "TAHDCO_stipendiary_seats": 145,
+        "total_seats": 2080
+      },
+      "keywords": [
+        "DGNM",
+        "total seats",
+        "stipendiary seats",
+        "TAHDCO"
+      ],
+      "source": {
+        "file_name": "TN_DGNM_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "page_number": 40
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "summary_statistic",
+        "verification_status": "source_extracted",
+        "programme": "DGNM",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    }
+  ]
+}

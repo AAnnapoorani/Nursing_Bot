@@ -1,0 +1,2670 @@
+{
+  "knowledge_base": "Tamil Nadu M.Sc. Nursing Admission RAG Knowledge Base",
+  "schema_version": "1.0",
+  "source_document": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+  "document_title": "Tamil Nadu M.Sc. (Nursing) 2026–2027 PDF-Only Extracted Student & Admission Document",
+  "dataset_scope": {
+    "programme": "M.Sc. (Nursing)",
+    "state": "Tamil Nadu",
+    "academic_year": "2026-2027",
+    "scope": "Government Medical Colleges and Government Quota seats in Self-Financing Private Institutions affiliated to Tamil Nadu Dr. M.G.R. Medical University",
+    "source_pdf_name": "MSC NURSING.pdf",
+    "source_pdf_pages": 31
+  },
+  "source_integrity_note": "Records are derived only from the uploaded PDF-only extraction document. Content and source terminology are preserved; no external facts have been added. Items explicitly marked 'Not specified in this document' remain unspecified. Page numbers are populated only when a source page reference could be reliably extracted from the row text.",
+  "rag_ingestion_notes": [
+    "Each source table row is stored as an individual record with structured_data.field and structured_data.value.",
+    "The content field repeats the field label and value to support semantic retrieval.",
+    "Missing-information statements and source-scope limitations are separately indexed.",
+    "This document is an extraction of the supplied prospectus; it does not include a college-by-college seat matrix.",
+    "record_count counts records, not unique facts."
+  ],
+  "record_count": 96,
+  "records": [
+    {
+      "id": "TNMSC00001",
+      "category": "source_overview",
+      "title": "Programme name",
+      "content": "Programme name: M.Sc. (Nursing) Course (p. 1).",
+      "keywords": [
+        "programme",
+        "name"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Source Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Programme name",
+        "value": "M.Sc. (Nursing) Course (p. 1)."
+      }
+    },
+    {
+      "id": "TNMSC00002",
+      "category": "source_overview",
+      "title": "State",
+      "content": "State: Tamil Nadu (p. 1).",
+      "keywords": [
+        "state"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Source Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "State",
+        "value": "Tamil Nadu (p. 1)."
+      }
+    },
+    {
+      "id": "TNMSC00003",
+      "category": "source_overview",
+      "title": "Academic year",
+      "content": "Academic year: 2026-2027 session (p. 1).",
+      "keywords": [
+        "academic",
+        "year"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Source Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Academic year",
+        "value": "2026-2027 session (p. 1)."
+      }
+    },
+    {
+      "id": "TNMSC00004",
+      "category": "source_overview",
+      "title": "Source link",
+      "content": "Source link: www.tnmedicalselection.net (p. 1–3).",
+      "keywords": [
+        "source",
+        "link"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Source Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Source link",
+        "value": "www.tnmedicalselection.net (p. 1–3)."
+      }
+    },
+    {
+      "id": "TNMSC00005",
+      "category": "source_overview",
+      "title": "Admission authority",
+      "content": "Admission authority: Selection Committee, Directorate of Medical Education & Research, NO.162, PERIYAR E.V.R. HIGH ROAD, KILPAUK, CHENNAI – 600 010 (p. 1).",
+      "keywords": [
+        "admission",
+        "authority"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Source Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Admission authority",
+        "value": "Selection Committee, Directorate of Medical Education & Research, NO.162, PERIYAR E.V.R. HIGH ROAD, KILPAUK, CHENNAI – 600 010 (p. 1)."
+      }
+    },
+    {
+      "id": "TNMSC00006",
+      "category": "source_overview",
+      "title": "Scope stated in PDF",
+      "content": "Scope stated in PDF: Government Medical Colleges and Government Quota seats in Self-Financing Private Institutions affiliated to the Tamil Nadu Dr. M.G.R. Medical University (p. 1–3).",
+      "keywords": [
+        "scope",
+        "stated",
+        "in",
+        "pdf"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Source Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Scope stated in PDF",
+        "value": "Government Medical Colleges and Government Quota seats in Self-Financing Private Institutions affiliated to the Tamil Nadu Dr. M.G.R. Medical University (p. 1–3)."
+      }
+    },
+    {
+      "id": "TNMSC00007",
+      "category": "student_qualification",
+      "title": "Qualification name",
+      "content": "Qualification name: M.Sc. (Nursing) Course (p. 1).",
+      "keywords": [
+        "qualification",
+        "name"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Qualification name",
+        "value": "M.Sc. (Nursing) Course (p. 1)."
+      }
+    },
+    {
+      "id": "TNMSC00008",
+      "category": "student_qualification",
+      "title": "Board/University",
+      "content": "Board/University: Tamil Nadu Dr. M.G.R. Medical University; the candidate should possess a B.Sc. Nursing Degree awarded by the Tamil Nadu Dr. M.G.R. Medical University or any other University recognized as Equivalent thereto by the Tamil Nadu Dr. M.G.R. Medical University / Indian Nursing Council (p. 4).",
+      "keywords": [
+        "board/university"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": 4
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Board/University",
+        "value": "Tamil Nadu Dr. M.G.R. Medical University; the candidate should possess a B.Sc. Nursing Degree awarded by the Tamil Nadu Dr. M.G.R. Medical University or any other University recognized as Equivalent thereto by the Tamil Nadu Dr. M.G.R. Medical University / Indian Nursing Council (p. 4)."
+      }
+    },
+    {
+      "id": "TNMSC00009",
+      "category": "student_qualification",
+      "title": "Required subjects",
+      "content": "Required subjects: Not specified in this document.",
+      "keywords": [
+        "required",
+        "subjects"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Required subjects",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSC00010",
+      "category": "student_qualification",
+      "title": "Minimum marks",
+      "content": "Minimum marks: 55% of the total marks obtained in all semesters taken together in the B.Sc. (Nursing) Degree Course; 50% for SC / SCA / ST candidates (p. 4).",
+      "keywords": [
+        "minimum",
+        "marks"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": 4
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Minimum marks",
+        "value": "55% of the total marks obtained in all semesters taken together in the B.Sc. (Nursing) Degree Course; 50% for SC / SCA / ST candidates (p. 4)."
+      }
+    },
+    {
+      "id": "TNMSC00011",
+      "category": "student_qualification",
+      "title": "Age requirement",
+      "content": "Age requirement: Not specified in this document.",
+      "keywords": [
+        "age",
+        "requirement"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Age requirement",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSC00012",
+      "category": "student_qualification",
+      "title": "State / nativity",
+      "content": "State / nativity: Candidates claiming Tamil Nadu nativity should upload the Nativity Certificate issued by the Competent Revenue Authority from the Revenue and Disaster Management Department of Tamil Nadu (p. 4). Other State candidates who have studied from 11th standard onwards and Post Basic B.Sc. (Nursing) / B.Sc. (Nursing) in Tamil Nadu are eligible only for open category of Government seats in Government Medical Colleges and Government Quota seats in Self-Financing Private Institutions (p. 4).",
+      "keywords": [
+        "state",
+        "nativity"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": 4
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "State / nativity",
+        "value": "Candidates claiming Tamil Nadu nativity should upload the Nativity Certificate issued by the Competent Revenue Authority from the Revenue and Disaster Management Department of Tamil Nadu (p. 4). Other State candidates who have studied from 11th standard onwards and Post Basic B.Sc. (Nursing) / B.Sc. (Nursing) in Tamil Nadu are eligible only for open category of Government seats in Government Medical Colleges and Government Quota seats in Self-Financing Private Institutions (p. 4)."
+      }
+    },
+    {
+      "id": "TNMSC00013",
+      "category": "student_qualification",
+      "title": "Category requirements",
+      "content": "Category requirements: Open Competition 31%; Backward Class 30%; Most Backward / Denotified 20%; Scheduled Caste 18%; Scheduled Tribe 1% (p. 9).",
+      "keywords": [
+        "category",
+        "requirements"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": 9
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Category requirements",
+        "value": "Open Competition 31%; Backward Class 30%; Most Backward / Denotified 20%; Scheduled Caste 18%; Scheduled Tribe 1% (p. 9)."
+      }
+    },
+    {
+      "id": "TNMSC00014",
+      "category": "student_qualification",
+      "title": "BC Muslim reservation",
+      "content": "BC Muslim reservation: Within the 30% reservation for Backward Classes, 3.5% reservation will be provided for Muslims (p. 9).",
+      "keywords": [
+        "bc",
+        "muslim",
+        "reservation"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": 9
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "BC Muslim reservation",
+        "value": "Within the 30% reservation for Backward Classes, 3.5% reservation will be provided for Muslims (p. 9)."
+      }
+    },
+    {
+      "id": "TNMSC00015",
+      "category": "student_qualification",
+      "title": "Arunthathiyar reservation",
+      "content": "Arunthathiyar reservation: 16% of seats out of 18% quota earmarked for Scheduled Caste shall be allocated to the Arunthathiyar Community (p. 9).",
+      "keywords": [
+        "arunthathiyar",
+        "reservation"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": 9
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Arunthathiyar reservation",
+        "value": "16% of seats out of 18% quota earmarked for Scheduled Caste shall be allocated to the Arunthathiyar Community (p. 9)."
+      }
+    },
+    {
+      "id": "TNMSC00016",
+      "category": "student_qualification",
+      "title": "Community certificates",
+      "content": "Community certificates: Candidate's Community Certificate and Community Certificate of either parent issued by the competent authority from the Revenue and Disaster Management Department of Tamil Nadu with Official seal are required for candidates claiming community reservation of Tamil Nadu (p. 4).",
+      "keywords": [
+        "community",
+        "certificates"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": 4
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Community certificates",
+        "value": "Candidate's Community Certificate and Community Certificate of either parent issued by the competent authority from the Revenue and Disaster Management Department of Tamil Nadu with Official seal are required for candidates claiming community reservation of Tamil Nadu (p. 4)."
+      }
+    },
+    {
+      "id": "TNMSC00017",
+      "category": "programme_details",
+      "title": "Programme name",
+      "content": "Programme name: M.Sc. (Nursing) Course (p. 1).",
+      "keywords": [
+        "programme",
+        "name"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "2. Programme Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Programme name",
+        "value": "M.Sc. (Nursing) Course (p. 1)."
+      }
+    },
+    {
+      "id": "TNMSC00018",
+      "category": "programme_details",
+      "title": "Level",
+      "content": "Level: Post Graduate course / M.Sc. (Nursing) Degree Course (p. 11, 14).",
+      "keywords": [
+        "level"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "2. Programme Details",
+        "page_number": 11
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Level",
+        "value": "Post Graduate course / M.Sc. (Nursing) Degree Course (p. 11, 14)."
+      }
+    },
+    {
+      "id": "TNMSC00019",
+      "category": "programme_details",
+      "title": "Duration",
+      "content": "Duration: 2 years (p. 11).",
+      "keywords": [
+        "duration"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "2. Programme Details",
+        "page_number": 11
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Duration",
+        "value": "2 years (p. 11)."
+      }
+    },
+    {
+      "id": "TNMSC00020",
+      "category": "programme_details",
+      "title": "Eligibility",
+      "content": "Eligibility: Citizen of India; B.Sc. Nursing Degree meeting the stated recognition/equivalence requirement; minimum marks of 55% (50% for SC / SCA / ST); and one year of specified experience after Basic B.Sc. Nursing or before/after Post Basic B.Sc. Nursing (p. 4–5).",
+      "keywords": [
+        "eligibility"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "2. Programme Details",
+        "page_number": 4
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Eligibility",
+        "value": "Citizen of India; B.Sc. Nursing Degree meeting the stated recognition/equivalence requirement; minimum marks of 55% (50% for SC / SCA / ST); and one year of specified experience after Basic B.Sc. Nursing or before/after Post Basic B.Sc. Nursing (p. 4–5)."
+      }
+    },
+    {
+      "id": "TNMSC00021",
+      "category": "programme_details",
+      "title": "Admission method",
+      "content": "Admission method: ONLINE COUNSELLING based on rank following the rule of reservation / roster system (p. 8).",
+      "keywords": [
+        "admission",
+        "method"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "2. Programme Details",
+        "page_number": 8
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Admission method",
+        "value": "ONLINE COUNSELLING based on rank following the rule of reservation / roster system (p. 8)."
+      }
+    },
+    {
+      "id": "TNMSC00022",
+      "category": "programme_details",
+      "title": "Curriculum",
+      "content": "Curriculum: Not specified in this document.",
+      "keywords": [
+        "curriculum"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Curriculum",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSC00023",
+      "category": "programme_details",
+      "title": "Clinical requirements",
+      "content": "Clinical requirements: Not specified in this document.",
+      "keywords": [
+        "clinical",
+        "requirements"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Clinical requirements",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSC00024",
+      "category": "programme_details",
+      "title": "Qualification awarded",
+      "content": "Qualification awarded: M.Sc. (Nursing) Degree Course is stated, but the exact wording of the qualification certificate/award is Not specified in this document (p. 8, 14).",
+      "keywords": [
+        "qualification",
+        "awarded"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "2. Programme Details",
+        "page_number": 8
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Qualification awarded",
+        "value": "M.Sc. (Nursing) Degree Course is stated, but the exact wording of the qualification certificate/award is Not specified in this document (p. 8, 14)."
+      }
+    },
+    {
+      "id": "TNMSC00025",
+      "category": "programme_details",
+      "title": "Registration implications",
+      "content": "Registration implications: The PDF requires Tamil Nadu Nurses and Midwives Council Permanent / Provisional Registration Certificates or acknowledgement of registration as an application document (p. 6). It does not specify registration after completion.",
+      "keywords": [
+        "registration",
+        "implications"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "2. Programme Details",
+        "page_number": 6
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Registration implications",
+        "value": "The PDF requires Tamil Nadu Nurses and Midwives Council Permanent / Provisional Registration Certificates or acknowledgement of registration as an application document (p. 6). It does not specify registration after completion."
+      }
+    },
+    {
+      "id": "TNMSC00026",
+      "category": "programme_details",
+      "title": "Higher-study pathways",
+      "content": "Higher-study pathways: Not specified in this document.",
+      "keywords": [
+        "higher-study",
+        "pathways"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Higher-study pathways",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSC00027",
+      "category": "eligibility",
+      "title": "Type of programme",
+      "content": "Type of programme: M.Sc. (Nursing) Course / M.Sc. (Nursing) Degree Course (p. 1, 8).",
+      "keywords": [
+        "type",
+        "of",
+        "programme"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "3. Eligibility",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Type of programme",
+        "value": "M.Sc. (Nursing) Course / M.Sc. (Nursing) Degree Course (p. 1, 8)."
+      }
+    },
+    {
+      "id": "TNMSC00028",
+      "category": "eligibility",
+      "title": "Citizenship",
+      "content": "Citizenship: Citizen of India (p. 4).",
+      "keywords": [
+        "citizenship"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "3. Eligibility",
+        "page_number": 4
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Citizenship",
+        "value": "Citizen of India (p. 4)."
+      }
+    },
+    {
+      "id": "TNMSC00029",
+      "category": "eligibility",
+      "title": "B.Sc. qualification",
+      "content": "B.Sc. qualification: B.Sc. Nursing Degree awarded by Tamil Nadu Dr. M.G.R. Medical University or a University recognized as Equivalent by Tamil Nadu Dr. M.G.R. Medical University / Indian Nursing Council (p. 4).",
+      "keywords": [
+        "sc",
+        "qualification"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "3. Eligibility",
+        "page_number": 4
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "B.Sc. qualification",
+        "value": "B.Sc. Nursing Degree awarded by Tamil Nadu Dr. M.G.R. Medical University or a University recognized as Equivalent by Tamil Nadu Dr. M.G.R. Medical University / Indian Nursing Council (p. 4)."
+      }
+    },
+    {
+      "id": "TNMSC00030",
+      "category": "eligibility",
+      "title": "Eligibility certificate",
+      "content": "Eligibility certificate: Candidates qualified from other Universities should obtain and produce an Eligibility Certificate from the Tamil Nadu Dr. M.G.R. Medical University at the time of admission (p. 4).",
+      "keywords": [
+        "eligibility",
+        "certificate"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "3. Eligibility",
+        "page_number": 4
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Eligibility certificate",
+        "value": "Candidates qualified from other Universities should obtain and produce an Eligibility Certificate from the Tamil Nadu Dr. M.G.R. Medical University at the time of admission (p. 4)."
+      }
+    },
+    {
+      "id": "TNMSC00031",
+      "category": "eligibility",
+      "title": "Marks",
+      "content": "Marks: 55%; 50% for SC / SCA / ST candidates, calculated on total marks obtained in all semesters taken together in B.Sc. Nursing (p. 4).",
+      "keywords": [
+        "marks"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "3. Eligibility",
+        "page_number": 4
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Marks",
+        "value": "55%; 50% for SC / SCA / ST candidates, calculated on total marks obtained in all semesters taken together in B.Sc. Nursing (p. 4)."
+      }
+    },
+    {
+      "id": "TNMSC00032",
+      "category": "eligibility",
+      "title": "Experience",
+      "content": "Experience: One year after Basic B.Sc. Nursing OR one year prior to or after Post Basic B.Sc. Nursing in any Teaching Hospital / Nursing College / School of Nursing / Community Health Centres, from the date of Registration; fractional values are not accounted for (p. 5).",
+      "keywords": [
+        "experience"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "3. Eligibility",
+        "page_number": 5
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Experience",
+        "value": "One year after Basic B.Sc. Nursing OR one year prior to or after Post Basic B.Sc. Nursing in any Teaching Hospital / Nursing College / School of Nursing / Community Health Centres, from the date of Registration; fractional values are not accounted for (p. 5)."
+      }
+    },
+    {
+      "id": "TNMSC00033",
+      "category": "eligibility",
+      "title": "Service candidates",
+      "content": "Service candidates: Tamil Nadu Government regular service candidates under the listed Directorates with two years of service as on 31.03.2026, and local-body regular service candidates with two years as on 31.03.2026 (p. 5).",
+      "keywords": [
+        "service",
+        "candidates"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "3. Eligibility",
+        "page_number": 5
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Service candidates",
+        "value": "Tamil Nadu Government regular service candidates under the listed Directorates with two years of service as on 31.03.2026, and local-body regular service candidates with two years as on 31.03.2026 (p. 5)."
+      }
+    },
+    {
+      "id": "TNMSC00034",
+      "category": "eligibility",
+      "title": "Non-service candidates",
+      "content": "Non-service candidates: Government of India institutions / PSU in Tamil Nadu; temporary Tamil Nadu Medical Service / local bodies; and private-sector B.Sc. Nursing graduates are considered as non-service candidates (p. 5).",
+      "keywords": [
+        "non-service",
+        "candidates"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "3. Eligibility",
+        "page_number": 5
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Non-service candidates",
+        "value": "Government of India institutions / PSU in Tamil Nadu; temporary Tamil Nadu Medical Service / local bodies; and private-sector B.Sc. Nursing graduates are considered as non-service candidates (p. 5)."
+      }
+    },
+    {
+      "id": "TNMSC00035",
+      "category": "eligibility",
+      "title": "Service candidate remaining service",
+      "content": "Service candidate remaining service: Service candidates should have 5 years left over service after finishing the course (p. 6).",
+      "keywords": [
+        "service",
+        "candidate",
+        "remaining",
+        "service"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "3. Eligibility",
+        "page_number": 6
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Service candidate remaining service",
+        "value": "Service candidates should have 5 years left over service after finishing the course (p. 6)."
+      }
+    },
+    {
+      "id": "TNMSC00036",
+      "category": "eligibility",
+      "title": "Previous M.Sc. qualification",
+      "content": "Previous M.Sc. qualification: A candidate who has already completed/acquired M.Sc. (Nursing) in any speciality or is undergoing M.Sc. (Nursing) in any speciality is not eligible to apply for another speciality (p. 5).",
+      "keywords": [
+        "previous",
+        "sc",
+        "qualification"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "3. Eligibility",
+        "page_number": 5
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Previous M.Sc. qualification",
+        "value": "A candidate who has already completed/acquired M.Sc. (Nursing) in any speciality or is undergoing M.Sc. (Nursing) in any speciality is not eligible to apply for another speciality (p. 5)."
+      }
+    },
+    {
+      "id": "TNMSC00037",
+      "category": "eligibility",
+      "title": "Discontinuation restriction",
+      "content": "Discontinuation restriction: A candidate who discontinued after 31.10.2026 is not eligible to apply for two subsequent academic years from the date of discontinuation (p. 5).",
+      "keywords": [
+        "discontinuation",
+        "restriction"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "3. Eligibility",
+        "page_number": 5
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Discontinuation restriction",
+        "value": "A candidate who discontinued after 31.10.2026 is not eligible to apply for two subsequent academic years from the date of discontinuation (p. 5)."
+      }
+    },
+    {
+      "id": "TNMSC00038",
+      "category": "admission_details",
+      "title": "Academic year",
+      "content": "Academic year: 2026-2027 session (p. 1).",
+      "keywords": [
+        "academic",
+        "year"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Academic year",
+        "value": "2026-2027 session (p. 1)."
+      }
+    },
+    {
+      "id": "TNMSC00039",
+      "category": "admission_details",
+      "title": "Programme",
+      "content": "Programme: M.Sc. (Nursing) Course (p. 1).",
+      "keywords": [
+        "programme"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Programme",
+        "value": "M.Sc. (Nursing) Course (p. 1)."
+      }
+    },
+    {
+      "id": "TNMSC00040",
+      "category": "admission_details",
+      "title": "State",
+      "content": "State: Tamil Nadu (p. 1–4).",
+      "keywords": [
+        "state"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "State",
+        "value": "Tamil Nadu (p. 1–4)."
+      }
+    },
+    {
+      "id": "TNMSC00041",
+      "category": "admission_details",
+      "title": "Admission authority",
+      "content": "Admission authority: Selection Committee, Directorate of Medical Education & Research, No.162, Periyar E.V.R. High Road, Kilpauk, Chennai – 600 010 (p. 1).",
+      "keywords": [
+        "admission",
+        "authority"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Admission authority",
+        "value": "Selection Committee, Directorate of Medical Education & Research, No.162, Periyar E.V.R. High Road, Kilpauk, Chennai – 600 010 (p. 1)."
+      }
+    },
+    {
+      "id": "TNMSC00042",
+      "category": "admission_details",
+      "title": "Date of Notification",
+      "content": "Date of Notification: 02-10-2026 (p. 2).",
+      "keywords": [
+        "date",
+        "of",
+        "notification"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 2
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Date of Notification",
+        "value": "02-10-2026 (p. 2)."
+      }
+    },
+    {
+      "id": "TNMSC00043",
+      "category": "admission_details",
+      "title": "Application start",
+      "content": "Application start: 02-10-2026 12 Noon (p. 2).",
+      "keywords": [
+        "application",
+        "start"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 2
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Application start",
+        "value": "02-10-2026 12 Noon (p. 2)."
+      }
+    },
+    {
+      "id": "TNMSC00044",
+      "category": "admission_details",
+      "title": "Application end",
+      "content": "Application end: 07-10-2026 upto 11.55 P.M. (p. 2).",
+      "keywords": [
+        "application",
+        "end"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 2
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Application end",
+        "value": "07-10-2026 upto 11.55 P.M. (p. 2)."
+      }
+    },
+    {
+      "id": "TNMSC00045",
+      "category": "admission_details",
+      "title": "Entrance examination",
+      "content": "Entrance examination: Not specified in this document.",
+      "keywords": [
+        "entrance",
+        "examination"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Entrance examination",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSC00046",
+      "category": "admission_details",
+      "title": "Exam date",
+      "content": "Exam date: Not specified in this document.",
+      "keywords": [
+        "exam",
+        "date"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Exam date",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSC00047",
+      "category": "admission_details",
+      "title": "Tentative rank declaration",
+      "content": "Tentative rank declaration: Will be notified later (p. 2).",
+      "keywords": [
+        "tentative",
+        "rank",
+        "declaration"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 2
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Tentative rank declaration",
+        "value": "Will be notified later (p. 2)."
+      }
+    },
+    {
+      "id": "TNMSC00048",
+      "category": "admission_details",
+      "title": "Tentative counselling date",
+      "content": "Tentative counselling date: Will be notified later (p. 2).",
+      "keywords": [
+        "tentative",
+        "counselling",
+        "date"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 2
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Tentative counselling date",
+        "value": "Will be notified later (p. 2)."
+      }
+    },
+    {
+      "id": "TNMSC00049",
+      "category": "admission_details",
+      "title": "Commencement of courses",
+      "content": "Commencement of courses: Will be notified later (p. 2).",
+      "keywords": [
+        "commencement",
+        "of",
+        "courses"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 2
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Commencement of courses",
+        "value": "Will be notified later (p. 2)."
+      }
+    },
+    {
+      "id": "TNMSC00050",
+      "category": "admission_details",
+      "title": "Closure of admission",
+      "content": "Closure of admission: Will be notified later (p. 2).",
+      "keywords": [
+        "closure",
+        "of",
+        "admission"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 2
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Closure of admission",
+        "value": "Will be notified later (p. 2)."
+      }
+    },
+    {
+      "id": "TNMSC00051",
+      "category": "admission_details",
+      "title": "Application fee",
+      "content": "Application fee: Non-refundable application fee of Rs.1200/- (p. 1, 3). SC / SCA / ST candidates of Tamil Nadu are exempted from application fee (p. 5).",
+      "keywords": [
+        "application",
+        "fee"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Application fee",
+        "value": "Non-refundable application fee of Rs.1200/- (p. 1, 3). SC / SCA / ST candidates of Tamil Nadu are exempted from application fee (p. 5)."
+      }
+    },
+    {
+      "id": "TNMSC00052",
+      "category": "admission_details",
+      "title": "Counselling registration fee",
+      "content": "Counselling registration fee: Rs.500/- through ONLINE as Registration fee (p. 9).",
+      "keywords": [
+        "counselling",
+        "registration",
+        "fee"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 9
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Counselling registration fee",
+        "value": "Rs.500/- through ONLINE as Registration fee (p. 9)."
+      }
+    },
+    {
+      "id": "TNMSC00053",
+      "category": "admission_details",
+      "title": "Allotment tuition payment",
+      "content": "Allotment tuition payment: Rs.5,000/- through ONLINE towards Tuition Fee for downloading the allotment order; adjusted towards tuition fee (p. 9, 12).",
+      "keywords": [
+        "allotment",
+        "tuition",
+        "payment"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 9
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Allotment tuition payment",
+        "value": "Rs.5,000/- through ONLINE towards Tuition Fee for downloading the allotment order; adjusted towards tuition fee (p. 9, 12)."
+      }
+    },
+    {
+      "id": "TNMSC00054",
+      "category": "admission_details",
+      "title": "Counselling method",
+      "content": "Counselling method: ONLINE COUNSELLING based on rank and rule of reservation / roster system (p. 8).",
+      "keywords": [
+        "counselling",
+        "method"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 8
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Counselling method",
+        "value": "ONLINE COUNSELLING based on rank and rule of reservation / roster system (p. 8)."
+      }
+    },
+    {
+      "id": "TNMSC00055",
+      "category": "admission_details",
+      "title": "Choice locking",
+      "content": "Choice locking: Candidates have to register and choice lock preferences; once submitted, options cannot be changed later (p. 8).",
+      "keywords": [
+        "choice",
+        "locking"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 8
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Choice locking",
+        "value": "Candidates have to register and choice lock preferences; once submitted, options cannot be changed later (p. 8)."
+      }
+    },
+    {
+      "id": "TNMSC00056",
+      "category": "admission_details",
+      "title": "Rounds",
+      "content": "Rounds: Candidates not registered/choice locked in 1st round are permitted to subsequent rounds; re-allotment for speciality/college is permitted only during 2nd phase (p. 8).",
+      "keywords": [
+        "rounds"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 8
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Rounds",
+        "value": "Candidates not registered/choice locked in 1st round are permitted to subsequent rounds; re-allotment for speciality/college is permitted only during 2nd phase (p. 8)."
+      }
+    },
+    {
+      "id": "TNMSC00057",
+      "category": "admission_details",
+      "title": "Transfer",
+      "content": "Transfer: Request for transfer from one College / Speciality, individual transfer requests, and mutual transfers are not permitted (p. 8).",
+      "keywords": [
+        "transfer"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 8
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Transfer",
+        "value": "Request for transfer from one College / Speciality, individual transfer requests, and mutual transfers are not permitted (p. 8)."
+      }
+    },
+    {
+      "id": "TNMSC00058",
+      "category": "admission_details",
+      "title": "Reservation",
+      "content": "Reservation: Open Competition 31%; Backward Class 30%; Most Backward / Denotified 20%; Scheduled Caste 18%; Scheduled Tribe 1% (p. 9).",
+      "keywords": [
+        "reservation"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 9
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Reservation",
+        "value": "Open Competition 31%; Backward Class 30%; Most Backward / Denotified 20%; Scheduled Caste 18%; Scheduled Tribe 1% (p. 9)."
+      }
+    },
+    {
+      "id": "TNMSC00059",
+      "category": "admission_details",
+      "title": "BC Muslim reservation",
+      "content": "BC Muslim reservation: 3.5% within BC reservation (p. 9).",
+      "keywords": [
+        "bc",
+        "muslim",
+        "reservation"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 9
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "BC Muslim reservation",
+        "value": "3.5% within BC reservation (p. 9)."
+      }
+    },
+    {
+      "id": "TNMSC00060",
+      "category": "admission_details",
+      "title": "Arunthathiyar reservation",
+      "content": "Arunthathiyar reservation: 16% of seats out of 18% SC quota (p. 9).",
+      "keywords": [
+        "arunthathiyar",
+        "reservation"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 9
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Arunthathiyar reservation",
+        "value": "16% of seats out of 18% SC quota (p. 9)."
+      }
+    },
+    {
+      "id": "TNMSC00061",
+      "category": "admission_details",
+      "title": "Service reservation",
+      "content": "Service reservation: 50% of seats in each College in each speciality are reserved for service candidates, in addition to service candidates selected in open category (p. 10).",
+      "keywords": [
+        "service",
+        "reservation"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 10
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Service reservation",
+        "value": "50% of seats in each College in each speciality are reserved for service candidates, in addition to service candidates selected in open category (p. 10)."
+      }
+    },
+    {
+      "id": "TNMSC00062",
+      "category": "admission_details",
+      "title": "Self-financing seat sharing",
+      "content": "Self-financing seat sharing: Seat sharing between Government quota and management quota seats in self-financing private institutions will be as per existing State Government policy and applicable court orders (p. 10).",
+      "keywords": [
+        "self-financing",
+        "seat",
+        "sharing"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 10
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Self-financing seat sharing",
+        "value": "Seat sharing between Government quota and management quota seats in self-financing private institutions will be as per existing State Government policy and applicable court orders (p. 10)."
+      }
+    },
+    {
+      "id": "TNMSC00063",
+      "category": "admission_details",
+      "title": "Differently abled reservation",
+      "content": "Differently abled reservation: 5% of total seats available in Government Medical Institutions are reserved for Persons with disabilities (p. 10).",
+      "keywords": [
+        "differently",
+        "abled",
+        "reservation"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 10
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Differently abled reservation",
+        "value": "5% of total seats available in Government Medical Institutions are reserved for Persons with disabilities (p. 10)."
+      }
+    },
+    {
+      "id": "TNMSC00064",
+      "category": "admission_details",
+      "title": "Disability eligibility",
+      "content": "Disability eligibility: 40-80% may be considered eligible; more than 80% NOT ELIGIBLE; less than 40% NOT ELIGIBLE for reservation (p. 10). Candidates with less than 40% may apply under General Category (p. 11).",
+      "keywords": [
+        "disability",
+        "eligibility"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 10
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Disability eligibility",
+        "value": "40-80% may be considered eligible; more than 80% NOT ELIGIBLE; less than 40% NOT ELIGIBLE for reservation (p. 10). Candidates with less than 40% may apply under General Category (p. 11)."
+      }
+    },
+    {
+      "id": "TNMSC00065",
+      "category": "admission_details",
+      "title": "Required documents",
+      "content": "Required documents: B.Sc. Nursing Degree Certificate/provisional pass certificate; first-year/semester to final-year/semester mark sheets; Tamil Nadu Nurses and Midwives Council Permanent/Provisional Registration Certificate or acknowledgement; valid Community Certificate; birth/date-of-birth evidence; Eligibility Certificate if applicable; Attempt Certificate; one-year Experience Certificate; Nativity Certificate if applicable; Posting order for service candidates (p. 6).",
+      "keywords": [
+        "required",
+        "documents"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 6
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Required documents",
+        "value": "B.Sc. Nursing Degree Certificate/provisional pass certificate; first-year/semester to final-year/semester mark sheets; Tamil Nadu Nurses and Midwives Council Permanent/Provisional Registration Certificate or acknowledgement; valid Community Certificate; birth/date-of-birth evidence; Eligibility Certificate if applicable; Attempt Certificate; one-year Experience Certificate; Nativity Certificate if applicable; Posting order for service candidates (p. 6)."
+      }
+    },
+    {
+      "id": "TNMSC00066",
+      "category": "admission_details",
+      "title": "Original documents",
+      "content": "Original documents: Original Certificates / Documents must be produced at admission for certificate verification (p. 7).",
+      "keywords": [
+        "original",
+        "documents"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 7
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Original documents",
+        "value": "Original Certificates / Documents must be produced at admission for certificate verification (p. 7)."
+      }
+    },
+    {
+      "id": "TNMSC00067",
+      "category": "admission_details",
+      "title": "Medical certificate",
+      "content": "Medical certificate: For differently abled special category, certificate from the concerned Medical Board is required and must have been obtained within three months prior to application (p. 11).",
+      "keywords": [
+        "medical",
+        "certificate"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 11
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Medical certificate",
+        "value": "For differently abled special category, certificate from the concerned Medical Board is required and must have been obtained within three months prior to application (p. 11)."
+      }
+    },
+    {
+      "id": "TNMSC00068",
+      "category": "admission_details",
+      "title": "Hepatitis-B",
+      "content": "Hepatitis-B: Selected candidates should take Hepatitis-B vaccine and submit a medical certificate at joining; admission to any Post Graduate course will not be allowed without the certificate (p. 13).",
+      "keywords": [
+        "hepatitis-b"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": 13
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Hepatitis-B",
+        "value": "Selected candidates should take Hepatitis-B vaccine and submit a medical certificate at joining; admission to any Post Graduate course will not be allowed without the certificate (p. 13)."
+      }
+    },
+    {
+      "id": "TNMSC00069",
+      "category": "institutions",
+      "title": "College name",
+      "content": "College name: Not specified in this document.",
+      "keywords": [
+        "college",
+        "name"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "College name",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSC00070",
+      "category": "institutions",
+      "title": "Type (government/private)",
+      "content": "Type (government/private): Not specified for individual colleges in this document.",
+      "keywords": [
+        "type",
+        "government/private"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Type (government/private)",
+        "value": "Not specified for individual colleges in this document."
+      }
+    },
+    {
+      "id": "TNMSC00071",
+      "category": "institutions",
+      "title": "University",
+      "content": "University: Tamil Nadu Dr. M.G.R. Medical University is named as the affiliating University in the prospectus scope (p. 1–3). Individual college affiliation is Not specified in this document.",
+      "keywords": [
+        "university"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "University",
+        "value": "Tamil Nadu Dr. M.G.R. Medical University is named as the affiliating University in the prospectus scope (p. 1–3). Individual college affiliation is Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSC00072",
+      "category": "institutions",
+      "title": "District",
+      "content": "District: Not specified in this document.",
+      "keywords": [
+        "district"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "District",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSC00073",
+      "category": "institutions",
+      "title": "Programme",
+      "content": "Programme: M.Sc. (Nursing) Course (p. 1).",
+      "keywords": [
+        "programme"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Programme",
+        "value": "M.Sc. (Nursing) Course (p. 1)."
+      }
+    },
+    {
+      "id": "TNMSC00074",
+      "category": "institutions",
+      "title": "Seats",
+      "content": "Seats: Not specified in this document.",
+      "keywords": [
+        "seats"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Seats",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSC00075",
+      "category": "registration",
+      "title": "Registration mentioned",
+      "content": "Registration mentioned: Tamil Nadu Nurses and Midwives Council Permanent / Provisional Registration Certificates or acknowledgement of registration are required as application documents (p. 6).",
+      "keywords": [
+        "registration",
+        "mentioned"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "6. Registration",
+        "page_number": 6
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Registration mentioned",
+        "value": "Tamil Nadu Nurses and Midwives Council Permanent / Provisional Registration Certificates or acknowledgement of registration are required as application documents (p. 6)."
+      }
+    },
+    {
+      "id": "TNMSC00076",
+      "category": "registration",
+      "title": "Registration timing",
+      "content": "Registration timing: The experience requirement is calculated from the date of Registration, defined in the PDF as the date of receipt of acknowledgement of registration of the Nurses and Midwives Council in any State Council in the country (p. 5).",
+      "keywords": [
+        "registration",
+        "timing"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "6. Registration",
+        "page_number": 5
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Registration timing",
+        "value": "The experience requirement is calculated from the date of Registration, defined in the PDF as the date of receipt of acknowledgement of registration of the Nurses and Midwives Council in any State Council in the country (p. 5)."
+      }
+    },
+    {
+      "id": "TNMSC00077",
+      "category": "registration",
+      "title": "Post-course registration procedure",
+      "content": "Post-course registration procedure: Not specified in this document.",
+      "keywords": [
+        "post-course",
+        "registration",
+        "procedure"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "6. Registration",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Post-course registration procedure",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSC00078",
+      "category": "registration",
+      "title": "Post-course registration eligibility",
+      "content": "Post-course registration eligibility: Not specified in this document.",
+      "keywords": [
+        "post-course",
+        "registration",
+        "eligibility"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "6. Registration",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Post-course registration eligibility",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSC00079",
+      "category": "source_scope_notes",
+      "title": "Good for",
+      "content": "Good for: Eligibility, admission process, counselling rules, reservation rules, registration documents/requirements stated in the PDF, fees, duration, service/non-service rules, and other prospectus rules.",
+      "keywords": [
+        "good",
+        "for"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "What This Word Document Is Good For / Is Not For",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Good for",
+        "value": "Eligibility, admission process, counselling rules, reservation rules, registration documents/requirements stated in the PDF, fees, duration, service/non-service rules, and other prospectus rules."
+      }
+    },
+    {
+      "id": "TNMSC00080",
+      "category": "source_scope_notes",
+      "title": "Keep in Excel instead",
+      "content": "Keep in Excel instead: College lists with seats/districts, rank lists, allotments, and vacancy positions, especially when they contain many rows.",
+      "keywords": [
+        "keep",
+        "in",
+        "excel",
+        "instead"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "What This Word Document Is Good For / Is Not For",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Keep in Excel instead",
+        "value": "College lists with seats/districts, rank lists, allotments, and vacancy positions, especially when they contain many rows."
+      }
+    },
+    {
+      "id": "TNMSC00081",
+      "category": "source_scope_notes",
+      "title": "Source rule",
+      "content": "Source rule: Only the attached MSC NURSING.pdf was used. No outside knowledge was added.",
+      "keywords": [
+        "source",
+        "rule"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "What This Word Document Is Good For / Is Not For",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      },
+      "structured_data": {
+        "field": "Source rule",
+        "value": "Only the attached MSC NURSING.pdf was used. No outside knowledge was added."
+      }
+    },
+    {
+      "id": "TNMSC00082",
+      "category": "missing_information",
+      "title": "Required subjects for the qualifying B.Sc. Nursing course",
+      "content": "Required subjects for the qualifying B.Sc. Nursing course — Not specified in this document.",
+      "keywords": [
+        "missing information",
+        "not specified",
+        "m.sc nursing"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    },
+    {
+      "id": "TNMSC00083",
+      "category": "missing_information",
+      "title": "Age requirement",
+      "content": "Age requirement — Not specified in this document.",
+      "keywords": [
+        "missing information",
+        "not specified",
+        "m.sc nursing"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    },
+    {
+      "id": "TNMSC00084",
+      "category": "missing_information",
+      "title": "Curriculum",
+      "content": "Curriculum — Not specified in this document.",
+      "keywords": [
+        "missing information",
+        "not specified",
+        "m.sc nursing"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    },
+    {
+      "id": "TNMSC00085",
+      "category": "missing_information",
+      "title": "Detailed clinical requirements",
+      "content": "Detailed clinical requirements — Not specified in this document.",
+      "keywords": [
+        "missing information",
+        "not specified",
+        "m.sc nursing"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    },
+    {
+      "id": "TNMSC00086",
+      "category": "missing_information",
+      "title": "Higher-study pathways",
+      "content": "Higher-study pathways — Not specified in this document.",
+      "keywords": [
+        "missing information",
+        "not specified",
+        "m.sc nursing"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    },
+    {
+      "id": "TNMSC00087",
+      "category": "missing_information",
+      "title": "Entrance examination",
+      "content": "Entrance examination — Not specified in this document.",
+      "keywords": [
+        "missing information",
+        "not specified",
+        "m.sc nursing"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    },
+    {
+      "id": "TNMSC00088",
+      "category": "missing_information",
+      "title": "Exam date",
+      "content": "Exam date — Not specified in this document.",
+      "keywords": [
+        "missing information",
+        "not specified",
+        "m.sc nursing"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    },
+    {
+      "id": "TNMSC00089",
+      "category": "missing_information",
+      "title": "Specific counselling date",
+      "content": "Specific counselling date — Not specified in this document; the PDF says it will be notified later and that counselling information will be put on the website (p. 2, 9).",
+      "keywords": [
+        "missing information",
+        "not specified",
+        "m.sc nursing"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    },
+    {
+      "id": "TNMSC00090",
+      "category": "missing_information",
+      "title": "College-by-college institution list and seats",
+      "content": "College-by-college institution list and seats — Not specified in this document.",
+      "keywords": [
+        "missing information",
+        "not specified",
+        "m.sc nursing"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    },
+    {
+      "id": "TNMSC00091",
+      "category": "missing_information",
+      "title": "Post-course professional registration procedure",
+      "content": "Post-course professional registration procedure — Not specified in this document.",
+      "keywords": [
+        "missing information",
+        "not specified",
+        "m.sc nursing"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    },
+    {
+      "id": "TNMSC00092",
+      "category": "document_overview",
+      "title": "Document identity",
+      "content": "Tamil Nadu M.Sc. (Nursing) 2026–2027 PDF-only extracted student and admission document; source PDF named MSC NURSING.pdf and stated to contain 31 pages.",
+      "keywords": [
+        "Tamil Nadu",
+        "M.Sc. Nursing",
+        "2026-2027"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Document header",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    },
+    {
+      "id": "TNMSC00093",
+      "category": "document_overview",
+      "title": "Admission scope",
+      "content": "The PDF states that admission covers Tamil Nadu Government Medical Colleges and Government Quota seats in Self-Financing Private Institutions affiliated to the Tamil Nadu Dr. M.G.R. Medical University.",
+      "keywords": [
+        "Tamil Nadu",
+        "M.Sc. Nursing",
+        "2026-2027"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    },
+    {
+      "id": "TNMSC00094",
+      "category": "document_overview",
+      "title": "Institution matrix limitation",
+      "content": "The provided PDF does not contain a college-by-college institution/seat matrix. Individual college name, type, district, and seats are not specified in this document.",
+      "keywords": [
+        "Tamil Nadu",
+        "M.Sc. Nursing",
+        "2026-2027"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    },
+    {
+      "id": "TNMSC00095",
+      "category": "document_overview",
+      "title": "Source limitation",
+      "content": "Only the attached MSC NURSING.pdf was used in the extraction. No outside knowledge was added.",
+      "keywords": [
+        "Tamil Nadu",
+        "M.Sc. Nursing",
+        "2026-2027"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "What This Word Document Is Good For / Is Not For",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    },
+    {
+      "id": "TNMSC00096",
+      "category": "document_overview",
+      "title": "Use guidance",
+      "content": "This source is suitable for eligibility, admission process, counselling rules, reservation rules, registration documents/requirements stated in the PDF, fees, duration, service/non-service rules, and other prospectus rules. College lists with seats/districts, rank lists, allotments, and vacancy positions should be kept in Excel instead, especially when they contain many rows.",
+      "keywords": [
+        "Tamil Nadu",
+        "M.Sc. Nursing",
+        "2026-2027"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "What This Word Document Is Good For / Is Not For",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_basis": "attached PDF-only extraction document"
+      }
+    }
+  ]
+}

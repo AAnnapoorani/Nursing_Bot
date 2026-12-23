@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    container_name: nursing-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: nursing_user
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: nursing_rag
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - nursing_pgdata:/var/lib/postgresql/data
+
+volumes:
+  nursing_pgdata:
+

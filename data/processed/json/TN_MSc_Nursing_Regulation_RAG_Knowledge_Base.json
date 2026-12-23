@@ -1,0 +1,1346 @@
+{
+  "knowledge_base": "Tamil Nadu M.Sc. Nursing Regulation RAG Knowledge Base",
+  "schema_version": "1.0",
+  "source_document": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+  "document_title": "M.Sc. Post Graduate Degree in Nursing — PDF-Only Extraction (Regulation and Syllabus 2010–2011)",
+  "dataset_scope": {
+    "programme": "M.Sc Post Graduate Degree in Nursing",
+    "state": "Tamil Nadu",
+    "document_academic_year": "2010-2011",
+    "requested_academic_year": "2026-2027",
+    "requested_year_status": "not specified in source document",
+    "university": "The Tamil Nadu Dr.M.G.R. Medical University, Chennai"
+  },
+  "source_integrity_note": "Derived only from the uploaded rechecked PDF-only extraction DOCX. The underlying regulation is explicitly dated 2010–2011 and modified up to the 41st Standing Academic Board held on 14.6.2011. It is not labelled as a 2026–2027 regulation. Missing fields are preserved as not specified; no external information or assumptions have been added.",
+  "rag_ingestion_notes": [
+    "Each table row is stored as an individual structured record with structured_data.field and structured_data.value.",
+    "Paragraph-based regulation details, eligibility, curriculum, clinical hours, examination scheme, attendance, passing rules, missing information, and source caveats are indexed as separate records.",
+    "Source page numbers are only populated when a page reference is reliably available in the row text; otherwise null is used.",
+    "Do not use this regulation document as a current 2026–2027 admission prospectus or as a college-wise seat matrix.",
+    "record_count counts records, not unique facts."
+  ],
+  "record_count": 46,
+  "records": [
+    {
+      "id": "TNMSCR00001",
+      "category": "source_details",
+      "title": "University / Board",
+      "content": "University / Board: The Tamil Nadu Dr.M.G.R. Medical University, Chennai – 600 032. (p. 1)",
+      "keywords": [
+        "university",
+        "board"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Source details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "University / Board",
+        "value": "The Tamil Nadu Dr.M.G.R. Medical University, Chennai – 600 032. (p. 1)"
+      }
+    },
+    {
+      "id": "TNMSCR00002",
+      "category": "source_details",
+      "title": "Document academic year",
+      "content": "Document academic year: 2010 – 2011. (p. 1)",
+      "keywords": [
+        "document",
+        "academic",
+        "year"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Source details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Document academic year",
+        "value": "2010 – 2011. (p. 1)"
+      }
+    },
+    {
+      "id": "TNMSCR00003",
+      "category": "source_details",
+      "title": "Modification stated",
+      "content": "Modification stated: Modified upto 41st Standing Academic Board held on 14.6.2011. (p. 1)",
+      "keywords": [
+        "modification",
+        "stated"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Source details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Modification stated",
+        "value": "Modified upto 41st Standing Academic Board held on 14.6.2011. (p. 1)"
+      }
+    },
+    {
+      "id": "TNMSCR00004",
+      "category": "source_details",
+      "title": "Requested 2026–27 status",
+      "content": "Requested 2026–27 status: Not specified in this document.",
+      "keywords": [
+        "requested",
+        "status"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Source details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Requested 2026–27 status",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSCR00005",
+      "category": "source_details",
+      "title": "Official website written in the PDF",
+      "content": "Official website written in the PDF: www.tnmmu.ac.in (p. 7)",
+      "keywords": [
+        "official",
+        "website",
+        "written",
+        "in",
+        "the",
+        "pdf"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Source details",
+        "page_number": 7
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Official website written in the PDF",
+        "value": "www.tnmmu.ac.in (p. 7)"
+      }
+    },
+    {
+      "id": "TNMSCR00006",
+      "category": "student_qualification",
+      "title": "Board / University",
+      "content": "Board / University: The Tamil Nadu Dr.M.G.R. Medical University, Chennai. (p. 1)",
+      "keywords": [
+        "board",
+        "university"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Board / University",
+        "value": "The Tamil Nadu Dr.M.G.R. Medical University, Chennai. (p. 1)"
+      }
+    },
+    {
+      "id": "TNMSCR00007",
+      "category": "student_qualification",
+      "title": "Required subjects",
+      "content": "Required subjects: Not specified in this document.",
+      "keywords": [
+        "required",
+        "subjects"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Required subjects",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSCR00008",
+      "category": "student_qualification",
+      "title": "Minimum marks",
+      "content": "Minimum marks: Not specified in this document.",
+      "keywords": [
+        "minimum",
+        "marks"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Minimum marks",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSCR00009",
+      "category": "student_qualification",
+      "title": "Age requirement",
+      "content": "Age requirement: Not specified in this document.",
+      "keywords": [
+        "age",
+        "requirement"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Age requirement",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSCR00010",
+      "category": "student_qualification",
+      "title": "State",
+      "content": "State: Tamil Nadu is stated through The Tamil Nadu Dr.M.G.R. Medical University, Chennai. (pp. 1, 6)",
+      "keywords": [
+        "state"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "State",
+        "value": "Tamil Nadu is stated through The Tamil Nadu Dr.M.G.R. Medical University, Chennai. (pp. 1, 6)"
+      }
+    },
+    {
+      "id": "TNMSCR00011",
+      "category": "student_qualification",
+      "title": "Category requirements",
+      "content": "Category requirements: Not specified in this document.",
+      "keywords": [
+        "category",
+        "requirements"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Category requirements",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSCR00012",
+      "category": "programme_details",
+      "title": "Level",
+      "content": "Level: Post Graduate Degree. (pp. 1, 6)",
+      "keywords": [
+        "level"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "2. Programme Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Level",
+        "value": "Post Graduate Degree. (pp. 1, 6)"
+      }
+    },
+    {
+      "id": "TNMSCR00013",
+      "category": "programme_details",
+      "title": "Duration",
+      "content": "Duration: Two academic years. (p. 7)",
+      "keywords": [
+        "duration"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "2. Programme Details",
+        "page_number": 7
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Duration",
+        "value": "Two academic years. (p. 7)"
+      }
+    },
+    {
+      "id": "TNMSCR00014",
+      "category": "programme_details",
+      "title": "Eligibility",
+      "content": "Eligibility: B.Sc. Nursing Degree of this University or any other University accepted as equivalent; registration with the State Registration Council of Nursing and Midwifery; one year of experience after registration for B.Sc. Nursing graduates; minimum one year of work experience prior or after Post Basic B.Sc Nursing; male candidates must meet the Midwifery-related requirement stated in the document; medical fitness certificate required. (p. 6)",
+      "keywords": [
+        "eligibility"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "2. Programme Details",
+        "page_number": 6
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Eligibility",
+        "value": "B.Sc. Nursing Degree of this University or any other University accepted as equivalent; registration with the State Registration Council of Nursing and Midwifery; one year of experience after registration for B.Sc. Nursing graduates; minimum one year of work experience prior or after Post Basic B.Sc Nursing; male candidates must meet the Midwifery-related requirement stated in the document; medical fitness certificate required. (p. 6)"
+      }
+    },
+    {
+      "id": "TNMSCR00015",
+      "category": "programme_details",
+      "title": "Admission method",
+      "content": "Admission method: Not specified in this document.",
+      "keywords": [
+        "admission",
+        "method"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Admission method",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSCR00016",
+      "category": "programme_details",
+      "title": "Curriculum",
+      "content": "Curriculum: The curriculum and syllabi shall be as prescribed by the Standing Academic Board from time to time. The document lists five branches: Medical Surgical Nursing; Child Health Nursing (Paediatric Nursing); Obstetrics & Gynecological Nursing (Maternity Nursing); Community Health Nursing; Psychiatric Nursing (Mental Health Nursing). (p. 7)",
+      "keywords": [
+        "curriculum"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "2. Programme Details",
+        "page_number": 7
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Curriculum",
+        "value": "The curriculum and syllabi shall be as prescribed by the Standing Academic Board from time to time. The document lists five branches: Medical Surgical Nursing; Child Health Nursing (Paediatric Nursing); Obstetrics & Gynecological Nursing (Maternity Nursing); Community Health Nursing; Psychiatric Nursing (Mental Health Nursing). (p. 7)"
+      }
+    },
+    {
+      "id": "TNMSCR00017",
+      "category": "programme_details",
+      "title": "Clinical requirements",
+      "content": "Clinical requirements: Clinical/practical instruction is prescribed. The first year has 1300 practical hours and the second year has 1600 practical hours; Clinical Speciality-I is 750 practical hours and Clinical Speciality-II is 1050 practical hours. (p. 11)",
+      "keywords": [
+        "clinical",
+        "requirements"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "2. Programme Details",
+        "page_number": 11
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Clinical requirements",
+        "value": "Clinical/practical instruction is prescribed. The first year has 1300 practical hours and the second year has 1600 practical hours; Clinical Speciality-I is 750 practical hours and Clinical Speciality-II is 1050 practical hours. (p. 11)"
+      }
+    },
+    {
+      "id": "TNMSCR00018",
+      "category": "programme_details",
+      "title": "Qualification awarded",
+      "content": "Qualification awarded: Degree of Master of Science in Nursing is awarded after prescribed two-year study and successful completion of all programme requirements including dissertation. (p. 13)",
+      "keywords": [
+        "qualification",
+        "awarded"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "2. Programme Details",
+        "page_number": 13
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Qualification awarded",
+        "value": "Degree of Master of Science in Nursing is awarded after prescribed two-year study and successful completion of all programme requirements including dissertation. (p. 13)"
+      }
+    },
+    {
+      "id": "TNMSCR00019",
+      "category": "programme_details",
+      "title": "Registration implications",
+      "content": "Registration implications: A candidate admitted to an affiliated institution shall register his/her name with the University by submitting the prescribed application, fee and declaration through the Head of the affiliated institution within 60 days from the prescribed cut-off date. (p. 7) The admission requirements also state that candidates should have registered with the State Registration Council of Nursing and Midwifery. (p. 6)",
+      "keywords": [
+        "registration",
+        "implications"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "2. Programme Details",
+        "page_number": 7
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Registration implications",
+        "value": "A candidate admitted to an affiliated institution shall register his/her name with the University by submitting the prescribed application, fee and declaration through the Head of the affiliated institution within 60 days from the prescribed cut-off date. (p. 7) The admission requirements also state that candidates should have registered with the State Registration Council of Nursing and Midwifery. (p. 6)"
+      }
+    },
+    {
+      "id": "TNMSCR00020",
+      "category": "programme_details",
+      "title": "Higher-study pathways",
+      "content": "Higher-study pathways: The document states that the programme provides the basis for the post masteral programme in nursing. (p. 5)",
+      "keywords": [
+        "higher-study",
+        "pathways"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "2. Programme Details",
+        "page_number": 5
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Higher-study pathways",
+        "value": "The document states that the programme provides the basis for the post masteral programme in nursing. (p. 5)"
+      }
+    },
+    {
+      "id": "TNMSCR00021",
+      "category": "admission_details",
+      "title": "Programme",
+      "content": "Programme: M.Sc Post Graduate Degree Course in Nursing. (p. 6)",
+      "keywords": [
+        "programme"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "4. Admission Details",
+        "page_number": 6
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Programme",
+        "value": "M.Sc Post Graduate Degree Course in Nursing. (p. 6)"
+      }
+    },
+    {
+      "id": "TNMSCR00022",
+      "category": "admission_details",
+      "title": "State",
+      "content": "State: Tamil Nadu. (p. 1)",
+      "keywords": [
+        "state"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "4. Admission Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "State",
+        "value": "Tamil Nadu. (p. 1)"
+      }
+    },
+    {
+      "id": "TNMSCR00023",
+      "category": "admission_details",
+      "title": "Admission authority",
+      "content": "Admission authority: The Tamil Nadu Dr.M.G.R. Medical University is the university issuing these regulations. A separate admission authority is not specified in this document. (pp. 1, 6)",
+      "keywords": [
+        "admission",
+        "authority"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "4. Admission Details",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Admission authority",
+        "value": "The Tamil Nadu Dr.M.G.R. Medical University is the university issuing these regulations. A separate admission authority is not specified in this document. (pp. 1, 6)"
+      }
+    },
+    {
+      "id": "TNMSCR00024",
+      "category": "admission_details",
+      "title": "Entrance examination",
+      "content": "Entrance examination: Not specified in this document.",
+      "keywords": [
+        "entrance",
+        "examination"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "4. Admission Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Entrance examination",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSCR00025",
+      "category": "admission_details",
+      "title": "Application start date",
+      "content": "Application start date: Not specified in this document.",
+      "keywords": [
+        "application",
+        "start",
+        "date"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "4. Admission Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Application start date",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSCR00026",
+      "category": "admission_details",
+      "title": "Application end date",
+      "content": "Application end date: Not specified in this document.",
+      "keywords": [
+        "application",
+        "end",
+        "date"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "4. Admission Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Application end date",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSCR00027",
+      "category": "admission_details",
+      "title": "Exam date",
+      "content": "Exam date: University examination timing is stated as commencing from 1st June of the subsequent year for the academic-year cycle described; separate 2026–27 exam date is not specified. (p. 8)",
+      "keywords": [
+        "exam",
+        "date"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "4. Admission Details",
+        "page_number": 8
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Exam date",
+        "value": "University examination timing is stated as commencing from 1st June of the subsequent year for the academic-year cycle described; separate 2026–27 exam date is not specified. (p. 8)"
+      }
+    },
+    {
+      "id": "TNMSCR00028",
+      "category": "admission_details",
+      "title": "Counselling dates",
+      "content": "Counselling dates: Not specified in this document.",
+      "keywords": [
+        "counselling",
+        "dates"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "4. Admission Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Counselling dates",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSCR00029",
+      "category": "admission_details",
+      "title": "Application fee",
+      "content": "Application fee: Not specified in this document.",
+      "keywords": [
+        "application",
+        "fee"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "4. Admission Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Application fee",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSCR00030",
+      "category": "admission_details",
+      "title": "Quota / reservation rules",
+      "content": "Quota / reservation rules: Not specified in this document.",
+      "keywords": [
+        "quota",
+        "reservation",
+        "rules"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "4. Admission Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Quota / reservation rules",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSCR00031",
+      "category": "admission_details",
+      "title": "Rounds",
+      "content": "Rounds: Not specified in this document.",
+      "keywords": [
+        "rounds"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "4. Admission Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Rounds",
+        "value": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNMSCR00032",
+      "category": "admission_details",
+      "title": "Required documents / admission requirements",
+      "content": "Required documents / admission requirements: B.Sc. Nursing qualification/equivalent qualification; State Registration Council of Nursing and Midwifery registration; required work experience; medical fitness certificate. Candidates from other universities must obtain a migration certificate. Candidates seeking admission to an affiliated nursing institution must obtain an Eligibility Certificate from the University. (pp. 6–7)",
+      "keywords": [
+        "required",
+        "documents",
+        "admission",
+        "requirements"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "4. Admission Details",
+        "page_number": 6
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "Required documents / admission requirements",
+        "value": "B.Sc. Nursing qualification/equivalent qualification; State Registration Council of Nursing and Midwifery registration; required work experience; medical fitness certificate. Candidates from other universities must obtain a migration certificate. Candidates seeking admission to an affiliated nursing institution must obtain an Eligibility Certificate from the University. (pp. 6–7)"
+      }
+    },
+    {
+      "id": "TNMSCR00033",
+      "category": "regulation_details",
+      "title": "1st year",
+      "content": "1st year: Nursing Education",
+      "keywords": [
+        "st",
+        "year"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Additional extracted table",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "1st year",
+        "value": "Nursing Education"
+      }
+    },
+    {
+      "id": "TNMSCR00034",
+      "category": "regulation_details",
+      "title": "1st year",
+      "content": "1st year: Advanced Nursing Practice",
+      "keywords": [
+        "st",
+        "year"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Additional extracted table",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "1st year",
+        "value": "Advanced Nursing Practice"
+      }
+    },
+    {
+      "id": "TNMSCR00035",
+      "category": "regulation_details",
+      "title": "1st year",
+      "content": "1st year: Nursing Research and Statistics",
+      "keywords": [
+        "st",
+        "year"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Additional extracted table",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "1st year",
+        "value": "Nursing Research and Statistics"
+      }
+    },
+    {
+      "id": "TNMSCR00036",
+      "category": "regulation_details",
+      "title": "1st year",
+      "content": "1st year: Clinical Speciality – I",
+      "keywords": [
+        "st",
+        "year"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Additional extracted table",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "1st year",
+        "value": "Clinical Speciality – I"
+      }
+    },
+    {
+      "id": "TNMSCR00037",
+      "category": "regulation_details",
+      "title": "1st year",
+      "content": "1st year: Total",
+      "keywords": [
+        "st",
+        "year"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Additional extracted table",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "1st year",
+        "value": "Total"
+      }
+    },
+    {
+      "id": "TNMSCR00038",
+      "category": "regulation_details",
+      "title": "2nd year",
+      "content": "2nd year: Nursing Management",
+      "keywords": [
+        "nd",
+        "year"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Additional extracted table",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "2nd year",
+        "value": "Nursing Management"
+      }
+    },
+    {
+      "id": "TNMSCR00039",
+      "category": "regulation_details",
+      "title": "2nd year",
+      "content": "2nd year: Nursing Research (Dissertation)",
+      "keywords": [
+        "nd",
+        "year"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Additional extracted table",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "2nd year",
+        "value": "Nursing Research (Dissertation)"
+      }
+    },
+    {
+      "id": "TNMSCR00040",
+      "category": "regulation_details",
+      "title": "2nd year",
+      "content": "2nd year: Clinical Speciality – II",
+      "keywords": [
+        "nd",
+        "year"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Additional extracted table",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "2nd year",
+        "value": "Clinical Speciality – II"
+      }
+    },
+    {
+      "id": "TNMSCR00041",
+      "category": "regulation_details",
+      "title": "2nd year",
+      "content": "2nd year: Total",
+      "keywords": [
+        "nd",
+        "year"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Additional extracted table",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "structured_table_row",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      },
+      "structured_data": {
+        "field": "2nd year",
+        "value": "Total"
+      }
+    },
+    {
+      "id": "TNMSCR00042",
+      "category": "document_overview",
+      "title": "Source-year warning",
+      "content": "The source document is titled “REGULATION AND SYLLABUS FOR M.Sc POST GRADUATE DEGREE IN NURSING 2010–2011” and states it was modified up to the 41st Standing Academic Board held on 14.6.2011. The requested 2026–2027 status is not specified in this document.",
+      "keywords": [
+        "source limitation",
+        "M.Sc. Nursing",
+        "Tamil Nadu"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "Important source-year note",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      }
+    },
+    {
+      "id": "TNMSCR00043",
+      "category": "document_overview",
+      "title": "Programme duration",
+      "content": "The regulation states the M.Sc. Nursing programme duration is two academic years.",
+      "keywords": [
+        "source limitation",
+        "M.Sc. Nursing",
+        "Tamil Nadu"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      }
+    },
+    {
+      "id": "TNMSCR00044",
+      "category": "document_overview",
+      "title": "College list limitation",
+      "content": "The source does not provide a college-by-college institution list with government/private type, district, or seats.",
+      "keywords": [
+        "source limitation",
+        "M.Sc. Nursing",
+        "Tamil Nadu"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      }
+    },
+    {
+      "id": "TNMSCR00045",
+      "category": "document_overview",
+      "title": "PDF-only source integrity",
+      "content": "The extraction states that only the attached MSC REGULATIONS(1).pdf was used; no web source, current prospectus, external regulation, or inferred value was used to fill missing fields.",
+      "keywords": [
+        "source limitation",
+        "M.Sc. Nursing",
+        "Tamil Nadu"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "PDF-only verification note",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      }
+    },
+    {
+      "id": "TNMSCR00046",
+      "category": "document_overview",
+      "title": "Use limitation",
+      "content": "This source is useful for regulation-derived duration, subjects, curriculum structure, course hours, clinical/practical hours, examination scheme, attendance, and passing rules. It should not be used as a 2026–2027 admission prospectus.",
+      "keywords": [
+        "source limitation",
+        "M.Sc. Nursing",
+        "Tamil Nadu"
+      ],
+      "source": {
+        "file_name": "TN_MSc_Nursing_Regulation_PDF_Only_Extraction_RECHECKED.docx",
+        "section": "What this Word document is NOT good for",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_extracted_text",
+        "verification_status": "source_extracted",
+        "programme": "M.Sc Post Graduate Degree in Nursing",
+        "state": "Tamil Nadu",
+        "document_academic_year": "2010-2011",
+        "requested_academic_year": "2026-2027",
+        "current_year_status": "not specified in source document"
+      }
+    }
+  ]
+}

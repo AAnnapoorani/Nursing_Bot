@@ -1,0 +1,185 @@
+{
+  "dataset": "Nursing Career Awareness - International Higher Education & Overseas Registration Pathways",
+  "geographic_category": "INTERNATIONAL",
+  "generated": "2026-10-06",
+  "last_updated": "October 2026",
+  "version": "2.1.0",
+  "notes": [
+    "Covers international registration pathways for Indian nurses migrating to the United Kingdom and Australia.",
+    "Contains 2 international career records (CR-046 for UK NMC, CR-047 for Australia Ahpra).",
+    "Contains the authoritative cross-border progression edge PE-14 linking home registration to UK/Australia registration.",
+    "Explicitly references CR-050 (TNNMC online verification) in india_higher_education.json as an external evidence prerequisite.",
+    "Foreign credentials evaluation and verification are governed by home state council transmission to overseas regulators."
+  ],
+  "career_records": [
+    {
+      "career_record_id": "CR-046",
+      "higher_study": "Any registered nursing qualification (no M.Sc-specific rule found)",
+      "specialization": "Adult / child / mental health / learning disabilities (separate parts of register)",
+      "career_area": "International - United Kingdom",
+      "career_role": "Registered Nurse (NMC register) - overseas-trained applicants",
+      "role_description": "Not verified from an authoritative source.",
+      "workplace": "Healthcare -> NHS/other UK settings -> Registered Nurse",
+      "qualification_required": "Nursing qualification assessed by NMC; Test of Competence (ToC) for overseas applicants",
+      "registration_required": "Registration with UK NMC; (home registration good-standing evidence not verified from NMC pages read)",
+      "experience_required": "Not verified from NMC pages read",
+      "additional_requirements": "ToC has two parts: computer-based test (CBT) then practical OSCE (OSCE sat in the UK per NHS Employers). English language, health and character, ID check and indemnity arrangement required. IELTS/OET score levels NOT verified from NMC pages read.",
+      "responsibilities": "Not verified from an authoritative source.",
+      "government_private": "Government/Private (NHS and independent)",
+      "organization": "NMC (regulator); NHS employers",
+      "pay_information": "NV",
+      "career_progression": "Not verified from an authoritative source.",
+      "further_study": "Not verified from an authoritative source.",
+      "international_opportunity": "UK - NMC. Verify on nmc.org.uk before use.",
+      "source_ids": [
+        "SRC-028",
+        "SRC-029"
+      ],
+      "page_section": "Joining the register / ToC pages",
+      "jurisdiction": "United Kingdom",
+      "publication_date": "NV",
+      "effective_date": "Not verified from an authoritative source.",
+      "academic_year": "Not verified from an authoritative source.",
+      "last_verified": "2026-10-06",
+      "confidence": "Low",
+      "notes": "Official NMC summary pages only; detailed pages (English language scores, fees, test centres) NOT read. Number of OSCE centres differs between NHS Employers and RCN sources - see GAPS G-09.",
+      "interpretation": "No Indian source was used for UK requirements."
+    },
+    {
+      "career_record_id": "CR-047",
+      "higher_study": "Any registered nursing qualification (no M.Sc-specific rule found)",
+      "specialization": "General",
+      "career_area": "International - Australia",
+      "career_role": "Registered Nurse (NMBA / Ahpra) - internationally qualified nurses",
+      "role_description": "Not verified from an authoritative source.",
+      "workplace": "Healthcare -> Australian settings -> Registered Nurse",
+      "qualification_required": "Completion of self-check and any required assessment stage (Outcomes-Based Assessment: MCQ then OSCE, per secondary description); qualification category of India NOT verified",
+      "registration_required": "NMBA registration (via Ahpra)",
+      "experience_required": "Recency of practice standard applies",
+      "additional_requirements": "Registration standards: criminal history; English language skills; recency of practice; professional indemnity insurance. Revised English language skills standard effective 18 March 2025. Page reviewed 17/11/2023.",
+      "responsibilities": "Not verified from an authoritative source.",
+      "government_private": "Government/Private",
+      "organization": "NMBA / Ahpra",
+      "pay_information": "NV",
+      "career_progression": "Not verified from an authoritative source.",
+      "further_study": "Not verified from an authoritative source.",
+      "international_opportunity": "Australia - NMBA/Ahpra. Verify on nursingmidwiferyboard.gov.au before use.",
+      "source_ids": [
+        "SRC-030"
+      ],
+      "page_section": "IQNM Registration; ELS fact sheet",
+      "jurisdiction": "Australia",
+      "publication_date": "2023-11-17 (page review); 2025-03-18 (ELS standard)",
+      "effective_date": "Not verified from an authoritative source.",
+      "academic_year": "Not verified from an authoritative source.",
+      "last_verified": "2026-10-06",
+      "confidence": "Medium",
+      "notes": "NMBA classifies countries' qualifications; India's category was not verified from an official page.",
+      "interpretation": ""
+    }
+  ],
+  "pathway_edges": [
+    {
+      "edge_id": "PE-14",
+      "from_stage": "Registered nurse (home registration / TNNMC)",
+      "to_stage": "Registered Nurse - UK / Australia",
+      "edge_category": "Cross-Border Professional Migration Edge",
+      "local_evidence_records": [
+        "CR-046",
+        "CR-047"
+      ],
+      "external_evidence_records": [
+        {
+          "record_id": "CR-050",
+          "source_dataset": "india_higher_education.json",
+          "description": "TNNMC online NOC and foreign verification services (prerequisite home-council verification for overseas nursing registration)"
+        }
+      ],
+      "governing_regulatory_bodies": [
+        "Nursing and Midwifery Council (NMC - United Kingdom)",
+        "Australian Health Practitioner Regulation Agency (Ahpra - Australia)",
+        "Tamil Nadu Nurses and Midwives Council (TNNMC - Home Council for Verification)"
+      ],
+      "status": "Possible pathway - subject to foreign regulatory examination (UK NMC CBT/OSCE, Ahpra OBA) and visa requirements",
+      "notes": "Authoritative cross-border migration edge. Prerequisite home verification (CR-050) is maintained in the Indian higher education dataset."
+    }
+  ],
+  "source_register": [
+    {
+      "source_id": "SRC-028",
+      "source_authority": "Nursing and Midwifery Council (NMC), United Kingdom",
+      "source_title": "Register as a nurse or midwife if you trained outside the UK; Joining the register; Test of Competence",
+      "source_type": "Regulator web pages",
+      "source_urls": [
+        "https://www.nmc.org.uk/registration/joining-the-register/register-nurse-midwife/trained-outside-uk/",
+        "https://www.nmc.org.uk/Registration/Joining-the-register/",
+        "https://www.nmc.org.uk/toc"
+      ],
+      "publication_date": "Not verified from an authoritative source.",
+      "effective_date": "Not verified from an authoritative source.",
+      "academic_year": "Not verified from an authoritative source.",
+      "jurisdiction": "United Kingdom",
+      "source_tier": "Tier 1 (foreign regulator)",
+      "last_verified": "2026-10-06",
+      "verification_status": "Official regulator pages (summary pages read; detailed requirement pages NOT read)",
+      "access_note": ""
+    },
+    {
+      "source_id": "SRC-029",
+      "source_authority": "NHS Employers",
+      "source_title": "Recruitment of overseas nurses and midwives",
+      "source_type": "Employer-body guidance (supplementary)",
+      "source_urls": [
+        "https://nhsemployers.org/articles/recruitment-overseas-nurses-and-midwives"
+      ],
+      "publication_date": "Not verified from an authoritative source.",
+      "effective_date": "Not verified from an authoritative source.",
+      "academic_year": "Not verified from an authoritative source.",
+      "jurisdiction": "United Kingdom",
+      "source_tier": "Supplementary (not regulator)",
+      "last_verified": "2026-10-06",
+      "verification_status": "Supplementary only",
+      "access_note": ""
+    },
+    {
+      "source_id": "SRC-030",
+      "source_authority": "Nursing and Midwifery Board of Australia (NMBA) / Ahpra",
+      "source_title": "IQNM Registration page (reviewed 17/11/2023); Fact sheet: English language skills registration standard (revised standard effective 18 March 2025)",
+      "source_type": "Regulator web pages",
+      "source_urls": [
+        "https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Registration",
+        "https://www.nursingmidwiferyboard.gov.au/Codes-Guidelines-Statements/FAQ/fact-sheet-english-language-skills-registration-standard"
+      ],
+      "publication_date": "2023-11-17 (page review date); 2025-03-18 (ELS standard effective)",
+      "effective_date": "2025-03-18",
+      "academic_year": "Not verified from an authoritative source.",
+      "jurisdiction": "Australia",
+      "source_tier": "Tier 1 (foreign regulator)",
+      "last_verified": "2026-10-06",
+      "verification_status": "Official regulator pages (summary pages read)",
+      "access_note": ""
+    }
+  ],
+  "related_gaps": [
+    {
+      "gap_id": "G-09",
+      "category": "Conflict / unverified",
+      "description": "UK NMC: IELTS/OET score levels, fees and number of OSCE test centres were not verified from NMC pages (secondary sources disagree). NMBA: India's qualification category not verified.",
+      "action": "Read NMC English-language and Test-of-Competence pages and the NMBA assessment pages.",
+      "supporting_sources": []
+    },
+    {
+      "gap_id": "G-10",
+      "category": "Secondary-only",
+      "description": "MNS (Army), PGIMER research nurse, Manipal admin roles, Mother Terasa College and NORCET-9 rest on Tier 5 sources.",
+      "action": "Replace with official joinindianarmy.nic.in, PGIMER, Manipal and college notices.",
+      "supporting_sources": [
+        "SRC-031",
+        "SRC-032",
+        "SRC-033",
+        "SRC-034",
+        "SRC-035"
+      ]
+    }
+  ]
+}

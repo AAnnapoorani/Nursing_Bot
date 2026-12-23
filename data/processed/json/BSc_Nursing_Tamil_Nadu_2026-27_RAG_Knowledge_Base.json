@@ -1,0 +1,4307 @@
+{
+  "knowledge_base": "nursing_chatbot",
+  "schema_version": "1.0",
+  "source_document": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+  "document_title": "B.Sc. Nursing — PDF-only Extraction",
+  "requested_state_scope": "Tamil Nadu",
+  "academic_year_requested": "2026-27",
+  "source_control_note": "The source document states that its underlying PDF is the Indian Nursing Council (Revised Regulations and Curriculum for B.Sc. (Nursing) Program), Regulations, 2020, published in the Gazette of India on 5 July 2021. It explicitly says Tamil Nadu-specific admission details and the 2026-27 academic year are not stated in the source.",
+  "rag_ingestion_notes": [
+    "Records preserve extracted source content; they do not establish that information is current for Tamil Nadu admissions in 2026-27.",
+    "Null page numbers mean the Word extraction did not reliably associate every paragraph/table row with a source page.",
+    "Use source_file and section/table metadata for traceability.",
+    "For production RAG, consider chunking long records further and embedding the content field."
+  ],
+  "record_count": 190,
+  "records": [
+    {
+      "id": "NUR00001",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "B.Sc. NURSING — PDF-ONLY EXTRACTION",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "General Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00002",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "Tamil Nadu scope requested | Academic year 2026-27",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "General Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00003",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "Source-control note: This document extracts only information present in the uploaded PDF. The PDF is an Indian Nursing Council notification titled “Indian Nursing Council (Revised Regulations and Curriculum for B.Sc. (Nursing) Program), Regulations, 2020,” published in the Gazette of India on 5 July 2021. The uploaded filename contains “2023-24,” but the PDF text itself does not state an academic year of 2026-27. No Tamil Nadu-specific admission calendar, fee, college list, or 2026-27 notification is stated in the PDF.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "General Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00004",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "Source link: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "General Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00005",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "Programme: B.Sc. (Nursing)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "General Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00006",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "Requested State: Tamil Nadu",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "General Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00007",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "PDF-stated State-specific data: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "General Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00008",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "PDF-stated academic year: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "General Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00009",
+      "category": "1. Student Qualification Details",
+      "title": "1. Student Qualification Details",
+      "content": "1. Student Qualification Details",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "1. Student Qualification Details"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00010",
+      "category": "2. Programme Details",
+      "title": "2. Programme Details",
+      "content": "2. Programme Details",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "2. Programme Details"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00011",
+      "category": "Programme structure and subjects",
+      "title": "Programme structure and subjects",
+      "content": "Programme structure and subjects",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Programme structure and subjects"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00012",
+      "category": "Elective modules",
+      "title": "Elective modules",
+      "content": "Elective modules",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Elective modules"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00013",
+      "category": "Elective modules",
+      "title": "Elective modules",
+      "content": "Three electives are to be completed; every module = 1 credit = 20 hours. (p. 234)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Elective modules"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00014",
+      "category": "Elective modules",
+      "title": "Elective modules",
+      "content": "III & IV Semesters: complete any one by end of 4th semester: Human values; Diabetes care; Soft skills. (p. 234)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Elective modules"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00015",
+      "category": "Elective modules",
+      "title": "Elective modules",
+      "content": "V & VI Semesters: complete any one before end of 6th semester: CBT; Personality development; Addiction psychiatry; Adolescent health; Sports health; Accreditation and practice standards; Developmental psychology; Menopausal health; Health Economics. (p. 234)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Elective modules"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00016",
+      "category": "Elective modules",
+      "title": "Elective modules",
+      "content": "VII & VIII Semesters: complete any one before end of 8th semester: Scientific writing skills; Lactation management; Sexuality & Health; Stress management; Job readiness and employability in health care setting. (p. 234)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Elective modules"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00017",
+      "category": "Curriculum implementation and hours",
+      "title": "Curriculum implementation and hours",
+      "content": "Curriculum implementation and hours",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Curriculum implementation and hours"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00018",
+      "category": "Course-wise credit/contact-hour structure",
+      "title": "Course-wise credit/contact-hour structure",
+      "content": "Course-wise credit/contact-hour structure",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Course-wise credit/contact-hour structure"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00019",
+      "category": "3. Eligibility",
+      "title": "3. Eligibility",
+      "content": "3. Eligibility",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "3. Eligibility"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00020",
+      "category": "4. Admission Details",
+      "title": "4. Admission Details",
+      "content": "4. Admission Details",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "4. Admission Details"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00021",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "5. Institutions",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "5. Institutions"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00022",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "The PDF does not provide a college-by-college list of institutions with college name, district, university, programme and seats. Therefore, institution-level college rows are not extracted here.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "5. Institutions"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00023",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "Institution name: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "5. Institutions"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00024",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "Institution type: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "5. Institutions"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00025",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "University: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "5. Institutions"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00026",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "District: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "5. Institutions"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00027",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "Programme: B.Sc. (Nursing) is specified as the programme, but no college-specific programme listing is provided. (pp. 214, 232)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "5. Institutions"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00028",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "Seats: At institutional level, the regulation states a maximum of 60 seats for an institution with a parent hospital having less than 300 beds and a maximum of 100 seats for an institution with a parent medical college/parent hospital having 300 beds or above, subject to teaching and physical facilities. (p. 226)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "5. Institutions"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00029",
+      "category": "6. Registration",
+      "title": "6. Registration",
+      "content": "6. Registration",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "6. Registration"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00030",
+      "category": "Examination Scheme, Attendance and Passing Rules",
+      "title": "Examination Scheme, Attendance and Passing Rules",
+      "content": "Examination Scheme, Attendance and Passing Rules",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Examination Scheme, Attendance and Passing Rules"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00031",
+      "category": "Examination Scheme, Attendance and Passing Rules",
+      "title": "Examination Scheme, Attendance and Passing Rules",
+      "content": "The following details are included because they were specifically requested for the Tamil Nadu sheet.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Examination Scheme, Attendance and Passing Rules"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00032",
+      "category": "Internal Assessment Guidelines",
+      "title": "Internal Assessment Guidelines",
+      "content": "Internal Assessment Guidelines",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Internal Assessment Guidelines"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00033",
+      "category": "University Theory and Practical Examination Pattern",
+      "title": "University Theory and Practical Examination Pattern",
+      "content": "University Theory and Practical Examination Pattern",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "University Theory and Practical Examination Pattern"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00034",
+      "category": "Grading and Declaration of Pass",
+      "title": "Grading and Declaration of Pass",
+      "content": "Grading and Declaration of Pass",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Grading and Declaration of Pass"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00035",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Missing Information",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00036",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Source URL / official link: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00037",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Tamil Nadu-specific eligibility or admission rules: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00038",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Academic year 2026-27: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00039",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Application start date: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00040",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Application end date: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00041",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Entrance examination date: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00042",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Counselling dates: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00043",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Application fee: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00044",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Tamil Nadu-specific admission authority: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00045",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "College-by-college institution list with names, districts, universities and seats: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00046",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "College-specific seat matrix/allotment/rank lists/cut-offs: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00047",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Individual B.Sc. Nursing graduate registration procedure: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00048",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Higher-study pathways after B.Sc. Nursing: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00049",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Document-use note: This Word document is suitable for storing the PDF-derived eligibility, programme structure, curriculum, clinical/practical hours, examination scheme, attendance and passing rules. It does not replace a Tamil Nadu-specific 2026-27 admission notification, college seat matrix, rank list, allotment list, vacancy list or counselling schedule. Those should be stored separately in Excel when available.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Missing Information"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00050",
+      "category": "Extracted Table Data",
+      "title": "Table 1 — Row 1",
+      "content": "Field: Qualification name | PDF-extracted information: B.Sc. (Nursing) is defined as the four year B.Sc. (Nursing) Degree qualification in Nursing recognized by the Council under Section 10 of the Act and included in Part-II of the Schedule to the Act. (p. 214)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 1",
+        "table_number": 1,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Field": "Qualification name",
+        "PDF-extracted information": "B.Sc. (Nursing) is defined as the four year B.Sc. (Nursing) Degree qualification in Nursing recognized by the Council under Section 10 of the Act and included in Part-II of the Schedule to the Act. (p. 214)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00051",
+      "category": "Extracted Table Data",
+      "title": "Table 1 — Row 2",
+      "content": "Field: Board/University | PDF-extracted information: The qualifying examination is the 12th Standard examination (10+2). The document also permits candidates from State Open School recognized by State Government and National Institute of Open School (NIOS) recognized by Central Government, having Science subjects and English only. (p. 229)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 1",
+        "table_number": 1,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Field": "Board/University",
+        "PDF-extracted information": "The qualifying examination is the 12th Standard examination (10+2). The document also permits candidates from State Open School recognized by State Government and National Institute of Open School (NIOS) recognized by Central Government, having Science subjects and English only. (p. 229)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00052",
+      "category": "Extracted Table Data",
+      "title": "Table 1 — Row 3",
+      "content": "Field: Required subjects | PDF-extracted information: Science subjects; Physics, Chemistry and Biology are specified for the 45% calculation. English is compulsory in 10+2 and must be passed individually. (p. 229)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 1",
+        "table_number": 1,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Field": "Required subjects",
+        "PDF-extracted information": "Science subjects; Physics, Chemistry and Biology are specified for the 45% calculation. English is compulsory in 10+2 and must be passed individually. (p. 229)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00053",
+      "category": "Extracted Table Data",
+      "title": "Table 1 — Row 4",
+      "content": "Field: Minimum marks | PDF-extracted information: Minimum 45% marks in Physics, Chemistry and Biology taken together, with English passed individually. (p. 229)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 1",
+        "table_number": 1,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Field": "Minimum marks",
+        "PDF-extracted information": "Minimum 45% marks in Physics, Chemistry and Biology taken together, with English passed individually. (p. 229)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00054",
+      "category": "Extracted Table Data",
+      "title": "Table 1 — Row 5",
+      "content": "Field: Age requirement | PDF-extracted information: Minimum age: 17 years on 31st December of the year in which admission is sought. Maximum age: 35 years. For disabled candidates covered by the stated disability reservation, the upper age limit is relaxed by 5 years. (pp. 229-230)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 1",
+        "table_number": 1,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Field": "Age requirement",
+        "PDF-extracted information": "Minimum age: 17 years on 31st December of the year in which admission is sought. Maximum age: 35 years. For disabled candidates covered by the stated disability reservation, the upper age limit is relaxed by 5 years. (pp. 229-230)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00055",
+      "category": "Extracted Table Data",
+      "title": "Table 1 — Row 6",
+      "content": "Field: State | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 1",
+        "table_number": 1,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Field": "State",
+        "PDF-extracted information": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00056",
+      "category": "Extracted Table Data",
+      "title": "Table 1 — Row 7",
+      "content": "Field: Category requirements | PDF-extracted information: Reservation is stated for SC/ST/OBC/EWSs/PH, subject to the applicable Central Government/State Government/Union Territory reservation policy and eligibility criteria. For SC/ST/OBC candidates, marks in the 3 core subjects are 40% instead of 45% for General category candidates. (p. 230)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 1",
+        "table_number": 1,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Field": "Category requirements",
+        "PDF-extracted information": "Reservation is stated for SC/ST/OBC/EWSs/PH, subject to the applicable Central Government/State Government/Union Territory reservation policy and eligibility criteria. For SC/ST/OBC candidates, marks in the 3 core subjects are 40% instead of 45% for General category candidates. (p. 230)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00057",
+      "category": "Extracted Table Data",
+      "title": "Table 1 — Row 8",
+      "content": "Field: Disability reservation | PDF-extracted information: 5% disability reservation is to be considered for disabled candidates with loco-motor disability of 40% to 50% of the lower extremity, with the other qualification eligibility criteria the same as for General category candidates. Upper age limit is relaxed by 5 years. (p. 230)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 1",
+        "table_number": 1,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Field": "Disability reservation",
+        "PDF-extracted information": "5% disability reservation is to be considered for disabled candidates with loco-motor disability of 40% to 50% of the lower extremity, with the other qualification eligibility criteria the same as for General category candidates. Upper age limit is relaxed by 5 years. (p. 230)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00058",
+      "category": "Extracted Table Data",
+      "title": "Table 1 — Row 9",
+      "content": "Field: Other eligibility | PDF-extracted information: Colour blind candidates are eligible provided colour corrective contact lens and spectacles are worn. Candidate shall be medically fit. Married candidates are also eligible. (p. 229)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 1",
+        "table_number": 1,
+        "row_number": 9
+      },
+      "structured_data": {
+        "Field": "Other eligibility",
+        "PDF-extracted information": "Colour blind candidates are eligible provided colour corrective contact lens and spectacles are worn. Candidate shall be medically fit. Married candidates are also eligible. (p. 229)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00059",
+      "category": "Extracted Table Data",
+      "title": "Table 2 — Row 1",
+      "content": "Field: Programme name | PDF-extracted information: B.Sc. Nursing. (pp. 214, 232)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 2",
+        "table_number": 2,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Field": "Programme name",
+        "PDF-extracted information": "B.Sc. Nursing. (pp. 214, 232)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00060",
+      "category": "Extracted Table Data",
+      "title": "Table 2 — Row 2",
+      "content": "Field: Level | PDF-extracted information: Degree qualification in Nursing. (p. 214)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 2",
+        "table_number": 2,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Field": "Level",
+        "PDF-extracted information": "Degree qualification in Nursing. (p. 214)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00061",
+      "category": "Extracted Table Data",
+      "title": "Table 2 — Row 3",
+      "content": "Field: Duration | PDF-extracted information: Four-year full-time programme comprising eight semesters. (pp. 214, 232)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 2",
+        "table_number": 2,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Field": "Duration",
+        "PDF-extracted information": "Four-year full-time programme comprising eight semesters. (pp. 214, 232)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00062",
+      "category": "Extracted Table Data",
+      "title": "Table 2 — Row 4",
+      "content": "Field: Admission frequency | PDF-extracted information: Students shall be admitted once in a year. (p. 229)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 2",
+        "table_number": 2,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Field": "Admission frequency",
+        "PDF-extracted information": "Students shall be admitted once in a year. (p. 229)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00063",
+      "category": "Extracted Table Data",
+      "title": "Table 2 — Row 5",
+      "content": "Field: Programme approach | PDF-extracted information: Credit system and semester system; foundational, core and elective courses; competency-based and outcome-based approach; mastery learning and self-directed learning are integrated. (pp. 214, 232)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 2",
+        "table_number": 2,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Field": "Programme approach",
+        "PDF-extracted information": "Credit system and semester system; foundational, core and elective courses; competency-based and outcome-based approach; mastery learning and self-directed learning are integrated. (pp. 214, 232)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00064",
+      "category": "Extracted Table Data",
+      "title": "Table 2 — Row 6",
+      "content": "Field: Clinical/practical learning | PDF-extracted information: Learning occurs through skill lab/simulated lab and clinical environment; simulation is integrated throughout the curriculum wherever feasible. (p. 214)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 2",
+        "table_number": 2,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Field": "Clinical/practical learning",
+        "PDF-extracted information": "Learning occurs through skill lab/simulated lab and clinical environment; simulation is integrated throughout the curriculum wherever feasible. (p. 214)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00065",
+      "category": "Extracted Table Data",
+      "title": "Table 2 — Row 7",
+      "content": "Field: Qualification awarded | PDF-extracted information: B.Sc. (Nursing) Degree qualification in Nursing recognized by the Council under Section 10 of the Act and included in Part-II of the Schedule to the Act. (p. 214)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 2",
+        "table_number": 2,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Field": "Qualification awarded",
+        "PDF-extracted information": "B.Sc. (Nursing) Degree qualification in Nursing recognized by the Council under Section 10 of the Act and included in Part-II of the Schedule to the Act. (p. 214)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00066",
+      "category": "Extracted Table Data",
+      "title": "Table 2 — Row 8",
+      "content": "Field: Registration implications | PDF-extracted information: The document defines SNRC as the State Nurses and Midwives Registration Council and states that institutions issue the transcript on completion and submit one copy per batch to the respective SNRC. CNE is described as continuing nursing education for renewal of registration after every 5 years for RN&RM/RANM/RLHV. The PDF does not specify a separate step-by-step individual B.Sc. graduate registration procedure. (pp. 214, 231)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 2",
+        "table_number": 2,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Field": "Registration implications",
+        "PDF-extracted information": "The document defines SNRC as the State Nurses and Midwives Registration Council and states that institutions issue the transcript on completion and submit one copy per batch to the respective SNRC. CNE is described as continuing nursing education for renewal of registration after every 5 years for RN&RM/RANM/RLHV. The PDF does not specify a separate step-by-step individual B.Sc. graduate registration procedure. (pp. 214, 231)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00067",
+      "category": "Extracted Table Data",
+      "title": "Table 2 — Row 9",
+      "content": "Field: Higher-study pathways | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 2",
+        "table_number": 2,
+        "row_number": 9
+      },
+      "structured_data": {
+        "Field": "Higher-study pathways",
+        "PDF-extracted information": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00068",
+      "category": "Extracted Table Data",
+      "title": "Table 3 — Row 1",
+      "content": "Semester: I | Subjects / components: Communicative English; Applied Anatomy; Applied Physiology; Applied Sociology; Applied Psychology; Nursing Foundations I including First Aid module; Self-study/Co-curricular. (p. 233) | Page: p. 233",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 3",
+        "table_number": 3,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Semester": "I",
+        "Subjects / components": "Communicative English; Applied Anatomy; Applied Physiology; Applied Sociology; Applied Psychology; Nursing Foundations I including First Aid module; Self-study/Co-curricular. (p. 233)",
+        "Page": "p. 233"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00069",
+      "category": "Extracted Table Data",
+      "title": "Table 3 — Row 2",
+      "content": "Semester: II | Subjects / components: Applied Biochemistry; Applied Nutrition and Dietetics; Nursing Foundations II including Health Assessment module; Health/Nursing Informatics & Technology; Self-study/Co-curricular. (p. 233) | Page: p. 233",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 3",
+        "table_number": 3,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Semester": "II",
+        "Subjects / components": "Applied Biochemistry; Applied Nutrition and Dietetics; Nursing Foundations II including Health Assessment module; Health/Nursing Informatics & Technology; Self-study/Co-curricular. (p. 233)",
+        "Page": "p. 233"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00070",
+      "category": "Extracted Table Data",
+      "title": "Table 3 — Row 3",
+      "content": "Semester: III | Subjects / components: Applied Microbiology and Infection Control including Safety; Pharmacology I; Pathology I; Adult Health (Medical Surgical) Nursing I with integrated pathophysiology including BCLS module; Self-study/Co-curricular. (p. 233) | Page: p. 233",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 3",
+        "table_number": 3,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Semester": "III",
+        "Subjects / components": "Applied Microbiology and Infection Control including Safety; Pharmacology I; Pathology I; Adult Health (Medical Surgical) Nursing I with integrated pathophysiology including BCLS module; Self-study/Co-curricular. (p. 233)",
+        "Page": "p. 233"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00071",
+      "category": "Extracted Table Data",
+      "title": "Table 3 — Row 4",
+      "content": "Semester: IV | Subjects / components: Pharmacology II including Fundamentals of Prescribing module; Pathology II and Genetics; Adult Health Nursing II with integrated pathophysiology including Geriatric Nursing + Palliative care module; Professionalism, Professional Values & Ethics including Bioethics; Self-study/Co-curricular. (pp. 233, 235-236) | Page: pp. 233, 235-236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 3",
+        "table_number": 3,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Semester": "IV",
+        "Subjects / components": "Pharmacology II including Fundamentals of Prescribing module; Pathology II and Genetics; Adult Health Nursing II with integrated pathophysiology including Geriatric Nursing + Palliative care module; Professionalism, Professional Values & Ethics including Bioethics; Self-study/Co-curricular. (pp. 233, 235-236)",
+        "Page": "pp. 233, 235-236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00072",
+      "category": "Extracted Table Data",
+      "title": "Table 3 — Row 5",
+      "content": "Semester: V | Subjects / components: Child Health Nursing I including ENBC, FBNC, IMNCI and PLS modules; Mental Health Nursing I; Community Health Nursing I including Environmental Science & Epidemiology; Educational Technology/Nursing Education; Introduction to Forensic Nursing and Indian Laws; Self-study/Co-curricular. (pp. 233, 236) | Page: pp. 233, 236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 3",
+        "table_number": 3,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Semester": "V",
+        "Subjects / components": "Child Health Nursing I including ENBC, FBNC, IMNCI and PLS modules; Mental Health Nursing I; Community Health Nursing I including Environmental Science & Epidemiology; Educational Technology/Nursing Education; Introduction to Forensic Nursing and Indian Laws; Self-study/Co-curricular. (pp. 233, 236)",
+        "Page": "pp. 233, 236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00073",
+      "category": "Extracted Table Data",
+      "title": "Table 3 — Row 6",
+      "content": "Semester: VI | Subjects / components: Child Health Nursing II; Mental Health Nursing II; Nursing Management & Leadership; Midwifery/Obstetrics and Gynecology (OBG) Nursing I including SBA module; Self-study/Co-curricular. (p. 236) | Page: p. 236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 3",
+        "table_number": 3,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Semester": "VI",
+        "Subjects / components": "Child Health Nursing II; Mental Health Nursing II; Nursing Management & Leadership; Midwifery/Obstetrics and Gynecology (OBG) Nursing I including SBA module; Self-study/Co-curricular. (p. 236)",
+        "Page": "p. 236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00074",
+      "category": "Extracted Table Data",
+      "title": "Table 3 — Row 7",
+      "content": "Semester: VII | Subjects / components: Community Health Nursing II; Nursing Research & Statistics; Midwifery/Obstetrics and Gynecology (OBG) Nursing II including Safe delivery app module; Self-study/Co-curricular. (pp. 233, 236-237) | Page: pp. 233, 236-237",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 3",
+        "table_number": 3,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Semester": "VII",
+        "Subjects / components": "Community Health Nursing II; Nursing Research & Statistics; Midwifery/Obstetrics and Gynecology (OBG) Nursing II including Safe delivery app module; Self-study/Co-curricular. (pp. 233, 236-237)",
+        "Page": "pp. 233, 236-237"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00075",
+      "category": "Extracted Table Data",
+      "title": "Table 3 — Row 8",
+      "content": "Semester: VIII | Subjects / components: Internship (Intensive Practicum/Residency Posting): Community Health Nursing – 4 weeks; Adult Health Nursing – 6 weeks; Child Health Nursing – 4 weeks; Mental Health Nursing – 4 weeks; Midwifery – 4 weeks. (p. 237) | Page: p. 237",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 3",
+        "table_number": 3,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Semester": "VIII",
+        "Subjects / components": "Internship (Intensive Practicum/Residency Posting): Community Health Nursing – 4 weeks; Adult Health Nursing – 6 weeks; Child Health Nursing – 4 weeks; Mental Health Nursing – 4 weeks; Midwifery – 4 weeks. (p. 237)",
+        "Page": "p. 237"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00076",
+      "category": "Extracted Table Data",
+      "title": "Table 4 — Row 1",
+      "content": "Item: Semesters 1-7 | PDF-extracted value: One semester = 26 weeks; instruction = 20 weeks; 40 hours/week × 20 weeks = 800 hours; minimum 100 working days. Vacation/holidays/examination and preparatory holidays = 6 weeks: vacation 3 weeks, holidays 1 week, examination and preparatory holidays 2 weeks. (p. 234) | Page: p. 234",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 4",
+        "table_number": 4,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Item": "Semesters 1-7",
+        "PDF-extracted value": "One semester = 26 weeks; instruction = 20 weeks; 40 hours/week × 20 weeks = 800 hours; minimum 100 working days. Vacation/holidays/examination and preparatory holidays = 6 weeks: vacation 3 weeks, holidays 1 week, examination and preparatory holidays 2 weeks. (p. 234)",
+        "Page": "p. 234"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00077",
+      "category": "Extracted Table Data",
+      "title": "Table 4 — Row 2",
+      "content": "Item: Semester 8 | PDF-extracted value: 22 weeks; vacation 1 week; holidays 1 week; examination and preparatory holidays 2 weeks. (p. 234) | Page: p. 234",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 4",
+        "table_number": 4,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Item": "Semester 8",
+        "PDF-extracted value": "22 weeks; vacation 1 week; holidays 1 week; examination and preparatory holidays 2 weeks. (p. 234)",
+        "Page": "p. 234"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00078",
+      "category": "Extracted Table Data",
+      "title": "Table 4 — Row 3",
+      "content": "Item: Credit-hour rules | PDF-extracted value: 1 credit theory = 1 hour/week/semester; 1 credit practical/lab/skill lab/simulation lab = 2 hours/week/semester; 1 credit clinical = 4 hours/week/semester; 1 credit elective course = 1 hour/week/semester. (p. 237) | Page: p. 237",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 4",
+        "table_number": 4,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Item": "Credit-hour rules",
+        "PDF-extracted value": "1 credit theory = 1 hour/week/semester; 1 credit practical/lab/skill lab/simulation lab = 2 hours/week/semester; 1 credit clinical = 4 hours/week/semester; 1 credit elective course = 1 hour/week/semester. (p. 237)",
+        "Page": "p. 237"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00079",
+      "category": "Extracted Table Data",
+      "title": "Table 4 — Row 4",
+      "content": "Item: Total credits | PDF-extracted value: 156 credits including 141 course credits + 12 internship credits + 3 elective credits. (p. 237) | Page: p. 237",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 4",
+        "table_number": 4,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Item": "Total credits",
+        "PDF-extracted value": "156 credits including 141 course credits + 12 internship credits + 3 elective credits. (p. 237)",
+        "Page": "p. 237"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00080",
+      "category": "Extracted Table Data",
+      "title": "Table 4 — Row 5",
+      "content": "Item: Total hours | PDF-extracted value: 6,396 hours for courses, internship and electives. (p. 238) | Page: p. 238",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 4",
+        "table_number": 4,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Item": "Total hours",
+        "PDF-extracted value": "6,396 hours for courses, internship and electives. (p. 238)",
+        "Page": "p. 238"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00081",
+      "category": "Extracted Table Data",
+      "title": "Table 4 — Row 6",
+      "content": "Item: Theory | PDF-extracted value: 90 credits / 1,800 hours / 28%. (p. 238) | Page: p. 238",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 4",
+        "table_number": 4,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Item": "Theory",
+        "PDF-extracted value": "90 credits / 1,800 hours / 28%. (p. 238)",
+        "Page": "p. 238"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00082",
+      "category": "Extracted Table Data",
+      "title": "Table 4 — Row 7",
+      "content": "Item: Lab/Skill Lab | PDF-extracted value: 15 credits / 600 hours / 10%. (p. 238) | Page: p. 238",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 4",
+        "table_number": 4,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Item": "Lab/Skill Lab",
+        "PDF-extracted value": "15 credits / 600 hours / 10%. (p. 238)",
+        "Page": "p. 238"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00083",
+      "category": "Extracted Table Data",
+      "title": "Table 4 — Row 8",
+      "content": "Item: Clinical | PDF-extracted value: 36 credits / 3,936 hours / 62%. (p. 238) | Page: p. 238",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 4",
+        "table_number": 4,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Item": "Clinical",
+        "PDF-extracted value": "36 credits / 3,936 hours / 62%. (p. 238)",
+        "Page": "p. 238"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00084",
+      "category": "Extracted Table Data",
+      "title": "Table 4 — Row 9",
+      "content": "Item: Practicum excluding internship | PDF-extracted value: Lab/skill lab/simulation lab = 600 hours (17%); clinical = 2,880 hours (83%); total = 3,480 hours. (p. 238) | Page: p. 238",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 4",
+        "table_number": 4,
+        "row_number": 9
+      },
+      "structured_data": {
+        "Item": "Practicum excluding internship",
+        "PDF-extracted value": "Lab/skill lab/simulation lab = 600 hours (17%); clinical = 2,880 hours (83%); total = 3,480 hours. (p. 238)",
+        "Page": "p. 238"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00085",
+      "category": "Extracted Table Data",
+      "title": "Table 4 — Row 10",
+      "content": "Item: Simulation allowance | PDF-extracted value: Besides stipulated lab and clinical hours, a maximum of 13% (400-450 hours) from clinical hours can be used in simulation lab/skill lab, and it must not exceed 30% of total hours. (p. 238) | Page: p. 238",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 4",
+        "table_number": 4,
+        "row_number": 10
+      },
+      "structured_data": {
+        "Item": "Simulation allowance",
+        "PDF-extracted value": "Besides stipulated lab and clinical hours, a maximum of 13% (400-450 hours) from clinical hours can be used in simulation lab/skill lab, and it must not exceed 30% of total hours. (p. 238)",
+        "Page": "p. 238"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00086",
+      "category": "Extracted Table Data",
+      "title": "Table 4 — Row 11",
+      "content": "Item: Internship | PDF-extracted value: 22 weeks, 12 credits, 1,056 hours; 48 hours/week × 22 weeks = 1,056 hours. (p. 237) | Page: p. 237",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 4",
+        "table_number": 4,
+        "row_number": 11
+      },
+      "structured_data": {
+        "Item": "Internship",
+        "PDF-extracted value": "22 weeks, 12 credits, 1,056 hours; 48 hours/week × 22 weeks = 1,056 hours. (p. 237)",
+        "Page": "p. 237"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00087",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 1",
+      "content": "Sem.: I | Course / subject: Communicative English | Theory: 2 cr / 40 h | Lab/Skill: — | Clinical: — | Total hours: 40 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Sem.": "I",
+        "Course / subject": "Communicative English",
+        "Theory": "2 cr / 40 h",
+        "Lab/Skill": "—",
+        "Clinical": "—",
+        "Total hours": "40",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00088",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 2",
+      "content": "Sem.: I | Course / subject: Applied Anatomy | Theory: 3 cr / 60 h | Lab/Skill: — | Clinical: — | Total hours: 60 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Sem.": "I",
+        "Course / subject": "Applied Anatomy",
+        "Theory": "3 cr / 60 h",
+        "Lab/Skill": "—",
+        "Clinical": "—",
+        "Total hours": "60",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00089",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 3",
+      "content": "Sem.: I | Course / subject: Applied Physiology | Theory: 3 cr / 60 h | Lab/Skill: — | Clinical: — | Total hours: 60 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Sem.": "I",
+        "Course / subject": "Applied Physiology",
+        "Theory": "3 cr / 60 h",
+        "Lab/Skill": "—",
+        "Clinical": "—",
+        "Total hours": "60",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00090",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 4",
+      "content": "Sem.: I | Course / subject: Applied Sociology | Theory: 3 cr / 60 h | Lab/Skill: — | Clinical: — | Total hours: 60 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Sem.": "I",
+        "Course / subject": "Applied Sociology",
+        "Theory": "3 cr / 60 h",
+        "Lab/Skill": "—",
+        "Clinical": "—",
+        "Total hours": "60",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00091",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 5",
+      "content": "Sem.: I | Course / subject: Applied Psychology | Theory: 3 cr / 60 h | Lab/Skill: — | Clinical: — | Total hours: 60 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Sem.": "I",
+        "Course / subject": "Applied Psychology",
+        "Theory": "3 cr / 60 h",
+        "Lab/Skill": "—",
+        "Clinical": "—",
+        "Total hours": "60",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00092",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 6",
+      "content": "Sem.: I | Course / subject: Nursing Foundation I incl. First Aid | Theory: 6 cr / 120 h | Lab/Skill: 2 cr / 80 h | Clinical: 2 cr / 160 h | Total hours: 360 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Sem.": "I",
+        "Course / subject": "Nursing Foundation I incl. First Aid",
+        "Theory": "6 cr / 120 h",
+        "Lab/Skill": "2 cr / 80 h",
+        "Clinical": "2 cr / 160 h",
+        "Total hours": "360",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00093",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 7",
+      "content": "Sem.: II | Course / subject: Applied Biochemistry | Theory: 2 cr / 40 h | Lab/Skill: — | Clinical: — | Total hours: 40 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Sem.": "II",
+        "Course / subject": "Applied Biochemistry",
+        "Theory": "2 cr / 40 h",
+        "Lab/Skill": "—",
+        "Clinical": "—",
+        "Total hours": "40",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00094",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 8",
+      "content": "Sem.: II | Course / subject: Applied Nutrition & Dietetics | Theory: 3 cr / 60 h | Lab/Skill: — | Clinical: — | Total hours: 60 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Sem.": "II",
+        "Course / subject": "Applied Nutrition & Dietetics",
+        "Theory": "3 cr / 60 h",
+        "Lab/Skill": "—",
+        "Clinical": "—",
+        "Total hours": "60",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00095",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 9",
+      "content": "Sem.: II | Course / subject: Nursing Foundation II incl. Health Assessment | Theory: 6 cr / 120 h | Lab/Skill: 3 cr / 120 h | Clinical: 4 cr / 320 h | Total hours: 560 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 9
+      },
+      "structured_data": {
+        "Sem.": "II",
+        "Course / subject": "Nursing Foundation II incl. Health Assessment",
+        "Theory": "6 cr / 120 h",
+        "Lab/Skill": "3 cr / 120 h",
+        "Clinical": "4 cr / 320 h",
+        "Total hours": "560",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00096",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 10",
+      "content": "Sem.: II | Course / subject: Health/Nursing Informatics & Technology | Theory: 2 cr / 40 h | Lab/Skill: 1 cr / 40 h | Clinical: — | Total hours: 80 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 10
+      },
+      "structured_data": {
+        "Sem.": "II",
+        "Course / subject": "Health/Nursing Informatics & Technology",
+        "Theory": "2 cr / 40 h",
+        "Lab/Skill": "1 cr / 40 h",
+        "Clinical": "—",
+        "Total hours": "80",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00097",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 11",
+      "content": "Sem.: III | Course / subject: Applied Microbiology & Infection Control incl. Safety | Theory: 2 cr / 40 h | Lab/Skill: 1 cr / 40 h | Clinical: — | Total hours: 80 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 11
+      },
+      "structured_data": {
+        "Sem.": "III",
+        "Course / subject": "Applied Microbiology & Infection Control incl. Safety",
+        "Theory": "2 cr / 40 h",
+        "Lab/Skill": "1 cr / 40 h",
+        "Clinical": "—",
+        "Total hours": "80",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00098",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 12",
+      "content": "Sem.: III | Course / subject: Pharmacology I | Theory: 1 cr / 20 h | Lab/Skill: — | Clinical: — | Total hours: 20 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 12
+      },
+      "structured_data": {
+        "Sem.": "III",
+        "Course / subject": "Pharmacology I",
+        "Theory": "1 cr / 20 h",
+        "Lab/Skill": "—",
+        "Clinical": "—",
+        "Total hours": "20",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00099",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 13",
+      "content": "Sem.: III | Course / subject: Pathology I | Theory: 1 cr / 20 h | Lab/Skill: — | Clinical: — | Total hours: 20 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 13
+      },
+      "structured_data": {
+        "Sem.": "III",
+        "Course / subject": "Pathology I",
+        "Theory": "1 cr / 20 h",
+        "Lab/Skill": "—",
+        "Clinical": "—",
+        "Total hours": "20",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00100",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 14",
+      "content": "Sem.: III | Course / subject: Adult Health Nursing I incl. BCLS | Theory: 7 cr / 140 h | Lab/Skill: 1 cr / 40 h | Clinical: 6 cr / 480 h | Total hours: 660 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 14
+      },
+      "structured_data": {
+        "Sem.": "III",
+        "Course / subject": "Adult Health Nursing I incl. BCLS",
+        "Theory": "7 cr / 140 h",
+        "Lab/Skill": "1 cr / 40 h",
+        "Clinical": "6 cr / 480 h",
+        "Total hours": "660",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00101",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 15",
+      "content": "Sem.: IV | Course / subject: Pharmacology II | Theory: 3 cr / 60 h | Lab/Skill: — | Clinical: — | Total hours: 60 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 15
+      },
+      "structured_data": {
+        "Sem.": "IV",
+        "Course / subject": "Pharmacology II",
+        "Theory": "3 cr / 60 h",
+        "Lab/Skill": "—",
+        "Clinical": "—",
+        "Total hours": "60",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00102",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 16",
+      "content": "Sem.: IV | Course / subject: Pathology II & Genetics | Theory: 1 cr / 20 h | Lab/Skill: — | Clinical: — | Total hours: 20 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 16
+      },
+      "structured_data": {
+        "Sem.": "IV",
+        "Course / subject": "Pathology II & Genetics",
+        "Theory": "1 cr / 20 h",
+        "Lab/Skill": "—",
+        "Clinical": "—",
+        "Total hours": "20",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00103",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 17",
+      "content": "Sem.: IV | Course / subject: Adult Health Nursing II incl. Geriatric + Palliative care | Theory: 7 cr / 140 h | Lab/Skill: 1 cr / 40 h | Clinical: 6 cr / 480 h | Total hours: 660 | Page: p. 235",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 17
+      },
+      "structured_data": {
+        "Sem.": "IV",
+        "Course / subject": "Adult Health Nursing II incl. Geriatric + Palliative care",
+        "Theory": "7 cr / 140 h",
+        "Lab/Skill": "1 cr / 40 h",
+        "Clinical": "6 cr / 480 h",
+        "Total hours": "660",
+        "Page": "p. 235"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00104",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 18",
+      "content": "Sem.: IV | Course / subject: Professionalism, Professional Values & Ethics incl. Bioethics | Theory: 1 cr / 20 h | Lab/Skill: — | Clinical: — | Total hours: 20 | Page: p. 236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 18
+      },
+      "structured_data": {
+        "Sem.": "IV",
+        "Course / subject": "Professionalism, Professional Values & Ethics incl. Bioethics",
+        "Theory": "1 cr / 20 h",
+        "Lab/Skill": "—",
+        "Clinical": "—",
+        "Total hours": "20",
+        "Page": "p. 236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00105",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 19",
+      "content": "Sem.: V | Course / subject: Child Health Nursing I | Theory: 3 cr / 60 h | Lab/Skill: 1 cr / 40 h | Clinical: 2 cr / 160 h | Total hours: 260 | Page: p. 236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 19
+      },
+      "structured_data": {
+        "Sem.": "V",
+        "Course / subject": "Child Health Nursing I",
+        "Theory": "3 cr / 60 h",
+        "Lab/Skill": "1 cr / 40 h",
+        "Clinical": "2 cr / 160 h",
+        "Total hours": "260",
+        "Page": "p. 236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00106",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 20",
+      "content": "Sem.: V | Course / subject: Mental Health Nursing I | Theory: 3 cr / 60 h | Lab/Skill: 1 cr / 80 h | Clinical: — | Total hours: 140 | Page: p. 236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 20
+      },
+      "structured_data": {
+        "Sem.": "V",
+        "Course / subject": "Mental Health Nursing I",
+        "Theory": "3 cr / 60 h",
+        "Lab/Skill": "1 cr / 80 h",
+        "Clinical": "—",
+        "Total hours": "140",
+        "Page": "p. 236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00107",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 21",
+      "content": "Sem.: V | Course / subject: Community Health Nursing I | Theory: 5 cr / 100 h | Lab/Skill: 2 cr / 160 h | Clinical: — | Total hours: 260 | Page: p. 236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 21
+      },
+      "structured_data": {
+        "Sem.": "V",
+        "Course / subject": "Community Health Nursing I",
+        "Theory": "5 cr / 100 h",
+        "Lab/Skill": "2 cr / 160 h",
+        "Clinical": "—",
+        "Total hours": "260",
+        "Page": "p. 236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00108",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 22",
+      "content": "Sem.: V | Course / subject: Educational Technology/Nursing Education | Theory: 2 cr / 40 h | Lab/Skill: 1 cr / 40 h | Clinical: — | Total hours: 80 | Page: p. 236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 22
+      },
+      "structured_data": {
+        "Sem.": "V",
+        "Course / subject": "Educational Technology/Nursing Education",
+        "Theory": "2 cr / 40 h",
+        "Lab/Skill": "1 cr / 40 h",
+        "Clinical": "—",
+        "Total hours": "80",
+        "Page": "p. 236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00109",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 23",
+      "content": "Sem.: V | Course / subject: Introduction to Forensic Nursing & Indian Laws | Theory: 1 cr / 20 h | Lab/Skill: — | Clinical: — | Total hours: 20 | Page: p. 236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 23
+      },
+      "structured_data": {
+        "Sem.": "V",
+        "Course / subject": "Introduction to Forensic Nursing & Indian Laws",
+        "Theory": "1 cr / 20 h",
+        "Lab/Skill": "—",
+        "Clinical": "—",
+        "Total hours": "20",
+        "Page": "p. 236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00110",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 24",
+      "content": "Sem.: VI | Course / subject: Child Health Nursing II | Theory: 2 cr / 40 h | Lab/Skill: 1 cr / 80 h | Clinical: — | Total hours: 120 | Page: p. 236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 24
+      },
+      "structured_data": {
+        "Sem.": "VI",
+        "Course / subject": "Child Health Nursing II",
+        "Theory": "2 cr / 40 h",
+        "Lab/Skill": "1 cr / 80 h",
+        "Clinical": "—",
+        "Total hours": "120",
+        "Page": "p. 236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00111",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 25",
+      "content": "Sem.: VI | Course / subject: Mental Health Nursing II | Theory: 2 cr / 40 h | Lab/Skill: 2 cr / 160 h | Clinical: — | Total hours: 200 | Page: p. 236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 25
+      },
+      "structured_data": {
+        "Sem.": "VI",
+        "Course / subject": "Mental Health Nursing II",
+        "Theory": "2 cr / 40 h",
+        "Lab/Skill": "2 cr / 160 h",
+        "Clinical": "—",
+        "Total hours": "200",
+        "Page": "p. 236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00112",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 26",
+      "content": "Sem.: VI | Course / subject: Nursing Management & Leadership | Theory: 3 cr / 60 h | Lab/Skill: 1 cr / 80 h | Clinical: — | Total hours: 140 | Page: p. 236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 26
+      },
+      "structured_data": {
+        "Sem.": "VI",
+        "Course / subject": "Nursing Management & Leadership",
+        "Theory": "3 cr / 60 h",
+        "Lab/Skill": "1 cr / 80 h",
+        "Clinical": "—",
+        "Total hours": "140",
+        "Page": "p. 236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00113",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 27",
+      "content": "Sem.: VI | Course / subject: Midwifery/OBG Nursing I incl. SBA | Theory: 3 cr / 60 h | Lab/Skill: 1 cr / 40 h | Clinical: 3 cr / 240 h | Total hours: 340 | Page: p. 236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 27
+      },
+      "structured_data": {
+        "Sem.": "VI",
+        "Course / subject": "Midwifery/OBG Nursing I incl. SBA",
+        "Theory": "3 cr / 60 h",
+        "Lab/Skill": "1 cr / 40 h",
+        "Clinical": "3 cr / 240 h",
+        "Total hours": "340",
+        "Page": "p. 236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00114",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 28",
+      "content": "Sem.: VII | Course / subject: Community Health Nursing II | Theory: 5 cr / 100 h | Lab/Skill: 2 cr / 160 h | Clinical: — | Total hours: 260 | Page: p. 236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 28
+      },
+      "structured_data": {
+        "Sem.": "VII",
+        "Course / subject": "Community Health Nursing II",
+        "Theory": "5 cr / 100 h",
+        "Lab/Skill": "2 cr / 160 h",
+        "Clinical": "—",
+        "Total hours": "260",
+        "Page": "p. 236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00115",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 29",
+      "content": "Sem.: VII | Course / subject: Nursing Research & Statistics | Theory: 2 cr / 40 h | Lab/Skill: 2 cr / 80 h (Project 40) | Clinical: — | Total hours: 120 | Page: p. 236",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 29
+      },
+      "structured_data": {
+        "Sem.": "VII",
+        "Course / subject": "Nursing Research & Statistics",
+        "Theory": "2 cr / 40 h",
+        "Lab/Skill": "2 cr / 80 h (Project 40)",
+        "Clinical": "—",
+        "Total hours": "120",
+        "Page": "p. 236"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00116",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 30",
+      "content": "Sem.: VII | Course / subject: Midwifery/OBG Nursing II incl. Safe delivery app | Theory: 3 cr / 60 h | Lab/Skill: 1 cr / 40 h | Clinical: 4 cr / 320 h | Total hours: 420 | Page: pp. 236-237",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 30
+      },
+      "structured_data": {
+        "Sem.": "VII",
+        "Course / subject": "Midwifery/OBG Nursing II incl. Safe delivery app",
+        "Theory": "3 cr / 60 h",
+        "Lab/Skill": "1 cr / 40 h",
+        "Clinical": "4 cr / 320 h",
+        "Total hours": "420",
+        "Page": "pp. 236-237"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00117",
+      "category": "Extracted Table Data",
+      "title": "Table 5 — Row 31",
+      "content": "Sem.: VIII | Course / subject: Internship | Theory: 12 cr / 1,056 h | Lab/Skill: — | Clinical: — | Total hours: 1,056 | Page: p. 237",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 5",
+        "table_number": 5,
+        "row_number": 31
+      },
+      "structured_data": {
+        "Sem.": "VIII",
+        "Course / subject": "Internship",
+        "Theory": "12 cr / 1,056 h",
+        "Lab/Skill": "—",
+        "Clinical": "—",
+        "Total hours": "1,056",
+        "Page": "p. 237"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00118",
+      "category": "Extracted Table Data",
+      "title": "Table 6 — Row 1",
+      "content": "Type: Type of programme | PDF-extracted information: Four-year full-time B.Sc. Nursing degree programme comprising eight semesters. (pp. 214, 232)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 6",
+        "table_number": 6,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Type": "Type of programme",
+        "PDF-extracted information": "Four-year full-time B.Sc. Nursing degree programme comprising eight semesters. (pp. 214, 232)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00119",
+      "category": "Extracted Table Data",
+      "title": "Table 6 — Row 2",
+      "content": "Type: Qualification | PDF-extracted information: 12th Standard examination (10+2) with Science; State Open School/NIOS candidates are also eligible under the stated conditions. (p. 229)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 6",
+        "table_number": 6,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Type": "Qualification",
+        "PDF-extracted information": "12th Standard examination (10+2) with Science; State Open School/NIOS candidates are also eligible under the stated conditions. (p. 229)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00120",
+      "category": "Extracted Table Data",
+      "title": "Table 6 — Row 3",
+      "content": "Type: Marks | PDF-extracted information: 45% in Physics, Chemistry and Biology taken together for the stated general eligibility; English passed individually. For SC/ST/OBC candidates, 40% in the 3 core subjects is stated instead of 45% for General category candidates. (pp. 229-230)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 6",
+        "table_number": 6,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Type": "Marks",
+        "PDF-extracted information": "45% in Physics, Chemistry and Biology taken together for the stated general eligibility; English passed individually. For SC/ST/OBC candidates, 40% in the 3 core subjects is stated instead of 45% for General category candidates. (pp. 229-230)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00121",
+      "category": "Extracted Table Data",
+      "title": "Table 6 — Row 4",
+      "content": "Type: Age | PDF-extracted information: 17 years on 31st December of the year in which admission is sought; maximum 35 years. Disability reservation provides 5-year upper-age relaxation. (pp. 229-230)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 6",
+        "table_number": 6,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Type": "Age",
+        "PDF-extracted information": "17 years on 31st December of the year in which admission is sought; maximum 35 years. Disability reservation provides 5-year upper-age relaxation. (pp. 229-230)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00122",
+      "category": "Extracted Table Data",
+      "title": "Table 6 — Row 5",
+      "content": "Type: Course-based requirements | PDF-extracted information: English is compulsory in 10+2. Candidate shall be medically fit. Colour blind candidates are eligible if they use colour corrective contact lens and spectacles. Married candidates are eligible. (p. 229)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 6",
+        "table_number": 6,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Type": "Course-based requirements",
+        "PDF-extracted information": "English is compulsory in 10+2. Candidate shall be medically fit. Colour blind candidates are eligible if they use colour corrective contact lens and spectacles. Married candidates are eligible. (p. 229)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00123",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 1",
+      "content": "Field: Academic year | PDF-extracted information: Not specified in this document. The regulations state that recognition from the concerned SNRC for the B.Sc. (Nursing) programme for the particular academic year is mandatory for institutions. (p. 218)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Field": "Academic year",
+        "PDF-extracted information": "Not specified in this document. The regulations state that recognition from the concerned SNRC for the B.Sc. (Nursing) programme for the particular academic year is mandatory for institutions. (p. 218)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00124",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 2",
+      "content": "Field: Programme | PDF-extracted information: B.Sc. (Nursing). (pp. 214, 229)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Field": "Programme",
+        "PDF-extracted information": "B.Sc. (Nursing). (pp. 214, 229)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00125",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 3",
+      "content": "Field: State | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Field": "State",
+        "PDF-extracted information": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00126",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 4",
+      "content": "Field: Admission authority | PDF-extracted information: Entrance test shall be conducted by University/State Government. The Admission/Selection Committee consists of Principal (Chairperson), Vice-Principal, Professor, and Chief Nursing Officer or Nursing Superintendent. (p. 230)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Field": "Admission authority",
+        "PDF-extracted information": "Entrance test shall be conducted by University/State Government. The Admission/Selection Committee consists of Principal (Chairperson), Vice-Principal, Professor, and Chief Nursing Officer or Nursing Superintendent. (p. 230)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00127",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 5",
+      "content": "Field: Entrance examination | PDF-extracted information: Selection is based on merit of the entrance examination. Entrance test: Aptitude for Nursing 20 marks; Physics 20 marks; Chemistry 20 marks; Biology 20 marks; English 20 marks. Minimum qualifying marks: 50%. (p. 230)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Field": "Entrance examination",
+        "PDF-extracted information": "Selection is based on merit of the entrance examination. Entrance test: Aptitude for Nursing 20 marks; Physics 20 marks; Chemistry 20 marks; Biology 20 marks; English 20 marks. Minimum qualifying marks: 50%. (p. 230)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00128",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 6",
+      "content": "Field: Application start date | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Field": "Application start date",
+        "PDF-extracted information": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00129",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 7",
+      "content": "Field: Application end date | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Field": "Application end date",
+        "PDF-extracted information": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00130",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 8",
+      "content": "Field: Exam date | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Field": "Exam date",
+        "PDF-extracted information": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00131",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 9",
+      "content": "Field: Counselling dates | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 9
+      },
+      "structured_data": {
+        "Field": "Counselling dates",
+        "PDF-extracted information": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00132",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 10",
+      "content": "Field: Application fee | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 10
+      },
+      "structured_data": {
+        "Field": "Application fee",
+        "PDF-extracted information": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00133",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 11",
+      "content": "Field: Quota/reservation rules | PDF-extracted information: Reservation for SC/ST/OBC/EWSs/PH is subject to the applicable Central Government/State Government/Union Territory policy and eligibility criteria. SC/ST/OBC candidates have 40% instead of 45% in the 3 core subjects. 5% disability reservation is stated for the specified loco-motor disability range. Reservations apply within the sanctioned number of seats. (p. 230)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 11
+      },
+      "structured_data": {
+        "Field": "Quota/reservation rules",
+        "PDF-extracted information": "Reservation for SC/ST/OBC/EWSs/PH is subject to the applicable Central Government/State Government/Union Territory policy and eligibility criteria. SC/ST/OBC candidates have 40% instead of 45% in the 3 core subjects. 5% disability reservation is stated for the specified loco-motor disability range. Reservations apply within the sanctioned number of seats. (p. 230)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00134",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 12",
+      "content": "Field: Admission timing | PDF-extracted information: Semester starts on 1st August every year. No admission after 30th September; Hall Tickets/Admit Cards shall not be issued to candidates admitted after 30th September. (p. 230)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 12
+      },
+      "structured_data": {
+        "Field": "Admission timing",
+        "PDF-extracted information": "Semester starts on 1st August every year. No admission after 30th September; Hall Tickets/Admit Cards shall not be issued to candidates admitted after 30th September. (p. 230)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00135",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 13",
+      "content": "Field: Required documents | PDF-extracted information: The responsibility for obtaining and verifying requisite documents for admission lies with the Institution and University. For foreign nationals, entry qualification equivalency of 12th standard is to be obtained by Association of Indian Universities, New Delhi. The PDF does not provide a complete applicant document checklist. (p. 230)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 13
+      },
+      "structured_data": {
+        "Field": "Required documents",
+        "PDF-extracted information": "The responsibility for obtaining and verifying requisite documents for admission lies with the Institution and University. For foreign nationals, entry qualification equivalency of 12th standard is to be obtained by Association of Indian Universities, New Delhi. The PDF does not provide a complete applicant document checklist. (p. 230)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00136",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 14",
+      "content": "Field: Admission frequency | PDF-extracted information: Students shall be admitted once in a year. (p. 229)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 14
+      },
+      "structured_data": {
+        "Field": "Admission frequency",
+        "PDF-extracted information": "Students shall be admitted once in a year. (p. 229)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00137",
+      "category": "Extracted Table Data",
+      "title": "Table 7 — Row 15",
+      "content": "Field: Admission strength | PDF-extracted information: Maximum intake is 60 if the institution has a 100-bedded unitary parent hospital; 61-100 if the institution has a 300-or-more-bedded unitary parent hospital. (p. 230)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 7",
+        "table_number": 7,
+        "row_number": 15
+      },
+      "structured_data": {
+        "Field": "Admission strength",
+        "PDF-extracted information": "Maximum intake is 60 if the institution has a 100-bedded unitary parent hospital; 61-100 if the institution has a 300-or-more-bedded unitary parent hospital. (p. 230)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00138",
+      "category": "Extracted Table Data",
+      "title": "Table 8 — Row 1",
+      "content": "Field: SNRC | PDF-extracted information: SNRC means the State Nurses and Midwives Registration Council, by whatever name constituted and called by the respective State Governments. (p. 214)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 8",
+        "table_number": 8,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Field": "SNRC",
+        "PDF-extracted information": "SNRC means the State Nurses and Midwives Registration Council, by whatever name constituted and called by the respective State Governments. (p. 214)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00139",
+      "category": "Extracted Table Data",
+      "title": "Table 8 — Row 2",
+      "content": "Field: Transcript | PDF-extracted information: All institutions are to issue the transcript upon completion of the programme and submit only one single copy of transcript per batch to the respective SNRC. (p. 231)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 8",
+        "table_number": 8,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Field": "Transcript",
+        "PDF-extracted information": "All institutions are to issue the transcript upon completion of the programme and submit only one single copy of transcript per batch to the respective SNRC. (p. 231)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00140",
+      "category": "Extracted Table Data",
+      "title": "Table 8 — Row 3",
+      "content": "Field: Continuing Nursing Education | PDF-extracted information: CNE is defined as Continuing Nursing Education to be compulsorily undergone by RN&RM/RANM/RLHV for renewal of registration after every 5 (five) years. (p. 214)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 8",
+        "table_number": 8,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Field": "Continuing Nursing Education",
+        "PDF-extracted information": "CNE is defined as Continuing Nursing Education to be compulsorily undergone by RN&RM/RANM/RLHV for renewal of registration after every 5 (five) years. (p. 214)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00141",
+      "category": "Extracted Table Data",
+      "title": "Table 8 — Row 4",
+      "content": "Field: Individual B.Sc. graduate registration procedure | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 8",
+        "table_number": 8,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Field": "Individual B.Sc. graduate registration procedure",
+        "PDF-extracted information": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00142",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 1",
+      "content": "Rule / scheme: Assessment components | PDF-extracted information: For each course, the scheme distributes marks across Internal Assessment, End Semester College Exam, and End Semester University Exam. (p. 238)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Rule / scheme": "Assessment components",
+        "PDF-extracted information": "For each course, the scheme distributes marks across Internal Assessment, End Semester College Exam, and End Semester University Exam. (p. 238)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00143",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 2",
+      "content": "Rule / scheme: I Semester | PDF-extracted information: Communicative English: 25 internal + 25 college exam = 50. Applied Anatomy & Applied Physiology: 25 internal + 75 university exam = 100. Applied Sociology & Applied Psychology: 25 internal + 75 university exam = 100. Nursing Foundations I theory and practical internal marks are carried into the next semester as specified. (p. 238)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Rule / scheme": "I Semester",
+        "PDF-extracted information": "Communicative English: 25 internal + 25 college exam = 50. Applied Anatomy & Applied Physiology: 25 internal + 75 university exam = 100. Applied Sociology & Applied Psychology: 25 internal + 75 university exam = 100. Nursing Foundations I theory and practical internal marks are carried into the next semester as specified. (p. 238)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00144",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 3",
+      "content": "Rule / scheme: II Semester | PDF-extracted information: Applied Biochemistry and Applied Nutrition & Dietetics: 25 + 75 = 100. Nursing Foundations I & II theory: 25 + 75 = 100, with I-semester and II-semester internal marks averaged. Health/Nursing Informatics & Technology: 25 + 25 = 50. Nursing Foundations I & II practical: 50 + 50 = 100. (p. 239)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Rule / scheme": "II Semester",
+        "PDF-extracted information": "Applied Biochemistry and Applied Nutrition & Dietetics: 25 + 75 = 100. Nursing Foundations I & II theory: 25 + 75 = 100, with I-semester and II-semester internal marks averaged. Health/Nursing Informatics & Technology: 25 + 25 = 50. Nursing Foundations I & II practical: 50 + 50 = 100. (p. 239)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00145",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 4",
+      "content": "Rule / scheme: III Semester | PDF-extracted information: Applied Microbiology and Infection Control including Safety: 25 + 75 = 100. Pharmacology I and Pathology I: internal component carried to IV semester. Adult Health Nursing I: 25 + 75 = 100; practical: 50 + 50 = 100. (p. 239)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Rule / scheme": "III Semester",
+        "PDF-extracted information": "Applied Microbiology and Infection Control including Safety: 25 + 75 = 100. Pharmacology I and Pathology I: internal component carried to IV semester. Adult Health Nursing I: 25 + 75 = 100; practical: 50 + 50 = 100. (p. 239)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00146",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 5",
+      "content": "Rule / scheme: IV Semester | PDF-extracted information: Pharmacology & Pathology (I & II) and Genetics: 25 internal + 75 university = 100, with III/IV internal averaging as stated. Adult Health Nursing II: 25 + 75 = 100. Professionalism, Ethics and Professional Values: 25 + 25 = 50. Adult Health Nursing II practical: 50 + 50 = 100. (p. 240)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Rule / scheme": "IV Semester",
+        "PDF-extracted information": "Pharmacology & Pathology (I & II) and Genetics: 25 internal + 75 university = 100, with III/IV internal averaging as stated. Adult Health Nursing II: 25 + 75 = 100. Professionalism, Ethics and Professional Values: 25 + 25 = 50. Adult Health Nursing II practical: 50 + 50 = 100. (p. 240)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00147",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 6",
+      "content": "Rule / scheme: V Semester | PDF-extracted information: Community Health Nursing I: 25 + 75 = 100; Educational Technology/Nursing Education: 25 + 75 = 100; Introduction to Forensic Nursing and Indian Laws: 25 + 25 = 50. Child Health Nursing I and Mental Health Nursing I internal marks carry to the next semester as specified. Community Health Nursing I practical: 50 + 50 = 100. (p. 240)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Rule / scheme": "V Semester",
+        "PDF-extracted information": "Community Health Nursing I: 25 + 75 = 100; Educational Technology/Nursing Education: 25 + 75 = 100; Introduction to Forensic Nursing and Indian Laws: 25 + 25 = 50. Child Health Nursing I and Mental Health Nursing I internal marks carry to the next semester as specified. Community Health Nursing I practical: 50 + 50 = 100. (p. 240)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00148",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 7",
+      "content": "Rule / scheme: VI Semester | PDF-extracted information: Child Health Nursing I & II theory: 25 internal + 75 university = 100, with averaging of Sem V and VI internal marks. Mental Health Nursing I & II theory: same pattern. Nursing Management & Leadership: 25 + 75 = 100. Midwifery/OBG Nursing I internal carries to next semester. Practical papers shown are 50 internal + 50 university = 100 where specified. (pp. 240-241)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Rule / scheme": "VI Semester",
+        "PDF-extracted information": "Child Health Nursing I & II theory: 25 internal + 75 university = 100, with averaging of Sem V and VI internal marks. Mental Health Nursing I & II theory: same pattern. Nursing Management & Leadership: 25 + 75 = 100. Midwifery/OBG Nursing I internal carries to next semester. Practical papers shown are 50 internal + 50 university = 100 where specified. (pp. 240-241)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00149",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 8",
+      "content": "Rule / scheme: VII Semester | PDF-extracted information: Community Health Nursing II: 25 + 75 = 100. Nursing Research & Statistics: 25 + 75 = 100. Midwifery/OBG Nursing I & II theory: 25 + 75 = 100 with Sem VI/VI I averaging as stated. Community Health Nursing II practical: 50 + 50 = 100. Midwifery/OBG Nursing I & II practical: 50 + 50 = 100 with averaging as stated. (p. 241)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Rule / scheme": "VII Semester",
+        "PDF-extracted information": "Community Health Nursing II: 25 + 75 = 100. Nursing Research & Statistics: 25 + 75 = 100. Midwifery/OBG Nursing I & II theory: 25 + 75 = 100 with Sem VI/VI I averaging as stated. Community Health Nursing II practical: 50 + 50 = 100. Midwifery/OBG Nursing I & II practical: 50 + 50 = 100 with averaging as stated. (p. 241)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00150",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 9",
+      "content": "Rule / scheme: VIII Semester | PDF-extracted information: Competency Assessment: 100 internal/assessment + 100 = 200 marks. (p. 241)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 9
+      },
+      "structured_data": {
+        "Rule / scheme": "VIII Semester",
+        "PDF-extracted information": "Competency Assessment: 100 internal/assessment + 100 = 200 marks. (p. 241)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00151",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 10",
+      "content": "Rule / scheme: Attendance for examination | PDF-extracted information: Minimum 80% attendance, irrespective of the kind of absence, in theory and practical in each course/subject is required for appearing for examination. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 10
+      },
+      "structured_data": {
+        "Rule / scheme": "Attendance for examination",
+        "PDF-extracted information": "Minimum 80% attendance, irrespective of the kind of absence, in theory and practical in each course/subject is required for appearing for examination. (p. 242)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00152",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 11",
+      "content": "Rule / scheme: Attendance before degree | PDF-extracted information: 100% attendance in each practical area is required before award of degree. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 11
+      },
+      "structured_data": {
+        "Rule / scheme": "Attendance before degree",
+        "PDF-extracted information": "100% attendance in each practical area is required before award of degree. (p. 242)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00153",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 12",
+      "content": "Rule / scheme: College exams | PDF-extracted information: Communicative English; Health/Nursing Informatics and Technology; Professionalism, Professional Values and Ethics including Bioethics; and Introduction to Forensic Nursing & Indian Laws are conducted as College exams. Minimum pass is 50% (C Grade). The marks are sent to the University for inclusion in the marks sheet and considered for aggregate. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 12
+      },
+      "structured_data": {
+        "Rule / scheme": "College exams",
+        "PDF-extracted information": "Communicative English; Health/Nursing Informatics and Technology; Professionalism, Professional Values and Ethics including Bioethics; and Introduction to Forensic Nursing & Indian Laws are conducted as College exams. Minimum pass is 50% (C Grade). The marks are sent to the University for inclusion in the marks sheet and considered for aggregate. (p. 242)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00154",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 13",
+      "content": "Rule / scheme: English/elective pass | PDF-extracted information: Minimum pass marks are 40% (P grade/4 point) for English only and elective modules. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 13
+      },
+      "structured_data": {
+        "Rule / scheme": "English/elective pass",
+        "PDF-extracted information": "Minimum pass marks are 40% (P grade/4 point) for English only and elective modules. (p. 242)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00155",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 14",
+      "content": "Rule / scheme: Theory/practical pass | PDF-extracted information: Minimum pass is 50% in each Theory and practical paper separately, except English. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 14
+      },
+      "structured_data": {
+        "Rule / scheme": "Theory/practical pass",
+        "PDF-extracted information": "Minimum pass is 50% in each Theory and practical paper separately, except English. (p. 242)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00156",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 15",
+      "content": "Rule / scheme: Mandatory modules | PDF-extracted information: Student must pass all mandatory modules placed within courses; pass mark for each module is 50% (C Grade). (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 15
+      },
+      "structured_data": {
+        "Rule / scheme": "Mandatory modules",
+        "PDF-extracted information": "Student must pass all mandatory modules placed within courses; pass mark for each module is 50% (C Grade). (p. 242)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00157",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 16",
+      "content": "Rule / scheme: Separate passing | PDF-extracted information: Candidate has to pass in theory and practical examination separately in each paper. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 16
+      },
+      "structured_data": {
+        "Rule / scheme": "Separate passing",
+        "PDF-extracted information": "Candidate has to pass in theory and practical examination separately in each paper. (p. 242)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00158",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 17",
+      "content": "Rule / scheme: Failure in one component | PDF-extracted information: If a candidate fails in either theory or practical, the candidate has to re-appear for both papers (Theory and Practical). (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 17
+      },
+      "structured_data": {
+        "Rule / scheme": "Failure in one component",
+        "PDF-extracted information": "If a candidate fails in either theory or practical, the candidate has to re-appear for both papers (Theory and Practical). (p. 242)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00159",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 18",
+      "content": "Rule / scheme: Grace marks | PDF-extracted information: If the student fails in only one subject and passes all other subjects of that semester, up to 5 grace marks may be added to theory marks for one course/subject only, provided the addition makes the student pass the semester examination. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 18
+      },
+      "structured_data": {
+        "Rule / scheme": "Grace marks",
+        "PDF-extracted information": "If the student fails in only one subject and passes all other subjects of that semester, up to 5 grace marks may be added to theory marks for one course/subject only, provided the addition makes the student pass the semester examination. (p. 242)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00160",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 19",
+      "content": "Rule / scheme: Previous examinations | PDF-extracted information: All previous examinations must be cleared before appearing for the fifth semester; all previous examinations must be cleared before appearing for the seventh semester; all previous examinations must be cleared before final-year examination. Students are permitted to attend consecutive semesters. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 19
+      },
+      "structured_data": {
+        "Rule / scheme": "Previous examinations",
+        "PDF-extracted information": "All previous examinations must be cleared before appearing for the fifth semester; all previous examinations must be cleared before appearing for the seventh semester; all previous examinations must be cleared before final-year examination. Students are permitted to attend consecutive semesters. (p. 242)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00161",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 20",
+      "content": "Rule / scheme: Maximum completion period | PDF-extracted information: The maximum period to complete the course successfully should not exceed 8 years. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 20
+      },
+      "structured_data": {
+        "Rule / scheme": "Maximum completion period",
+        "PDF-extracted information": "The maximum period to complete the course successfully should not exceed 8 years. (p. 242)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00162",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 21",
+      "content": "Rule / scheme: Internal/external passing | PDF-extracted information: Candidate has to pass separately in internal and external examination; this is reflected in the marks sheet. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 21
+      },
+      "structured_data": {
+        "Rule / scheme": "Internal/external passing",
+        "PDF-extracted information": "Candidate has to pass separately in internal and external examination; this is reflected in the marks sheet. (p. 242)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00163",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 22",
+      "content": "Rule / scheme: Practical examination limit | PDF-extracted information: Maximum number of candidates for practical examination should not exceed 20 per day. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 22
+      },
+      "structured_data": {
+        "Rule / scheme": "Practical examination limit",
+        "PDF-extracted information": "Maximum number of candidates for practical examination should not exceed 20 per day. (p. 242)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00164",
+      "category": "Extracted Table Data",
+      "title": "Table 9 — Row 23",
+      "content": "Rule / scheme: Clinical area | PDF-extracted information: All practical examinations must be held in the respective clinical areas. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 9",
+        "table_number": 9,
+        "row_number": 23
+      },
+      "structured_data": {
+        "Rule / scheme": "Clinical area",
+        "PDF-extracted information": "All practical examinations must be held in the respective clinical areas. (p. 242)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00165",
+      "category": "Extracted Table Data",
+      "title": "Table 10 — Row 1",
+      "content": "Component: Theory continuous assessment | Details: 10 marks: Attendance 2; Written assignments (Two) 10; Seminar/microteaching/individual presentation (Two) 12; Group project/work/report 6; total 30/3 = 10. If there is a mandatory module, marks obtained out of 10 can be added to 30 totaling 40; total = 40/4 = 10. (p. 415) | Page: p. 415",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 10",
+        "table_number": 10,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Component": "Theory continuous assessment",
+        "Details": "10 marks: Attendance 2; Written assignments (Two) 10; Seminar/microteaching/individual presentation (Two) 12; Group project/work/report 6; total 30/3 = 10. If there is a mandatory module, marks obtained out of 10 can be added to 30 totaling 40; total = 40/4 = 10. (p. 415)",
+        "Page": "p. 415"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00166",
+      "category": "Extracted Table Data",
+      "title": "Table 10 — Row 2",
+      "content": "Component: Theory sessional examinations | Details: 15 marks. Two sessional exams per course. Pattern: MCQ 4×1=4; Essay 1×10=10; Short 2×5=10; Very Short 3×2=6; 30 marks × 2 = 60/4 = 15. (p. 415) | Page: p. 415",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 10",
+        "table_number": 10,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Component": "Theory sessional examinations",
+        "Details": "15 marks. Two sessional exams per course. Pattern: MCQ 4×1=4; Essay 1×10=10; Short 2×5=10; Very Short 3×2=6; 30 marks × 2 = 60/4 = 15. (p. 415)",
+        "Page": "p. 415"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00167",
+      "category": "Extracted Table Data",
+      "title": "Table 10 — Row 3",
+      "content": "Component: Practical continuous assessment | Details: 10 marks: Attendance 2; Clinical assignments 10 (clinical presentation 3, drug presentation & report 2, case study report 5); continuous evaluation of clinical performance 10; end-of-posting OSCE 5; completion of procedures and clinical requirements 3; total 30/3 = 10. (p. 415)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 10",
+        "table_number": 10,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Component": "Practical continuous assessment",
+        "Details": "10 marks: Attendance 2; Clinical assignments 10 (clinical presentation 3, drug presentation & report 2, case study report 5); continuous evaluation of clinical performance 10; end-of-posting OSCE 5; completion of procedures and clinical requirements 3; total 30/3 = 10. (p. 415)",
+        "Page": ""
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00168",
+      "category": "Extracted Table Data",
+      "title": "Table 10 — Row 4",
+      "content": "Component: Practical sessional examinations | Details: 15 marks: OSCE 10 marks (2-3 hours); DOP 20 marks (4-5 hours), where DOP is Directly Observed Practical in the clinical setting; total 30/2 = 15. (p. 415)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 10",
+        "table_number": 10,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Component": "Practical sessional examinations",
+        "Details": "15 marks: OSCE 10 marks (2-3 hours); DOP 20 marks (4-5 hours), where DOP is Directly Observed Practical in the clinical setting; total 30/2 = 15. (p. 415)",
+        "Page": ""
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00169",
+      "category": "Extracted Table Data",
+      "title": "Table 10 — Row 5",
+      "content": "Component: Attendance marks in internal assessment | Details: 95-100%: 2 marks; 90-94: 1.5 marks; 85-89: 1 mark; 80-84: 0.5 mark; <80: 0. (p. 415)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 10",
+        "table_number": 10,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Component": "Attendance marks in internal assessment",
+        "Details": "95-100%: 2 marks; 90-94: 1.5 marks; 85-89: 1 mark; 80-84: 0.5 mark; <80: 0. (p. 415)",
+        "Page": ""
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00170",
+      "category": "Extracted Table Data",
+      "title": "Table 10 — Row 6",
+      "content": "Component: VIII semester competency assessment | Details: Clinical performance evaluation: 10 × 5 specialty = 50 marks. OSCE: 10 × 5 specialty = 50 marks. Total = 5 specialty × 20 marks = 100. (p. 416)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 10",
+        "table_number": 10,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Component": "VIII semester competency assessment",
+        "Details": "Clinical performance evaluation: 10 × 5 specialty = 50 marks. OSCE: 10 × 5 specialty = 50 marks. Total = 5 specialty × 20 marks = 100. (p. 416)",
+        "Page": ""
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00171",
+      "category": "Extracted Table Data",
+      "title": "Table 11 — Row 1",
+      "content": "Pattern: University theory paper — 75 marks | PDF-extracted information: Section A = 37 marks; Section B = 38 marks. Section A: MCQ 6×1=6, Essay 1×10=10, Short 3×5=15, Very Short 3×2=6. Section B: MCQ 7×1=7, Essay 1×10=10, Short 3×5=15, Very Short 3×2=6. (p. 416) | Page: p. 416",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 11",
+        "table_number": 11,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Pattern": "University theory paper — 75 marks",
+        "PDF-extracted information": "Section A = 37 marks; Section B = 38 marks. Section A: MCQ 6×1=6, Essay 1×10=10, Short 3×5=15, Very Short 3×2=6. Section B: MCQ 7×1=7, Essay 1×10=10, Short 3×5=15, Very Short 3×2=6. (p. 416)",
+        "Page": "p. 416"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00172",
+      "category": "Extracted Table Data",
+      "title": "Table 11 — Row 2",
+      "content": "Pattern: Applied Biochemistry & Nutrition & Dietetics | PDF-extracted information: Section A = 25 marks; Section B = 50 marks. Section A: MCQ 4×1=4, Short 3×5=15, Very Short 3×2=6. Section B: MCQ 8×1=8, Essay/situation type 1×10=10, Short 4×5=20, Very Short 6×2=12. (p. 416) | Page: p. 416",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 11",
+        "table_number": 11,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Pattern": "Applied Biochemistry & Nutrition & Dietetics",
+        "PDF-extracted information": "Section A = 25 marks; Section B = 50 marks. Section A: MCQ 4×1=4, Short 3×5=15, Very Short 3×2=6. Section B: MCQ 8×1=8, Essay/situation type 1×10=10, Short 4×5=20, Very Short 6×2=12. (p. 416)",
+        "Page": "p. 416"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00173",
+      "category": "Extracted Table Data",
+      "title": "Table 11 — Row 3",
+      "content": "Pattern: Pharmacology, Pathology and Genetics | PDF-extracted information: Section A = 38 marks; Section B = 25 marks; Section C = 12 marks. Section A: MCQ 7×1=7, Essay 1×10=10, Short 3×5=15, Very Short 3×2=6. Section B: MCQ 4×1=4, Short 3×5=15, Very Short 3×2=6. Section C: MCQ 3×1=3, Short 1×5=5, Very Short 2×2=4. (p. 417) | Page: p. 416",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 11",
+        "table_number": 11,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Pattern": "Pharmacology, Pathology and Genetics",
+        "PDF-extracted information": "Section A = 38 marks; Section B = 25 marks; Section C = 12 marks. Section A: MCQ 7×1=7, Essay 1×10=10, Short 3×5=15, Very Short 3×2=6. Section B: MCQ 4×1=4, Short 3×5=15, Very Short 3×2=6. Section C: MCQ 3×1=3, Short 1×5=5, Very Short 2×2=4. (p. 417)",
+        "Page": "p. 416"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00174",
+      "category": "Extracted Table Data",
+      "title": "Table 11 — Row 4",
+      "content": "Pattern: Other university exams — 75 marks | PDF-extracted information: MCQ 12×1=12; Essay/situation type 2×15=30; Short 5×5=25; Very Short 4×2=8. (p. 418) | Page: p. 416",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 11",
+        "table_number": 11,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Pattern": "Other university exams — 75 marks",
+        "PDF-extracted information": "MCQ 12×1=12; Essay/situation type 2×15=30; Short 5×5=25; Very Short 4×2=8. (p. 418)",
+        "Page": "p. 416"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00175",
+      "category": "Extracted Table Data",
+      "title": "Table 11 — Row 5",
+      "content": "Pattern: College end-semester exam — 50 marks | PDF-extracted information: MCQ 8×1=8; Essay/situation type 1×10=10; Short 4×5=20; Very Short 6×2=12. The 50 marks are divided as 50/2 = 25 marks in the relevant internal/external distribution. (p. 418) | Page: p. 416",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 11",
+        "table_number": 11,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Pattern": "College end-semester exam — 50 marks",
+        "PDF-extracted information": "MCQ 8×1=8; Essay/situation type 1×10=10; Short 4×5=20; Very Short 6×2=12. The 50 marks are divided as 50/2 = 25 marks in the relevant internal/external distribution. (p. 418)",
+        "Page": "p. 416"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00176",
+      "category": "Extracted Table Data",
+      "title": "Table 11 — Row 6",
+      "content": "Pattern: University practical examination — 50 marks | PDF-extracted information: OSCE = 15 marks; DOP = 35 marks. (p. 418) | Page: p. 416",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 11",
+        "table_number": 11,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Pattern": "University practical examination — 50 marks",
+        "PDF-extracted information": "OSCE = 15 marks; DOP = 35 marks. (p. 418)",
+        "Page": "p. 416"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00177",
+      "category": "Extracted Table Data",
+      "title": "Table 11 — Row 7",
+      "content": "Pattern: VIII semester competency assessment | PDF-extracted information: Integrated OSCE including all 5 specialties; 5 × 20 = 100 marks. Total of 5 examiners: external – 2 and internal – 3, one from each specialty. (p. 418) | Page: p. 416",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 11",
+        "table_number": 11,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Pattern": "VIII semester competency assessment",
+        "PDF-extracted information": "Integrated OSCE including all 5 specialties; 5 × 20 = 100 marks. Total of 5 examiners: external – 2 and internal – 3, one from each specialty. (p. 418)",
+        "Page": "p. 416"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00178",
+      "category": "Extracted Table Data",
+      "title": "Table 12 — Row 1",
+      "content": "Letter grade: O (Outstanding) | Grade point: 10 | Percentage of marks: 100% | Page: p. 243",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 12",
+        "table_number": 12,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Letter grade": "O (Outstanding)",
+        "Grade point": "10",
+        "Percentage of marks": "100%",
+        "Page": "p. 243"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00179",
+      "category": "Extracted Table Data",
+      "title": "Table 12 — Row 2",
+      "content": "Letter grade: A+ (Excellent) | Grade point: 9 | Percentage of marks: 90-99.99% | Page: p. 243",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 12",
+        "table_number": 12,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Letter grade": "A+ (Excellent)",
+        "Grade point": "9",
+        "Percentage of marks": "90-99.99%",
+        "Page": "p. 243"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00180",
+      "category": "Extracted Table Data",
+      "title": "Table 12 — Row 3",
+      "content": "Letter grade: A (Very Good) | Grade point: 8 | Percentage of marks: 80-89.99% | Page: p. 243",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 12",
+        "table_number": 12,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Letter grade": "A (Very Good)",
+        "Grade point": "8",
+        "Percentage of marks": "80-89.99%",
+        "Page": "p. 243"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00181",
+      "category": "Extracted Table Data",
+      "title": "Table 12 — Row 4",
+      "content": "Letter grade: B+ (Good) | Grade point: 7 | Percentage of marks: 70-79.99% | Page: p. 243",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 12",
+        "table_number": 12,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Letter grade": "B+ (Good)",
+        "Grade point": "7",
+        "Percentage of marks": "70-79.99%",
+        "Page": "p. 243"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00182",
+      "category": "Extracted Table Data",
+      "title": "Table 12 — Row 5",
+      "content": "Letter grade: B (Above Average) | Grade point: 6 | Percentage of marks: 60-69.99% | Page: p. 243",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 12",
+        "table_number": 12,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Letter grade": "B (Above Average)",
+        "Grade point": "6",
+        "Percentage of marks": "60-69.99%",
+        "Page": "p. 243"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00183",
+      "category": "Extracted Table Data",
+      "title": "Table 12 — Row 6",
+      "content": "Letter grade: C (Average) | Grade point: 5 | Percentage of marks: 50-59.99% | Page: p. 243",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 12",
+        "table_number": 12,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Letter grade": "C (Average)",
+        "Grade point": "5",
+        "Percentage of marks": "50-59.99%",
+        "Page": "p. 243"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00184",
+      "category": "Extracted Table Data",
+      "title": "Table 12 — Row 7",
+      "content": "Letter grade: P (Pass) | Grade point: 4 | Percentage of marks: 40-49.99% | Page: p. 243",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 12",
+        "table_number": 12,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Letter grade": "P (Pass)",
+        "Grade point": "4",
+        "Percentage of marks": "40-49.99%",
+        "Page": "p. 243"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00185",
+      "category": "Extracted Table Data",
+      "title": "Table 12 — Row 8",
+      "content": "Letter grade: F (Fail) | Grade point: 0 | Percentage of marks: Not specified as a percentage in the table | Page: p. 243",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 12",
+        "table_number": 12,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Letter grade": "F (Fail)",
+        "Grade point": "0",
+        "Percentage of marks": "Not specified as a percentage in the table",
+        "Page": "p. 243"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00186",
+      "category": "Extracted Table Data",
+      "title": "Table 12 — Row 9",
+      "content": "Letter grade: Nursing/all other courses pass | Grade point: C Grade (5 grade point) | Percentage of marks: 50% and above | Page: p. 243",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 12",
+        "table_number": 12,
+        "row_number": 9
+      },
+      "structured_data": {
+        "Letter grade": "Nursing/all other courses pass",
+        "Grade point": "C Grade (5 grade point)",
+        "Percentage of marks": "50% and above",
+        "Page": "p. 243"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00187",
+      "category": "Extracted Table Data",
+      "title": "Table 12 — Row 10",
+      "content": "Letter grade: English/electives pass | Grade point: P Grade (4 grade point) | Percentage of marks: 40% and above | Page: p. 243",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 12",
+        "table_number": 12,
+        "row_number": 10
+      },
+      "structured_data": {
+        "Letter grade": "English/electives pass",
+        "Grade point": "P Grade (4 grade point)",
+        "Percentage of marks": "40% and above",
+        "Page": "p. 243"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00188",
+      "category": "Extracted Table Data",
+      "title": "Table 12 — Row 11",
+      "content": "Letter grade: First Class with Distinction | Grade point: — | Percentage of marks: CGPA of 7.5 and above | Page: p. 244",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 12",
+        "table_number": 12,
+        "row_number": 11
+      },
+      "structured_data": {
+        "Letter grade": "First Class with Distinction",
+        "Grade point": "—",
+        "Percentage of marks": "CGPA of 7.5 and above",
+        "Page": "p. 244"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00189",
+      "category": "Extracted Table Data",
+      "title": "Table 12 — Row 12",
+      "content": "Letter grade: First Class | Grade point: — | Percentage of marks: CGPA of 6.00-7.49 | Page: p. 244",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 12",
+        "table_number": 12,
+        "row_number": 12
+      },
+      "structured_data": {
+        "Letter grade": "First Class",
+        "Grade point": "—",
+        "Percentage of marks": "CGPA of 6.00-7.49",
+        "Page": "p. 244"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00190",
+      "category": "Extracted Table Data",
+      "title": "Table 12 — Row 13",
+      "content": "Letter grade: Second Class | Grade point: — | Percentage of marks: CGPA of 5.00-5.99 | Page: p. 244",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_PDF_Extraction_Tamil_Nadu_2026-27.docx",
+        "page_number": null,
+        "section": "Table 12",
+        "table_number": 12,
+        "row_number": 13
+      },
+      "structured_data": {
+        "Letter grade": "Second Class",
+        "Grade point": "—",
+        "Percentage of marks": "CGPA of 5.00-5.99",
+        "Page": "p. 244"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    }
+  ]
+}

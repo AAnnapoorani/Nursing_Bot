@@ -1,0 +1,3261 @@
+{
+  "metadata": {
+    "source_file": "BSC R1 VACANCY.xlsx",
+    "vacancy_round": "R1",
+    "academic_session": "2026-2027",
+    "published_date": "2026-08-29",
+    "source_sheet": "Sheet1",
+    "community_columns": [
+      "OC",
+      "BC",
+      "BCM",
+      "MBC_DNC",
+      "SC",
+      "SCA",
+      "ST"
+    ],
+    "missing_value_policy": "Blank Excel cells are represented as null.",
+    "course_label_note": "Some source sections omit course headings and repeated table headers; their course is null rather than guessed."
+  },
+  "sections": [
+    {
+      "section_id": 1,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 19,
+            "BC": 16,
+            "BCM": 2,
+            "MBC_DNC": 12,
+            "SC": 9,
+            "SCA": 2,
+            "ST": null
+          },
+          "total_vacancies": 60
+        },
+        {
+          "serial_no": 2,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 18,
+            "BC": 16,
+            "BCM": 2,
+            "MBC_DNC": 12,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 60
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 37,
+          "BC": 32,
+          "BCM": 4,
+          "MBC_DNC": 24,
+          "SC": 18,
+          "SCA": 4,
+          "ST": 1
+        },
+        "total_vacancies": 120
+      }
+    },
+    {
+      "section_id": 2,
+      "course": "B.SC., NURSING (MALE)",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 2,
+          "college_name": "Government College of Nursing, Annamalai nagar,, Chidambaram,  Cuddalore - 608 002",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 3,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 4,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 5,
+          "college_name": "MOHAN KUMARAMANGALAM MEDICAL COLLEGE, SALEM",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 6,
+          "college_name": "THENI GOVERNMENT MEDICAL COLLEGE,THENI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 1,
+            "BCM": 1,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 16,
+          "BC": 13,
+          "BCM": 2,
+          "MBC_DNC": 10,
+          "SC": 8,
+          "SCA": 1,
+          "ST": 1
+        },
+        "total_vacancies": 51
+      }
+    },
+    {
+      "section_id": 3,
+      "course": "B.SC., NURSING (FEMALE)",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 17,
+            "BCM": 2,
+            "MBC_DNC": 13,
+            "SC": 9,
+            "SCA": 2,
+            "ST": null
+          },
+          "total_vacancies": 63
+        },
+        {
+          "serial_no": 2,
+          "college_name": "Government College of Nursing, Annamalai nagar,, Chidambaram,  Cuddalore - 608 002",
+          "community_vacancies": {
+            "OC": 28,
+            "BC": 24,
+            "BCM": 3,
+            "MBC_DNC": 18,
+            "SC": 13,
+            "SCA": 3,
+            "ST": 1
+          },
+          "total_vacancies": 90
+        },
+        {
+          "serial_no": 3,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 28,
+            "BC": 24,
+            "BCM": 3,
+            "MBC_DNC": 18,
+            "SC": 14,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 90
+        },
+        {
+          "serial_no": 4,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 28,
+            "BC": 23,
+            "BCM": 4,
+            "MBC_DNC": 18,
+            "SC": 14,
+            "SCA": 3,
+            "ST": null
+          },
+          "total_vacancies": 90
+        },
+        {
+          "serial_no": 5,
+          "college_name": "MOHAN KUMARAMANGALAM MEDICAL COLLEGE, SALEM",
+          "community_vacancies": {
+            "OC": 19,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 12,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 63
+        },
+        {
+          "serial_no": 6,
+          "college_name": "THENI GOVERNMENT MEDICAL COLLEGE,THENI",
+          "community_vacancies": {
+            "OC": 19,
+            "BC": 18,
+            "BCM": 1,
+            "MBC_DNC": 13,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 63
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 142,
+          "BC": 122,
+          "BCM": 16,
+          "MBC_DNC": 92,
+          "SC": 69,
+          "SCA": 14,
+          "ST": 4
+        },
+        "total_vacancies": 459
+      }
+    },
+    {
+      "section_id": 4,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "GOVERNMENT MEDICAL COLLEGE AND HOSPITAL, CUDDALORE",
+          "community_vacancies": {
+            "OC": 9,
+            "BC": 9,
+            "BCM": 1,
+            "MBC_DNC": 6,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 30
+        },
+        {
+          "serial_no": 2,
+          "college_name": "Govt. College of Physiotherapy, Trichy",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 25
+        },
+        {
+          "serial_no": 3,
+          "college_name": "Govt. Institute of Rehabilitation Medicine, Chennai",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 25
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 25,
+          "BC": 21,
+          "BCM": 3,
+          "MBC_DNC": 16,
+          "SC": 12,
+          "SCA": 2,
+          "ST": 1
+        },
+        "total_vacancies": 80
+      }
+    },
+    {
+      "section_id": 5,
+      "course": "B.A.S.L.P",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 8,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 5,
+            "SC": 4,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 25
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 8,
+          "BC": 6,
+          "BCM": 1,
+          "MBC_DNC": 5,
+          "SC": 4,
+          "SCA": 1,
+          "ST": 0
+        },
+        "total_vacancies": 25
+      }
+    },
+    {
+      "section_id": 6,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 2,
+          "college_name": "COIMBATORE MEDICAL COLLEGE, COIMBATORE",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 3,
+          "college_name": "GOVERNMENT ERODE MEDICAL COLLEGE & HOSPITAL, PERUNDURAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 4,
+          "college_name": "GOVERNMENT MEDICAL COLLEGE AND HOSPITAL, CUDDALORE",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 5,
+          "college_name": "GOVERNMENT MEDICAL COLLEGE, KARUR",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 6,
+          "college_name": "GOVERNMENT MEDICAL COLLEGE, PUDUKOTTAI",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 7,
+          "college_name": "GOVERNMENT SIVAGANGAI MEDICAL COLLEGE, SIVAGANGA",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 8,
+          "college_name": "GOVERNMENT THIRUVANNAMALAI MEDICAL COLLEGE, THIRUVANNAMALAI",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 9,
+          "college_name": "GOVERNMENT VELLORE MEDICAL COLLEGE, VELLORE",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 10,
+          "college_name": "GOVERNMENT VILLUPURAM MEDICAL COLLEGE, VILLUPURAM",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 11,
+          "college_name": "GOVT. MEDICAL COLLEGE HOSPITAL, VIRUDHUNAGAR.",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 12,
+          "college_name": "GOVT. NAMAKKAL MEDICAL COLLEGE HOSPITAL, NAMAKKAL.",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 13,
+          "college_name": "GOVT. TIRUPPUR MEDICAL COLLEGE HOSPITAL, TIRUPPUR.",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 14,
+          "college_name": "K A P VISWANATHAN GOVERNMENT MEDICAL COLLEGE, TRICHY",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 15,
+          "college_name": "KANYAKUMARI GOVERNMENT MEDICAL COLLEGE, ASARIPALLAM",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 16,
+          "college_name": "KILPAUK MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 17,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 18,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 19,
+          "college_name": "MOHAN KUMARAMANGALAM MEDICAL COLLEGE, SALEM",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 20,
+          "college_name": "STANLEY MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 21,
+          "college_name": "THANJAVUR MEDICAL COLLEGE, THANJAVUR",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 22,
+          "college_name": "THENI GOVERNMENT MEDICAL COLLEGE,THENI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 23,
+          "college_name": "THIRUVARUR GOVT. MEDICAL COLLEGE, THIRUVARUR",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 24,
+          "college_name": "THOOTHUKUDI MEDICAL COLLEGE, THOOTHUKUDI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 25,
+          "college_name": "TIRUNELVELI MEDICAL COLLEGE, TIRUNELVELI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 121,
+          "BC": 103,
+          "BCM": 14,
+          "MBC_DNC": 78,
+          "SC": 59,
+          "SCA": 11,
+          "ST": 4
+        },
+        "total_vacancies": 390
+      }
+    },
+    {
+      "section_id": 7,
+      "course": "BACHELOR OF RADIATION THERAPY TECHNOLOGY (B.RTT)",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "COIMBATORE MEDICAL COLLEGE, COIMBATORE",
+          "community_vacancies": {
+            "OC": 4,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 2,
+          "college_name": "KILPAUK MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 3,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 4,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 5,
+          "college_name": "THANJAVUR MEDICAL COLLEGE, THANJAVUR",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 5
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 17,
+          "BC": 15,
+          "BCM": 2,
+          "MBC_DNC": 11,
+          "SC": 8,
+          "SCA": 2,
+          "ST": 0
+        },
+        "total_vacancies": 55
+      }
+    },
+    {
+      "section_id": 8,
+      "course": "B.SC. CARDIO-PULMONARY PERFUSION TECHNOLOGY",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": 1,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 2,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 3,
+          "college_name": "STANLEY MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 5
+        },
+        {
+          "serial_no": 4,
+          "college_name": "TIRUNELVELI MEDICAL COLLEGE, TIRUNELVELI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 10
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 11,
+          "BC": 9,
+          "BCM": 1,
+          "MBC_DNC": 7,
+          "SC": 5,
+          "SCA": 1,
+          "ST": 1
+        },
+        "total_vacancies": 35
+      }
+    },
+    {
+      "section_id": 9,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "GOVERNMENT MEDICAL COLLEGE AND HOSPITAL, CUDDALORE",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 2,
+          "college_name": "GOVERNMENT THIRUVANNAMALAI MEDICAL COLLEGE, THIRUVANNAMALAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 3,
+          "college_name": "KILPAUK MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 12,
+          "BC": 11,
+          "BCM": 1,
+          "MBC_DNC": 8,
+          "SC": 6,
+          "SCA": 1,
+          "ST": 1
+        },
+        "total_vacancies": 40
+      }
+    },
+    {
+      "section_id": 10,
+      "course": "B. OPTOM",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 2,
+          "college_name": "GOVERNMENT DHARMAPURI MEDICAL COLLEGE, DHARMAPURI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 3,
+          "college_name": "GOVERNMENT THIRUVANNAMALAI MEDICAL COLLEGE, THIRUVANNAMALAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 4,
+          "college_name": "GOVERNMENT VILLUPURAM MEDICAL COLLEGE, VILLUPURAM",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 5,
+          "college_name": "K A P VISWANATHAN GOVERNMENT MEDICAL COLLEGE, TRICHY",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 6,
+          "college_name": "KILPAUK MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 7,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 8,
+          "college_name": "Regional Institute of Ophthalmology and Government Ophthalmic Hospital, Chennai.",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 9,
+          "college_name": "STANLEY MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 5
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 45,
+          "BC": 39,
+          "BCM": 5,
+          "MBC_DNC": 29,
+          "SC": 22,
+          "SCA": 3,
+          "ST": 2
+        },
+        "total_vacancies": 145
+      }
+    },
+    {
+      "section_id": 11,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 2,
+          "college_name": "GOVERNMENT MEDICAL COLLEGE AND HOSPITAL, CUDDALORE",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 3,
+          "college_name": "GOVERNMENT MEDICAL COLLEGE, KARUR",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 4,
+          "college_name": "GOVERNMENT MEDICAL COLLEGE, PUDUKOTTAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 5,
+          "college_name": "GOVERNMENT THIRUVANNAMALAI MEDICAL COLLEGE, THIRUVANNAMALAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 6,
+          "college_name": "GOVERNMENT VELLORE MEDICAL COLLEGE, VELLORE",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 7,
+          "college_name": "GOVT. DINDIGUL MEDICAL COLLEGE HOSPITAL, DINDIGUL",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 8,
+          "college_name": "GOVT. NAGAPATTINAM MEDICAL COLLEGE HOSPITAL,",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 9,
+          "college_name": "GOVT. NAMAKKAL MEDICAL COLLEGE HOSPITAL, NAMAKKAL.",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 10,
+          "college_name": "GOVT. TIRUPPUR MEDICAL COLLEGE HOSPITAL, TIRUPPUR.",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 11,
+          "college_name": "K A P VISWANATHAN GOVERNMENT MEDICAL COLLEGE, TRICHY",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 12,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 13,
+          "college_name": "MOHAN KUMARAMANGALAM MEDICAL COLLEGE, SALEM",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 14,
+          "college_name": "STANLEY MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 15,
+          "college_name": "THANJAVUR MEDICAL COLLEGE, THANJAVUR",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 16,
+          "college_name": "THENI GOVERNMENT MEDICAL COLLEGE,THENI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 17,
+          "college_name": "THIRUVARUR GOVT. MEDICAL COLLEGE, THIRUVARUR",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 18,
+          "college_name": "THOOTHUKUDI MEDICAL COLLEGE, THOOTHUKUDI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 19,
+          "college_name": "TIRUNELVELI MEDICAL COLLEGE, TIRUNELVELI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 109,
+          "BC": 92,
+          "BCM": 13,
+          "MBC_DNC": 70,
+          "SC": 52,
+          "SCA": 10,
+          "ST": 4
+        },
+        "total_vacancies": 350
+      }
+    },
+    {
+      "section_id": 12,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 2,
+          "college_name": "GOVERNMENT DHARMAPURI MEDICAL COLLEGE, DHARMAPURI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 3,
+          "college_name": "GOVERNMENT ERODE MEDICAL COLLEGE & HOSPITAL, PERUNDURAI",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 4,
+          "college_name": "GOVERNMENT MEDICAL COLLEGE, KARUR",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 5,
+          "college_name": "GOVERNMENT MEDICAL COLLEGE, PUDUKOTTAI",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 6,
+          "college_name": "GOVERNMENT THIRUVANNAMALAI MEDICAL COLLEGE, THIRUVANNAMALAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 7,
+          "college_name": "GOVERNMENT VELLORE MEDICAL COLLEGE, VELLORE",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 8,
+          "college_name": "GOVERNMENT VILLUPURAM MEDICAL COLLEGE, VILLUPURAM",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 9,
+          "college_name": "GOVT. NAMAKKAL MEDICAL COLLEGE HOSPITAL, NAMAKKAL.",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 10,
+          "college_name": "K A P VISWANATHAN GOVERNMENT MEDICAL COLLEGE, TRICHY",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 11,
+          "college_name": "KANYAKUMARI GOVERNMENT MEDICAL COLLEGE, ASARIPALLAM",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 12,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 13,
+          "college_name": "MOHAN KUMARAMANGALAM MEDICAL COLLEGE, SALEM",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 14,
+          "college_name": "STANLEY MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 15,
+          "college_name": "THANJAVUR MEDICAL COLLEGE, THANJAVUR",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 16,
+          "college_name": "THIRUVARUR GOVT. MEDICAL COLLEGE, THIRUVARUR",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 17,
+          "college_name": "THOOTHUKUDI MEDICAL COLLEGE, THOOTHUKUDI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 18,
+          "college_name": "TIRUNELVELI MEDICAL COLLEGE, TIRUNELVELI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 105,
+          "BC": 90,
+          "BCM": 12,
+          "MBC_DNC": 68,
+          "SC": 51,
+          "SCA": 10,
+          "ST": 4
+        },
+        "total_vacancies": 340
+      }
+    },
+    {
+      "section_id": 13,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 2,
+          "college_name": "COIMBATORE MEDICAL COLLEGE, COIMBATORE",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 3,
+          "college_name": "GOVERNMENT THIRUVANNAMALAI MEDICAL COLLEGE, THIRUVANNAMALAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 4,
+          "college_name": "GOVERNMENT VILLUPURAM MEDICAL COLLEGE, VILLUPURAM",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 5,
+          "college_name": "K A P VISWANATHAN GOVERNMENT MEDICAL COLLEGE, TRICHY",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 6,
+          "college_name": "KILPAUK MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 6
+        },
+        {
+          "serial_no": 7,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 8,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 9,
+          "college_name": "MOHAN KUMARAMANGALAM MEDICAL COLLEGE, SALEM",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 5
+        },
+        {
+          "serial_no": 10,
+          "college_name": "STANLEY MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 4,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 11,
+          "college_name": "THANJAVUR MEDICAL COLLEGE, THANJAVUR",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 12,
+          "college_name": "THIRUVARUR GOVT. MEDICAL COLLEGE, THIRUVARUR",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 13,
+          "college_name": "TIRUNELVELI MEDICAL COLLEGE, TIRUNELVELI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 56,
+          "BC": 48,
+          "BCM": 7,
+          "MBC_DNC": 36,
+          "SC": 28,
+          "SCA": 5,
+          "ST": 2
+        },
+        "total_vacancies": 182
+      }
+    },
+    {
+      "section_id": 14,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "GOVERNMENT MEDICAL COLLEGE, PUDUKOTTAI",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 2,
+          "college_name": "GOVERNMENT VILLUPURAM MEDICAL COLLEGE, VILLUPURAM",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 3,
+          "college_name": "GOVT. NAMAKKAL MEDICAL COLLEGE HOSPITAL, NAMAKKAL.",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 5
+        },
+        {
+          "serial_no": 4,
+          "college_name": "K A P VISWANATHAN GOVERNMENT MEDICAL COLLEGE, TRICHY",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 5,
+          "college_name": "MOHAN KUMARAMANGALAM MEDICAL COLLEGE, SALEM",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 4,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 6,
+          "college_name": "STANLEY MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 7,
+          "college_name": "THANJAVUR MEDICAL COLLEGE, THANJAVUR",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 8,
+          "college_name": "THIRUVARUR GOVT. MEDICAL COLLEGE, THIRUVARUR",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 9,
+          "college_name": "TIRUNELVELI MEDICAL COLLEGE, TIRUNELVELI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 48,
+          "BC": 40,
+          "BCM": 6,
+          "MBC_DNC": 31,
+          "SC": 23,
+          "SCA": 5,
+          "ST": 2
+        },
+        "total_vacancies": 155
+      }
+    },
+    {
+      "section_id": 15,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 5,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 2,
+          "college_name": "COIMBATORE MEDICAL COLLEGE, COIMBATORE",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 3,
+          "college_name": "GOVERNMENT ERODE MEDICAL COLLEGE & HOSPITAL, PERUNDURAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 4,
+          "college_name": "GOVERNMENT THIRUVANNAMALAI MEDICAL COLLEGE, THIRUVANNAMALAI",
+          "community_vacancies": {
+            "OC": 5,
+            "BC": 4,
+            "BCM": null,
+            "MBC_DNC": 3,
+            "SC": 2,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 15
+        },
+        {
+          "serial_no": 5,
+          "college_name": "GOVERNMENT VELLORE MEDICAL COLLEGE, VELLORE",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 6,
+          "college_name": "GOVERNMENT VILLUPURAM MEDICAL COLLEGE, VILLUPURAM",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 7,
+          "college_name": "K A P VISWANATHAN GOVERNMENT MEDICAL COLLEGE, TRICHY",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 8,
+          "college_name": "KANYAKUMARI GOVERNMENT MEDICAL COLLEGE, ASARIPALLAM",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 9,
+          "college_name": "KILPAUK MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 10,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 11,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 12,
+          "college_name": "MOHAN KUMARAMANGALAM MEDICAL COLLEGE, SALEM",
+          "community_vacancies": {
+            "OC": 5,
+            "BC": 4,
+            "BCM": null,
+            "MBC_DNC": 3,
+            "SC": 2,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 15
+        },
+        {
+          "serial_no": 13,
+          "college_name": "STANLEY MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": null,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 5
+        },
+        {
+          "serial_no": 14,
+          "college_name": "THANJAVUR MEDICAL COLLEGE, THANJAVUR",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 15,
+          "college_name": "THIRUVARUR GOVT. MEDICAL COLLEGE, THIRUVARUR",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 16,
+          "college_name": "TIRUNELVELI MEDICAL COLLEGE, TIRUNELVELI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 79,
+          "BC": 68,
+          "BCM": 8,
+          "MBC_DNC": 51,
+          "SC": 38,
+          "SCA": 8,
+          "ST": 3
+        },
+        "total_vacancies": 255
+      }
+    },
+    {
+      "section_id": 16,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 2,
+          "college_name": "COIMBATORE MEDICAL COLLEGE, COIMBATORE",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 3,
+          "college_name": "GOVERNMENT MEDICAL COLLEGE, OMANDURAR, CHENNAI",
+          "community_vacancies": {
+            "OC": 5,
+            "BC": 4,
+            "BCM": 1,
+            "MBC_DNC": 3,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 15
+        },
+        {
+          "serial_no": 4,
+          "college_name": "GOVERNMENT MEDICAL COLLEGE, PUDUKOTTAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 5,
+          "college_name": "GOVERNMENT THIRUVANNAMALAI MEDICAL COLLEGE, THIRUVANNAMALAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 6,
+          "college_name": "GOVERNMENT VELLORE MEDICAL COLLEGE, VELLORE",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 7,
+          "college_name": "GOVERNMENT VILLUPURAM MEDICAL COLLEGE, VILLUPURAM",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 8,
+          "college_name": "GOVT. NAMAKKAL MEDICAL COLLEGE HOSPITAL, NAMAKKAL.",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 6
+        },
+        {
+          "serial_no": 9,
+          "college_name": "K A P VISWANATHAN GOVERNMENT MEDICAL COLLEGE, TRICHY",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 10,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 11,
+          "college_name": "STANLEY MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 4,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 12,
+          "college_name": "THANJAVUR MEDICAL COLLEGE, THANJAVUR",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 13,
+          "college_name": "THIRUVARUR GOVT. MEDICAL COLLEGE, THIRUVARUR",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 14,
+          "college_name": "TIRUNELVELI MEDICAL COLLEGE, TIRUNELVELI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 81,
+          "BC": 69,
+          "BCM": 10,
+          "MBC_DNC": 52,
+          "SC": 39,
+          "SCA": 7,
+          "ST": 3
+        },
+        "total_vacancies": 261
+      }
+    },
+    {
+      "section_id": 17,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 2,
+          "college_name": "GOVERNMENT ERODE MEDICAL COLLEGE & HOSPITAL, PERUNDURAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 3,
+          "college_name": "GOVERNMENT MEDICAL COLLEGE, PUDUKOTTAI",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 4,
+          "college_name": "GOVERNMENT THIRUVANNAMALAI MEDICAL COLLEGE, THIRUVANNAMALAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 5,
+          "college_name": "GOVERNMENT VELLORE MEDICAL COLLEGE, VELLORE",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 6,
+          "college_name": "GOVERNMENT VILLUPURAM MEDICAL COLLEGE, VILLUPURAM",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 7,
+          "college_name": "K A P VISWANATHAN GOVERNMENT MEDICAL COLLEGE, TRICHY",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 8,
+          "college_name": "KANYAKUMARI GOVERNMENT MEDICAL COLLEGE, ASARIPALLAM",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 9,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 10,
+          "college_name": "MOHAN KUMARAMANGALAM MEDICAL COLLEGE, SALEM",
+          "community_vacancies": {
+            "OC": 4,
+            "BC": 4,
+            "BCM": 1,
+            "MBC_DNC": 3,
+            "SC": 2,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 15
+        },
+        {
+          "serial_no": 11,
+          "college_name": "STANLEY MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 12,
+          "college_name": "THANJAVUR MEDICAL COLLEGE, THANJAVUR",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 13,
+          "college_name": "THIRUVARUR GOVT. MEDICAL COLLEGE, THIRUVARUR",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 14,
+          "college_name": "TIRUNELVELI MEDICAL COLLEGE, TIRUNELVELI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 82,
+          "BC": 70,
+          "BCM": 10,
+          "MBC_DNC": 53,
+          "SC": 40,
+          "SCA": 7,
+          "ST": 3
+        },
+        "total_vacancies": 265
+      }
+    },
+    {
+      "section_id": 18,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 2,
+          "college_name": "GOVERNMENT ERODE MEDICAL COLLEGE & HOSPITAL, PERUNDURAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 3,
+          "college_name": "GOVERNMENT THIRUVANNAMALAI MEDICAL COLLEGE, THIRUVANNAMALAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 4,
+          "college_name": "GOVT. NAMAKKAL MEDICAL COLLEGE HOSPITAL, NAMAKKAL.",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 4
+        },
+        {
+          "serial_no": 5,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 4,
+            "BC": 4,
+            "BCM": 1,
+            "MBC_DNC": 3,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 14
+        },
+        {
+          "serial_no": 6,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 7,
+          "college_name": "STANLEY MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 8,
+          "college_name": "THANJAVUR MEDICAL COLLEGE, THANJAVUR",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 9,
+          "college_name": "THIRUVARUR GOVT. MEDICAL COLLEGE, THIRUVARUR",
+          "community_vacancies": {
+            "OC": 7,
+            "BC": 5,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 10,
+          "college_name": "THOOTHUKUDI MEDICAL COLLEGE, THOOTHUKUDI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 11,
+          "college_name": "TIRUNELVELI MEDICAL COLLEGE, TIRUNELVELI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 4,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 20
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 52,
+          "BC": 44,
+          "BCM": 6,
+          "MBC_DNC": 34,
+          "SC": 25,
+          "SCA": 5,
+          "ST": 2
+        },
+        "total_vacancies": 168
+      }
+    },
+    {
+      "section_id": 19,
+      "course": "BACHELOR OF NUTRITION AND DIETETICS (HONOURS)",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 5,
+            "BCM": 1,
+            "MBC_DNC": 4,
+            "SC": 3,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 20
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 6,
+          "BC": 5,
+          "BCM": 1,
+          "MBC_DNC": 4,
+          "SC": 3,
+          "SCA": 1,
+          "ST": 0
+        },
+        "total_vacancies": 20
+      }
+    },
+    {
+      "section_id": 20,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 2,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 6,
+            "BC": 6,
+            "BCM": null,
+            "MBC_DNC": 4,
+            "SC": 2,
+            "SCA": 1,
+            "ST": 1
+          },
+          "total_vacancies": 20
+        },
+        {
+          "serial_no": 3,
+          "college_name": "STANLEY MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 1,
+            "BC": 1,
+            "BCM": 1,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 5
+        },
+        {
+          "serial_no": 4,
+          "college_name": "THANJAVUR MEDICAL COLLEGE, THANJAVUR",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 1,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 5
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 12,
+          "BC": 11,
+          "BCM": 1,
+          "MBC_DNC": 8,
+          "SC": 6,
+          "SCA": 1,
+          "ST": 1
+        },
+        "total_vacancies": 40
+      }
+    },
+    {
+      "section_id": 21,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "ESI-PGIMSR,ESI HOSPITAL,K.K NAGAR,CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 10
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 3,
+          "BC": 3,
+          "BCM": 0,
+          "MBC_DNC": 2,
+          "SC": 1,
+          "SCA": 1,
+          "ST": 0
+        },
+        "total_vacancies": 10
+      }
+    },
+    {
+      "section_id": 22,
+      "course": "B. OPTOM",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "ESI-PGIMSR,ESI HOSPITAL,K.K NAGAR,CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 10
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 3,
+          "BC": 2,
+          "BCM": 0,
+          "MBC_DNC": 2,
+          "SC": 2,
+          "SCA": 1,
+          "ST": 0
+        },
+        "total_vacancies": 10
+      }
+    },
+    {
+      "section_id": 23,
+      "course": "BACHELOR OF MEDICAL LABORATORY SCIENCE (B.MLS)",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "ESI-PGIMSR,ESI HOSPITAL,K.K NAGAR,CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 3,
+          "BC": 3,
+          "BCM": 0,
+          "MBC_DNC": 2,
+          "SC": 2,
+          "SCA": 0,
+          "ST": 0
+        },
+        "total_vacancies": 10
+      }
+    },
+    {
+      "section_id": 24,
+      "course": "BACHELOR OF ANAESTHESIA & OPERATION THEATRE TECHNOLOGY (B.AOTT)",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "ESI-PGIMSR,ESI HOSPITAL,K.K NAGAR,CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 3,
+          "BC": 3,
+          "BCM": 0,
+          "MBC_DNC": 2,
+          "SC": 2,
+          "SCA": 0,
+          "ST": 0
+        },
+        "total_vacancies": 10
+      }
+    },
+    {
+      "section_id": 25,
+      "course": "B.SC. CRITICAL CARE TECHNOLOGY",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "ESI-PGIMSR,ESI HOSPITAL,K.K NAGAR,CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 3,
+          "BC": 3,
+          "BCM": 0,
+          "MBC_DNC": 2,
+          "SC": 2,
+          "SCA": 0,
+          "ST": 0
+        },
+        "total_vacancies": 10
+      }
+    },
+    {
+      "section_id": 26,
+      "course": "BACHELOR OF DIALYSIS THERAPY TECHNOLOGY (B.DTT)",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "ESI-PGIMSR,ESI HOSPITAL,K.K NAGAR,CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 3,
+          "BC": 2,
+          "BCM": 1,
+          "MBC_DNC": 2,
+          "SC": 2,
+          "SCA": 0,
+          "ST": 0
+        },
+        "total_vacancies": 10
+      }
+    },
+    {
+      "section_id": 27,
+      "course": null,
+      "course_heading_explicit": false,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "ESI-PGIMSR,ESI HOSPITAL,K.K NAGAR,CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 3,
+          "BC": 3,
+          "BCM": 0,
+          "MBC_DNC": 2,
+          "SC": 2,
+          "SCA": 0,
+          "ST": 0
+        },
+        "total_vacancies": 10
+      }
+    },
+    {
+      "section_id": 28,
+      "course": "BACHELOR OF EMERGENCY MEDICAL TECHNOLOGIST  (PARAMEDIC)",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "ESI-PGIMSR,ESI HOSPITAL,K.K NAGAR,CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 10
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 3,
+          "BC": 3,
+          "BCM": 0,
+          "MBC_DNC": 2,
+          "SC": 1,
+          "SCA": 1,
+          "ST": 0
+        },
+        "total_vacancies": 10
+      }
+    },
+    {
+      "section_id": 29,
+      "course": "BACHELOR OF RESPIRATORY TECHNOLOGY (B.RT)",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "ESI-PGIMSR,ESI HOSPITAL,K.K NAGAR,CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 3,
+          "BC": 3,
+          "BCM": 0,
+          "MBC_DNC": 2,
+          "SC": 2,
+          "SCA": 0,
+          "ST": 0
+        },
+        "total_vacancies": 10
+      }
+    }
+  ]
+}

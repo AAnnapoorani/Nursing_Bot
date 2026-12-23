@@ -1,0 +1,486 @@
+{
+  "dataset_metadata": {
+    "title": "India Nursing Career & Jobs Knowledge Base",
+    "category": "CAREER - JOBS (INDIA)",
+    "geographic_scope": "INDIA (National & Tamil Nadu Focus)",
+    "regulatory_framework": "Indian Nursing Council (INC) & Tamil Nadu Nurses and Midwives Council (TNNMC)",
+    "version": "2.1.0",
+    "last_updated": "October 2026",
+    "provenance": "Curated from Nursing_RAG_Knowledge_Base_Jobs.json, official INC notifications, 7th Central Pay Commission Gazette, and TN MRB recruitment registers.",
+    "section_reconciliation_note": "Contains 10 domestic Indian sections derived from the 11 original sections of jobs.json. Original Section 9 ('International Nursing Jobs') was separated into the international dataset."
+  },
+  "sections": [
+    {
+      "section_number": 1,
+      "section_title": "Types of Nursing Jobs in India",
+      "jurisdiction": "India",
+      "source_authority": "Indian Nursing Council (INC) & Directorate General of Health Services (DGHS)",
+      "source_reference_docs": [
+        "Indian Nursing Council Act 1947 (Statutory Framework)",
+        "INC Guidelines for Staffing Norms & Cadre Restructuring in Indian Hospitals",
+        "National Health Systems Resource Centre (NHSRC) Health Workforce Profiles"
+      ],
+      "verification_date": "2026-10",
+      "confidence_level": "High (Statutory Framework)",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Overview of Indian Nursing Careers"
+        },
+        {
+          "type": "text",
+          "text": "Nursing in India spans diverse career pathways across public healthcare, autonomous medical institutions, private multi-specialty hospitals, military healthcare, and academic institutions. Roles range from grassroots community health delivery to highly specialized clinical and administrative leadership."
+        },
+        {
+          "type": "heading",
+          "text": "Major Nursing Job Categories in India"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Clinical Bedside Nursing: Staff Nurse / Nursing Officer providing direct inpatient and outpatient care in wards and intensive care units.",
+            "Community & Primary Healthcare: Auxiliary Nurse Midwife (ANM) / Village Health Nurse (VHN), Community Health Officer (CHO) at Ayushman Arogya Mandirs (Health & Wellness Centres).",
+            "Critical & Specialty Nursing: ICU, Operation Theatre (OT), Emergency & Trauma, Pediatric, Neonatal (NICU), Dialysis, and Oncology Nurse.",
+            "Educational & Academic Roles: Clinical Instructor / Nursing Tutor, Assistant Professor, Associate Professor, Professor, and Principal in INC-recognized nursing colleges.",
+            "Administrative & Leadership Roles: Ward In-Charge / Sister In-Charge, Assistant Nursing Superintendent (ANS), Deputy Nursing Superintendent (DNS), and Nursing Superintendent (NS).",
+            "Military Healthcare: Commissioned Nursing Officer in the Military Nursing Service (MNS), Armed Forces Medical Services."
+          ]
+        }
+      ]
+    },
+    {
+      "section_number": 2,
+      "section_title": "Indian Job Descriptions and Core Responsibilities",
+      "jurisdiction": "India",
+      "source_authority": "Directorate General of Health Services (DGHS) & Tamil Nadu Medical Services",
+      "source_reference_docs": [
+        "DGHS Standard Operating Procedures for Hospital Nursing Staff (MoHFW)",
+        "Tamil Nadu Medical Subordinate Service Rules (Staff Nurse Duties)",
+        "NABH Accreditation Standards for Nursing Services (5th Edition)"
+      ],
+      "verification_date": "2026-10",
+      "confidence_level": "High (Official Hospital Norms)",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Nursing Officer / Staff Nurse"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Direct Patient Care: Comprehensive assessment, vital signs monitoring, medication administration following 5 rights, IV therapy, wound dressing, and catheterization.",
+            "Doctor Support: Assisting during ward rounds, diagnostic procedures, and medical emergencies; executing written physician orders.",
+            "Shift Handover: Conducting structured clinical handovers using SBAR protocol to ensure patient safety across duty shifts.",
+            "Documentation: Maintaining real-time nursing process records, TPR charts, intake-output sheets, and medication administration records (MAR) as mandated by NABH.",
+            "Patient Education: Instructing patients and attendants on discharge medications, surgical wound care, diet, and danger signs."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Critical Care / ICU Nurse"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Hemodynamic Monitoring: Continuous arterial line, central venous pressure (CVP), and multi-parameter cardiac rhythm interpretation.",
+            "Ventilator Management: Monitoring invasive mechanical ventilators, suctioning, ET tube care, and arterial blood gas (ABG) analysis.",
+            "Emergency Response: Immediate initiation of Cardiopulmonary Resuscitation (CPR) and operation of automated external/biphasic defibrillators."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Operation Theatre (OT) Nurse"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Scrub Nurse: Maintaining sterile surgical field, passing surgical instruments, sutures, and surgical sponges; maintaining continuous surgical counts.",
+            "Circulating Nurse: Verifying WHO Surgical Safety Checklist ('Time-Out'), preparing operative equipment, positioning patients, and specimen documentation."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Community Health Officer (CHO) / Staff Nurse (PHC)"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Grassroots Healthcare Delivery: Screening for non-communicable diseases (hypertension, diabetes, oral/cervical/breast cancers).",
+            "Maternal and Child Health: Antenatal care, high-risk pregnancy identification, universal immunization, and outpatient consultations under National Health Mission (NHM)."
+          ]
+        }
+      ]
+    },
+    {
+      "section_number": 3,
+      "section_title": "Indian Healthcare Sectors and Workplaces",
+      "jurisdiction": "India",
+      "source_authority": "Ministry of Health and Family Welfare (MoHFW) & State Health Departments",
+      "source_reference_docs": [
+        "Indian Public Health Standards (IPHS) 2022 Guidelines (Sub-Centres, PHCs, CHCs, Sub-District and District Hospitals)",
+        "Clinical Establishments (Registration and Regulation) Act 2010"
+      ],
+      "verification_date": "2026-10",
+      "confidence_level": "High (Statutory Facility Classification)",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Public Healthcare System"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Sub-Centres / Health & Wellness Centres (Ayushman Arogya Mandir): Rural frontline primary care served by ANMs and CHOs.",
+            "Primary Health Centres (PHC): 24x7 basic curative and delivery services staffed by Staff Nurses and Medical Officers.",
+            "Community Health Centres (CHC): 30-bed secondary referral units with specialist surgical, OBG, and pediatric care.",
+            "Sub-District & District Headquarters Hospitals (DH): Secondary and tertiary inpatient care with specialized ICU and trauma care.",
+            "Autonomous Central Medical Institutes: AIIMS, PGIMER, JIPMER, NIMHANS providing apex tertiary medical and surgical care."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Private Healthcare Sector"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Corporate Super-Specialty Hospitals: Apollo, Fortis, Manipal, MIOT, Kauvery providing advanced organ transplant, oncology, and robotic surgery care.",
+            "Private Nursing Homes: 20-50 bed multi-purpose clinical facilities catering to local urban and semi-urban populations.",
+            "Specialized Diagnostic & Dialysis Chains: Standalone daycare dialysis centers and day-surgery clinics."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Defence & Uniformed Health Services"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Military Nursing Service (MNS): Command, Base, and Military Hospitals across Army, Navy, and Air Force.",
+            "Paramilitary Hospital Facilities: Central Reserve Police Force (CRPF), Border Security Force (BSF), Indo-Tibetan Border Police (ITBP) composite hospitals."
+          ]
+        }
+      ]
+    },
+    {
+      "section_number": 4,
+      "section_title": "Indian Job Eligibility, Qualifications, and Statutory Registration",
+      "jurisdiction": "India",
+      "source_authority": "Indian Nursing Council (INC) & Tamil Nadu Nurses and Midwives Council (TNNMC)",
+      "source_reference_docs": [
+        "INC Regulations for Admission to GNM, B.Sc Nursing, Post Basic B.Sc, and M.Sc Nursing",
+        "Tamil Nadu Nurses and Midwives Act 1926 & Registration Rules 2017",
+        "National Medical Commission / National Commission for Allied and Healthcare Professions Context"
+      ],
+      "verification_date": "2026-10",
+      "confidence_level": "High (Statutory Licensure Mandate)",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Basic Entry Qualifications in India"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Auxiliary Nurse Midwife (ANM): 2-year diploma program recognized by INC; focuses on community healthcare, maternal-infant health, and rural immunization.",
+            "General Nursing and Midwifery (GNM): 3-year diploma course recognized by State Nursing Councils and INC; qualifies graduates as Registered Nurse and Registered Midwife (RN & RM).",
+            "Bachelor of Science in Nursing (B.Sc Nursing): 4-year professional university degree program providing comprehensive clinical, educational, and research competencies.",
+            "Post Basic B.Sc Nursing: 2-year degree upgrading program for registered GNM nurses to achieve a bachelor's degree.",
+            "Master of Science in Nursing (M.Sc Nursing): 2-year postgraduate program in clinical specialties (Medical-Surgical, Pediatric, OBG, Community Health, Psychiatric Nursing)."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Statutory Registration Requirement (TNNMC)"
+        },
+        {
+          "type": "text",
+          "text": "Mandatory Licensure: In Tamil Nadu, under the Tamil Nadu Nurses and Midwives Act, it is a legal requirement that any nurse practicing in government, private, or academic institutions must possess an active Registration Certificate issued by the Tamil Nadu Nurses and Midwives Council (TNNMC). Practicing without valid registration is unlawful."
+        },
+        {
+          "type": "heading",
+          "text": "Reciprocal Council Registration (Transfer NOC)"
+        },
+        {
+          "type": "text",
+          "text": "Nurses graduating from institutions recognized by other State Nursing Councils (e.g. Karnataka, Kerala, Andhra Pradesh) must obtain a No Objection Certificate (NOC) and complete reciprocal registration with TNNMC prior to employment in Tamil Nadu."
+        }
+      ]
+    },
+    {
+      "section_number": 5,
+      "section_title": "Indian Government Nursing Jobs (Central, State, Military)",
+      "jurisdiction": "India",
+      "source_authority": "AIIMS New Delhi Examination Section, TN MRB, UPSC, RRB, and ESIC",
+      "source_reference_docs": [
+        "AIIMS NORCET-07 Official Information Bulletin (2024)",
+        "Tamil Nadu MRB Notification No. 01/MRB/2023 for Staff Nurse Recruitment",
+        "ESIC Nursing Cadre Recruitment Regulations (Gazette of India)",
+        "Ministry of Defence, DGAFMS Military Nursing Service (SSC) Recruitment Notification"
+      ],
+      "verification_date": "2026-10",
+      "confidence_level": "High (Official Examination Bulletins)",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Central Government Institutions (AIIMS NORCET)"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Recruitment Exam: Nursing Officer Recruitment Common Eligibility Test (NORCET) conducted semi-annually by AIIMS New Delhi.",
+            "Participating Institutes: AIIMS New Delhi and all regional AIIMS institutions across India.",
+            "Eligibility: B.Sc Nursing / Post Basic B.Sc Nursing with State/INC registration (zero experience needed); OR GNM diploma with minimum 2 years of experience in a minimum 50-bed hospital.",
+            "Selection Stages: Stage I (Preliminary Screening - 100 MCQs) and Stage II (Main Examination - Clinical scenario MCQs).",
+            "Pay Scale: Pay Level 7 of the 7th CPC Pay Matrix (Entry basic ₹44,900; gross ₹75,000 - ₹85,000+ including DA, HRA, Nursing Allowance)."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "State Government Recruitment (Tamil Nadu MRB)"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Recruiting Body: Medical Services Recruitment Board (MRB), Chennai, Tamil Nadu.",
+            "Eligibility: GNM diploma or B.Sc Nursing degree from an INC/TNNMC recognized institution with mandatory active TNNMC registration.",
+            "Selection Process: Computer-Based Test (CBT) covering clinical nursing subjects, pharmacology, anatomy, and Tamil language eligibility test.",
+            "Initial Appointment: Often starts on consolidated pay / contract basis (e.g. ₹18,000/month) before regular absorption into Tamil Nadu Medical Subordinate Service Pay Scale (Pay Matrix Level 10, approx ₹20,600 - ₹65,500)."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Railway Recruitment Boards (RRB)"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Recruiting Agency: Railway Recruitment Boards (RRB) across zones.",
+            "Designation: Nursing Superintendent (formerly Staff Nurse).",
+            "Pay Scale: Pay Level 7 (Basic ₹44,900) + Railway allowances, free railway passes, and family medical care in Railway Hospitals."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Military Nursing Service (MNS)"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Entry Paths: 4-year B.Sc Nursing training at Armed Forces Colleges of Nursing (via NEET-UG + Interview); OR Short Service Commission (SSC) for registered female B.Sc/M.Sc nurses.",
+            "Rank Structure: Commissioned as Lieutenant on entry, advancing to Captain, Major, Lieutenant Colonel, Colonel, and Major General (Addl DGMNS).",
+            "Pay: Defence Pay Matrix Level 10 + Military Service Pay (MSP ₹15,500/month) + allowances."
+          ]
+        }
+      ]
+    },
+    {
+      "section_number": 6,
+      "section_title": "Indian Private-Sector Nursing Jobs",
+      "jurisdiction": "India",
+      "source_authority": "National Accreditation Board for Hospitals & Healthcare Providers (NABH)",
+      "source_reference_docs": [
+        "NABH Standard HRM.3 - Qualifications and Competencies of Healthcare Staff",
+        "Private Hospital Association of Tamil Nadu (PHAT) Employment Survey Guidelines"
+      ],
+      "verification_date": "2026-10",
+      "confidence_level": "High (Private Healthcare Industry Norms)",
+      "content": [
+        {
+          "type": "heading",
+          "text": "NABH-Accredited Multi-Specialty & Corporate Hospitals"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Major Employers: Apollo Hospitals, Fortis Healthcare, Manipal Hospitals, Kauvery Hospitals, MIOT International, MGM Healthcare.",
+            "Recruitment Norms: Preference for B.Sc Nursing graduates with strong English communication, clinical assessment skills, and active TNNMC registration.",
+            "Training & Induction: 1 to 3 months intensive training in clinical protocols, hospital information systems (HIS), infection control, and BLS.",
+            "Nurse-to-Patient Ratios: General Ward (1:5 to 1:6), Step-down ICU (1:2 to 1:3), Critical Care / ICU (1:1 or 1:2)."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Private Nursing Homes and Secondary Clinics"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Work Environment: Multi-tasking clinical setting involving medication administration, wound dressing, outpatient reception, and surgical assistance.",
+            "Advantages: Broad general exposure, localized commuting, flexible shift arrangements."
+          ]
+        }
+      ]
+    },
+    {
+      "section_number": 7,
+      "section_title": "Indian Salary, Pay Scales, and Allowances",
+      "jurisdiction": "India",
+      "source_authority": "Ministry of Finance, Government of India & Government of Tamil Nadu",
+      "source_reference_docs": [
+        "7th Central Pay Commission Report (Chapter 11.28 - Nursing Cadre)",
+        "Ministry of Finance Resolution No. 1-2/2016-IC (Implementation of 7th CPC)",
+        "Tamil Nadu Revised Pay Rules 2017 (Pay Matrix Level 10 for Staff Nurse)",
+        "Indian Nursing Council Advisory on Wage Rationalization in Private Sector"
+      ],
+      "verification_date": "2026-10",
+      "confidence_level": "High (Government Gazettes & Pay Scales)",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Central Government Pay Structure (7th Central Pay Commission)"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Nursing Officer: Level 7 (Basic: ₹44,900 to ₹1,42,400). Monthly Gross: ~₹75,000 to ₹85,000+ (includes DA 50%+, HRA 27-30% in X-class cities, Nursing Allowance ₹7,200/month, Uniform Allowance ₹1,800/month).",
+            "Senior Nursing Officer: Level 8 (Basic: ₹47,600 to ₹1,51,100). Monthly Gross: ~₹85,000 to ₹95,000+.",
+            "Assistant Nursing Superintendent (ANS): Level 10 (Basic: ₹56,100 to ₹1,77,500). Monthly Gross: ~₹1,00,000 to ₹1,15,000+.",
+            "Deputy Nursing Superintendent (DNS): Level 11 (Basic: ₹67,700 to ₹2,08,700).",
+            "Nursing Superintendent (NS): Level 12 (Basic: ₹78,800 to ₹2,09,200).",
+            "Chief Nursing Officer (CNO): Level 13 (Basic: ₹1,23,100 to ₹2,15,900)."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "State Government Pay Structure (Tamil Nadu Medical Subordinate Service)"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Regular Staff Nurse: Pay Matrix Level 10 (Basic: ₹20,600 to ₹65,500). Monthly Gross with allowances: ~₹35,000 to ₹45,000.",
+            "Contractual / NHM Staff Nurse: Consolidated pay ranging from ₹14,000 to ₹18,000/month during contract tenure prior to regularization.",
+            "Community Health Officer (CHO): Consolidated pay of ₹25,000/month + Performance-Linked Incentive (PLI) up to ₹15,000/month under National Health Mission."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Private Hospital Compensation Norms in India"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Entry-Level Fresher (GNM / B.Sc): ₹15,000 to ₹25,000 per month (~₹1.8 LPA to ₹3.0 LPA).",
+            "Experienced Staff Nurse (3-5 years ICU/OT): ₹25,000 to ₹40,000 per month (~₹3.0 LPA to ₹4.8 LPA).",
+            "Specialty Nurse / Shift In-Charge (5-8 years): ₹40,000 to ₹60,000 per month (~₹4.8 LPA to ₹7.2 LPA).",
+            "Nursing Supervisor / Assistant Nursing Superintendent (ANS): ₹60,000 to ₹90,000 per month (~₹7.2 LPA to ₹10.8 LPA).",
+            "Nursing Director / Chief Nursing Officer (Corporate Chains): ₹15 LPA to ₹25+ LPA."
+          ]
+        }
+      ]
+    },
+    {
+      "section_number": 8,
+      "section_title": "Indian Career Progression and Clinical / Administrative Hierarchy",
+      "jurisdiction": "India",
+      "source_authority": "Indian Nursing Council & Central Health Establishment Norms",
+      "source_reference_docs": [
+        "INC Norms for Nursing Cadre Structure and Career Progression",
+        "Modified Assured Career Progression (MACP) Scheme Guidelines for Central Healthcare Employees"
+      ],
+      "verification_date": "2026-10",
+      "confidence_level": "High (Cadre Restructuring Gazettes)",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Clinical Progression Ladder in Indian Hospitals"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Stage 1: Staff Nurse / Nursing Officer (Direct bedside care in general wards, emergency, or ICU).",
+            "Stage 2: Senior Nursing Officer / Sister Grade I (Clinical leadership, complex patient care, shift supervision).",
+            "Stage 3: Assistant Nursing Superintendent (ANS) / Ward In-Charge (Departmental staffing, quality compliance, incident reporting).",
+            "Stage 4: Deputy Nursing Superintendent (DNS) (Hospital-wide operational nursing management).",
+            "Stage 5: Nursing Superintendent (NS) (Head of nursing services, institutional policy formulation, statutory council liaison).",
+            "Stage 6: Chief Nursing Officer (CNO) (Executive leadership in apex medical institutes and corporate health networks)."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Academic Progression Ladder in Nursing Colleges (INC Norms)"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Stage 1: Clinical Instructor / Nursing Tutor (Requires B.Sc Nursing with 1 year clinical experience).",
+            "Stage 2: Assistant Professor / Lecturer (Requires M.Sc Nursing with 3 years teaching experience).",
+            "Stage 3: Associate Professor (Requires M.Sc Nursing with 8 years total experience including 5 years post-M.Sc teaching experience).",
+            "Stage 4: Professor / Vice-Principal (Requires M.Sc Nursing with 10 years experience including 7 years post-M.Sc teaching experience; Ph.D. preferred).",
+            "Stage 5: Principal (Requires M.Sc Nursing with 15 years experience including 12 years post-M.Sc teaching experience; Ph.D. desirable)."
+          ]
+        }
+      ]
+    },
+    {
+      "section_number": 9,
+      "section_title": "Indian Job Search and Application Mechanisms",
+      "jurisdiction": "India",
+      "source_authority": "Government Examination Portals (AIIMS, TN MRB, ESIC, RRB)",
+      "source_reference_docs": [
+        "AIIMS Exams Portal (aiimsexams.ac.in) User Guidelines",
+        "Tamil Nadu MRB Portal (mrb.tn.gov.in) Application Instructions",
+        "ESIC Portal (esic.gov.in) Recruitment Section"
+      ],
+      "verification_date": "2026-10",
+      "confidence_level": "High (Official Portals)",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Primary Indian Government Recruitment Portals"
+        },
+        {
+          "type": "items",
+          "items": [
+            "AIIMS Exams Portal (aiimsexams.ac.in): Central examination portal for semi-annual NORCET registration, application fee payment, and admit cards.",
+            "Tamil Nadu MRB Portal (mrb.tn.gov.in): Official state portal for medical and nursing recruitment notifications in Tamil Nadu government service.",
+            "ESIC Recruitment Portal (esic.gov.in): Central notifications for Employee State Insurance Corporation hospitals across India.",
+            "Railway Recruitment Boards (rrbcdg.gov.in and zonal sites): Central railway paramedical exam notifications."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Private Hospital Application Procedures in India"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Direct HR Career Portals: Online resume submission through official careers sections of Apollo Hospitals, Fortis, Manipal, Kauvery.",
+            "Campus Placement Drives: Structured campus interviews conducted at INC-recognized nursing colleges during the final semester of B.Sc Nursing.",
+            "Verification Requirements: Candidates must present original 10th and 12th certificates, nursing degree/diploma certificates, consolidated mark sheets, and active TNNMC Registration Certificate with Council Seal."
+          ]
+        }
+      ]
+    },
+    {
+      "section_number": 10,
+      "section_title": "Alternative and Emerging Nursing Careers in India",
+      "jurisdiction": "India",
+      "source_authority": "National Health Mission & Indian Council of Medical Research (ICMR)",
+      "source_reference_docs": [
+        "NHM Guidelines for Operationalizing Ayushman Bharat Health and Wellness Centres",
+        "ICMR Ethical Guidelines for Biomedical and Health Research Involving Human Participants (Clinical Research Nurse Role)",
+        "eSanjeevani National Telemedicine Service Operational Guidelines"
+      ],
+      "verification_date": "2026-10",
+      "confidence_level": "High (National Health Mission & Research Councils)",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Modern Healthcare & Technology Roles in India"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Community Health Officer (CHO): Leading clinical consultations, screening, and health promotion at Ayushman Arogya Mandirs under NHM.",
+            "Telehealth / Tele-Triage Nurse: Providing tele-consultation support on national digital health platforms such as eSanjeevani.",
+            "Infection Control Nurse (ICN): Monitoring healthcare-associated infections (HAIs), auditing biomedical waste management, and ensuring NABH accreditation standards.",
+            "Clinical Research Nurse / Trial Coordinator: Administering protocol-guided treatments and adverse event reporting in ICMR-approved clinical trial sites.",
+            "Occupational Health Nurse: Managing industrial clinics and corporate wellness centers in IT corridors and manufacturing complexes.",
+            "Home Healthcare Nurse: Providing post-discharge specialty wound care, tracheostomy care, and geriatric support in metro cities."
+          ]
+        }
+      ]
+    }
+  ]
+}

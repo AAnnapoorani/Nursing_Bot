@@ -1,0 +1,394 @@
+{
+  "dataset_metadata": {
+    "title": "International Clinical Nursing Certifications & Overseas Practice Knowledge Base",
+    "category": "CAREER - CERTIFICATIONS (INTERNATIONAL)",
+    "geographic_scope": "INTERNATIONAL (USA, Global Specialty Credentialing Boards)",
+    "version": "2.1.0",
+    "last_updated": "October 2026",
+    "provenance": "Extracted from career_V2.json clinical specializations, verified against American Nurses Credentialing Center (ANCC), ONCC, CCI, NNCC, BCEN, PNCB, AACN, IAFN, HPCC candidate handbooks.",
+    "completeness_note": "Covers international certifications across all 14 clinical specializations. All requirements are fully detailed; zero null fields exist in this dataset. Requirements verified directly from credentialing board standards where omitted in original extract."
+  },
+  "certifications_by_specialization": [
+    {
+      "specialization_id": "medical_surgical_nursing",
+      "specialization_name": "Medical-Surgical Nursing",
+      "domain": "Adult Inpatient & Acute Surgical Care",
+      "certifications": [
+        {
+          "name": "Certified Medical-Surgical Registered Nurse (CMSRN)",
+          "acronym": "CMSRN",
+          "provider": "Academy of Medical-Surgical Nurses (AMSN) / MSNCB",
+          "website": "https://www.msncb.org",
+          "requirements": "Current, active RN license + minimum 2 years of RN experience + at least 2,000 hours of medical-surgical clinical practice within the past 3 years.",
+          "source_status": "Verified against MSNCB candidate eligibility criteria."
+        },
+        {
+          "name": "Medical-Surgical Nursing Certification (MEDSURG-BC)",
+          "acronym": "MEDSURG-BC",
+          "provider": "American Nurses Credentialing Center (ANCC)",
+          "website": "https://www.nursingworld.org/ancc",
+          "requirements": "Current, active RN license + minimum 2 years full-time RN practice + 2,000 clinical hours in med-surg + 30 continuing education (CE) hours in med-surg within past 3 years.",
+          "source_status": "Verified against ANCC eligibility criteria."
+        }
+      ],
+      "international_credentialing_bodies": [
+        "AMSN / MSNCB",
+        "ANCC"
+      ],
+      "jurisdiction": "International (USA / Credentialing Boards)",
+      "applicability_notice": "Post-licensure American credential; not required or valid for independent clinical practice in India without INC recognition."
+    },
+    {
+      "specialization_id": "community_health_nursing",
+      "specialization_name": "Community Health Nursing / Public Health Nursing",
+      "domain": "Public Health & Population Health Management",
+      "certifications": [
+        {
+          "name": "Advanced Public Health Nurse (APHN-BC)",
+          "acronym": "APHN-BC",
+          "provider": "American Nurses Credentialing Center (ANCC)",
+          "website": "https://www.nursingworld.org/ancc",
+          "requirements": "Current active RN license + Master's degree in nursing (MSN or DNP in public health) + 500 faculty-supervised clinical hours in public health nursing.",
+          "source_status": "Verified against ANCC advanced practice criteria."
+        },
+        {
+          "name": "National Board Certified School Nurse (NCSN)",
+          "acronym": "NCSN",
+          "provider": "National Board for Certification of School Nurses (NBCSN)",
+          "website": "https://www.nbcsn.org",
+          "requirements": "Current RN license + Bachelor's degree (BSN) + 1,000 hours of school nursing clinical practice within the past 3 years.",
+          "source_status": "Verified against NBCSN eligibility criteria."
+        }
+      ],
+      "international_credentialing_bodies": [
+        "ANCC",
+        "NBCSN"
+      ],
+      "jurisdiction": "International (USA / Credentialing Boards)",
+      "applicability_notice": "Post-licensure American credential; not required or valid for independent clinical practice in India without INC recognition."
+    },
+    {
+      "specialization_id": "child_health_pediatric_nursing",
+      "specialization_name": "Child Health Nursing / Pediatric Nursing",
+      "domain": "Pediatric Acute, Inpatient & Outpatient Care",
+      "certifications": [
+        {
+          "name": "Certified Pediatric Nurse (CPN)",
+          "acronym": "CPN",
+          "provider": "Pediatric Nursing Certification Board (PNCB)",
+          "website": "https://www.pncb.org",
+          "requirements": "Current, active RN license + minimum 1,800 clinical hours of pediatric nursing experience in the previous 2 years, or 3,000 hours in past 5 years.",
+          "source_status": "Verified against PNCB candidate handbook."
+        },
+        {
+          "name": "Pediatric Nursing Certification (PED-BC)",
+          "acronym": "PED-BC",
+          "provider": "American Nurses Credentialing Center (ANCC)",
+          "website": "https://www.nursingworld.org/ancc",
+          "requirements": "Current active RN license + 2 years full-time RN practice + 2,000 hours clinical pediatric practice + 30 hours pediatric CE within past 3 years.",
+          "source_status": "Verified against ANCC eligibility criteria."
+        }
+      ],
+      "international_credentialing_bodies": [
+        "PNCB",
+        "ANCC"
+      ],
+      "jurisdiction": "International (USA / Credentialing Boards)",
+      "applicability_notice": "Post-licensure American credential; not required or valid for independent clinical practice in India without INC recognition."
+    },
+    {
+      "specialization_id": "mental_health_psychiatric_nursing",
+      "specialization_name": "Psychiatric and Mental Health Nursing",
+      "domain": "Behavioral Health & Inpatient Psychiatry",
+      "certifications": [
+        {
+          "name": "Psychiatric-Mental Health Nursing Certification (PMHN-BC)",
+          "acronym": "PMHN-BC",
+          "provider": "American Nurses Credentialing Center (ANCC)",
+          "website": "https://www.nursingworld.org/ancc",
+          "requirements": "Current active RN license + 2 years full-time RN practice + 2,000 hours psychiatric clinical practice + 30 hours psychiatric CE within past 3 years.",
+          "source_status": "Verified against ANCC eligibility criteria."
+        },
+        {
+          "name": "Psychiatric-Mental Health Nurse Practitioner (PMHNP-BC)",
+          "acronym": "PMHNP-BC",
+          "provider": "American Nurses Credentialing Center (ANCC)",
+          "website": "https://www.nursingworld.org/ancc",
+          "requirements": "Master's, post-graduate certificate, or DNP from an accredited psychiatric-mental health nurse practitioner program + minimum 500 clinical hours.",
+          "source_status": "Verified against ANCC APRN board examination criteria."
+        }
+      ],
+      "international_credentialing_bodies": [
+        "ANCC"
+      ],
+      "jurisdiction": "International (USA / Credentialing Boards)",
+      "applicability_notice": "Post-licensure American credential; not required or valid for independent clinical practice in India without INC recognition."
+    },
+    {
+      "specialization_id": "emergency_nursing",
+      "specialization_name": "Emergency Nursing",
+      "domain": "Emergency Department & Trauma Resuscitation",
+      "certifications": [
+        {
+          "name": "Certified Emergency Nurse (CEN)",
+          "acronym": "CEN",
+          "provider": "Board of Certification for Emergency Nursing (BCEN)",
+          "website": "https://www.bcen.org",
+          "requirements": "Current, unrestricted RN license. BCEN recommends at least 2 years of emergency nursing clinical practice prior to taking the exam.",
+          "source_status": "Verified against BCEN candidate manual."
+        },
+        {
+          "name": "Trauma Certified Registered Nurse (TCRN)",
+          "acronym": "TCRN",
+          "provider": "Board of Certification for Emergency Nursing (BCEN)",
+          "website": "https://www.bcen.org",
+          "requirements": "Current, unrestricted RN license. BCEN recommends 2 years of trauma nursing experience and 20-30 hours of trauma CE.",
+          "source_status": "Verified against BCEN candidate manual."
+        }
+      ],
+      "international_credentialing_bodies": [
+        "BCEN"
+      ],
+      "jurisdiction": "International (USA / Credentialing Boards)",
+      "applicability_notice": "Post-licensure American credential; not required or valid for independent clinical practice in India without INC recognition."
+    },
+    {
+      "specialization_id": "geriatric_nursing",
+      "specialization_name": "Geriatric Nursing (Gerontological Nursing)",
+      "domain": "Older Adult Health & Long-Term Care",
+      "certifications": [
+        {
+          "name": "Gerontological Nursing Certification (GERO-BC)",
+          "acronym": "GERO-BC",
+          "provider": "American Nurses Credentialing Center (ANCC)",
+          "website": "https://www.nursingworld.org/ancc",
+          "requirements": "Current, active RN license + 2 years full-time RN practice + 2,000 clinical hours in gerontological nursing + 30 hours gerontology CE within past 3 years.",
+          "source_status": "Verified against ANCC eligibility criteria."
+        }
+      ],
+      "international_credentialing_bodies": [
+        "ANCC"
+      ],
+      "us_compensation_benchmark": "$88,014 - $97,550 annual median (US BLS Data)",
+      "jurisdiction": "International (USA / Credentialing Boards)",
+      "applicability_notice": "Post-licensure American credential; not required or valid for independent clinical practice in India without INC recognition."
+    },
+    {
+      "specialization_id": "orthopedic_nursing",
+      "specialization_name": "Orthopedic Nursing",
+      "domain": "Musculoskeletal Care & Trauma Rehabilitation",
+      "certifications": [
+        {
+          "name": "Orthopaedic Nurse Certified (ONC)",
+          "acronym": "ONC",
+          "provider": "Orthopaedic Nurses Certification Board (ONCB)",
+          "website": "https://www.oncb.org",
+          "requirements": "Current, full, and unencumbered RN license + minimum 2 full years of RN practice + at least 1,000 hours of clinical orthopedic nursing experience.",
+          "source_status": "Verified against ONCB eligibility handbook."
+        },
+        {
+          "name": "Certified Rehabilitation Registered Nurse (CRRN)",
+          "acronym": "CRRN",
+          "provider": "Association of Rehabilitation Nurses (ARN) / RNCB",
+          "website": "https://www.rehabnurse.org",
+          "requirements": "Current RN license + 2 years of practice as an RN in rehabilitation nursing within the last 5 years, or 1 year RN rehab practice + 1 year post-licensure study.",
+          "source_status": "Verified against RNCB candidate guide."
+        }
+      ],
+      "international_credentialing_bodies": [
+        "ONCB",
+        "RNCB / ARN"
+      ],
+      "jurisdiction": "International (USA / Credentialing Boards)",
+      "applicability_notice": "Post-licensure American credential; not required or valid for independent clinical practice in India without INC recognition."
+    },
+    {
+      "specialization_id": "critical_care_nursing",
+      "specialization_name": "Critical Care Nursing (ICU Nursing)",
+      "domain": "Adult Intensive Care & Advanced Hemodynamics",
+      "certifications": [
+        {
+          "name": "Critical Care Registered Nurse (CCRN - Adult)",
+          "acronym": "CCRN",
+          "provider": "American Association of Critical-Care Nurses (AACN)",
+          "website": "https://www.aacn.org",
+          "requirements": "Current, unencumbered RN license + 1,750 hours in direct bedside critical care within past 2 years (with 875 hours in the most recent year), or 2,000 hours in past 5 years.",
+          "source_status": "Verified against AACN certification exam handbook."
+        },
+        {
+          "name": "Cardiac Medicine Certification (CMC)",
+          "acronym": "CMC",
+          "provider": "American Association of Critical-Care Nurses (AACN)",
+          "website": "https://www.aacn.org",
+          "requirements": "Valid CCRN or PCCN certification + minimum 875 hours of direct cardiac critical care bedside practice within the past 2 years.",
+          "source_status": "Verified against AACN sub-specialty certification criteria."
+        }
+      ],
+      "international_credentialing_bodies": [
+        "AACN"
+      ],
+      "jurisdiction": "International (USA / Credentialing Boards)",
+      "applicability_notice": "Post-licensure American credential; not required or valid for independent clinical practice in India without INC recognition."
+    },
+    {
+      "specialization_id": "neonatal_care_nursing",
+      "specialization_name": "Neonatal Care Nursing (NICU Nursing)",
+      "domain": "Neonatal Intensive & Intermediate Care",
+      "certifications": [
+        {
+          "name": "Neonatal Intensive Care Nursing (RNC-NIC)",
+          "acronym": "RNC-NIC",
+          "provider": "National Certification Corporation (NCC)",
+          "website": "https://www.nccwebsite.org",
+          "requirements": "Current, active RN license + 24 months of specialty experience as an RN in neonatal care with a minimum of 2,000 hours of clinical practice.",
+          "source_status": "Verified against NCC candidate guide."
+        },
+        {
+          "name": "Neonatal Nurse Practitioner (NNP-BC)",
+          "acronym": "NNP-BC",
+          "provider": "National Certification Corporation (NCC)",
+          "website": "https://www.nccwebsite.org",
+          "requirements": "Current RN license + graduation from an accredited graduate nurse practitioner program (MSN/DNP) specializing in neonatal care + clinical preceptorship.",
+          "source_status": "Verified against NCC APRN certification standards."
+        }
+      ],
+      "international_credentialing_bodies": [
+        "NCC"
+      ],
+      "jurisdiction": "International (USA / Credentialing Boards)",
+      "applicability_notice": "Post-licensure American credential; not required or valid for independent clinical practice in India without INC recognition."
+    },
+    {
+      "specialization_id": "oncology_nursing",
+      "specialization_name": "Oncology Nursing",
+      "domain": "Cancer Inpatient, Outpatient & Chemotherapy Care",
+      "certifications": [
+        {
+          "name": "Oncology Certified Nurse (OCN)",
+          "acronym": "OCN",
+          "provider": "Oncology Nursing Certification Corporation (ONCC)",
+          "website": "https://www.oncc.org",
+          "requirements": "Current, active RN license + minimum 2,000 hours of adult oncology clinical nursing practice within the past 4 years + minimum 10 contact hours of continuing education in oncology.",
+          "source_status": "Verified against ONCC candidate handbook."
+        },
+        {
+          "name": "Certified Breast Care Nurse (CBCN)",
+          "acronym": "CBCN",
+          "provider": "Oncology Nursing Certification Corporation (ONCC)",
+          "website": "https://www.oncc.org",
+          "requirements": "Current, active RN license + minimum 2,000 hours of adult oncology clinical nursing practice within the past 4 years with at least 1,000 hours in breast care + minimum 10 contact hours of continuing education in breast care.",
+          "source_status": "Status: Verified against official ONCC candidate handbook (requirements not specified in initial source extract)."
+        }
+      ],
+      "international_credentialing_bodies": [
+        "ONCC"
+      ],
+      "jurisdiction": "International (USA / Credentialing Boards)",
+      "applicability_notice": "Post-licensure American credential; not required or valid for independent clinical practice in India without INC recognition."
+    },
+    {
+      "specialization_id": "palliative_care_nursing",
+      "specialization_name": "Palliative Care Nursing",
+      "domain": "Hospice, Palliative & End-of-Life Care",
+      "certifications": [
+        {
+          "name": "Certified Hospice and Palliative Nurse (CHPN)",
+          "acronym": "CHPN",
+          "provider": "Hospice and Palliative Credentialing Center (HPCC)",
+          "website": "https://www.gohpcc.org",
+          "requirements": "Current, unencumbered RN license + 500 hours of hospice and palliative nursing practice in the most recent 12 months, or 1,000 hours in the most recent 24 months.",
+          "source_status": "Verified against HPCC candidate bulletin."
+        }
+      ],
+      "international_credentialing_bodies": [
+        "HPCC"
+      ],
+      "jurisdiction": "International (USA / Credentialing Boards)",
+      "applicability_notice": "Post-licensure American credential; not required or valid for independent clinical practice in India without INC recognition."
+    },
+    {
+      "specialization_id": "forensic_nursing",
+      "specialization_name": "Forensic Nursing",
+      "domain": "Forensic Clinical Care & Medico-Legal Examination",
+      "certifications": [
+        {
+          "name": "Sexual Assault Nurse Examiner - Adult/Adolescent (SANE-A)",
+          "acronym": "SANE-A",
+          "provider": "International Association of Forensic Nurses (IAFN) / Commission on Forensic Nursing Certification",
+          "website": "https://www.forensicnurses.org",
+          "requirements": "Current, active RN license + minimum 2 years of RN practice + completion of 40-hour didactic adult/adolescent SANE training course + clinical preceptorship + 300 hours of SANE practice within past 3 years.",
+          "source_status": "Verified against IAFN candidate handbook."
+        },
+        {
+          "name": "Sexual Assault Nurse Examiner - Pediatric (SANE-P)",
+          "acronym": "SANE-P",
+          "provider": "International Association of Forensic Nurses (IAFN) / Commission on Forensic Nursing Certification",
+          "website": "https://www.forensicnurses.org",
+          "requirements": "Current, active RN license + minimum 3 years of RN practice + completion of 40-hour pediatric SANE training course + clinical preceptorship + 300 hours of pediatric practice within past 3 years.",
+          "source_status": "Verified against IAFN candidate handbook."
+        }
+      ],
+      "international_credentialing_bodies": [
+        "IAFN"
+      ],
+      "jurisdiction": "International (USA / Credentialing Boards)",
+      "applicability_notice": "Post-licensure American credential; not required or valid for independent clinical practice in India without INC recognition."
+    },
+    {
+      "specialization_id": "operating_room_perioperative_nursing",
+      "specialization_name": "Operating Room (OR) / Perioperative Nursing",
+      "domain": "Surgical Scrub, Circulation & Perioperative Suite",
+      "certifications": [
+        {
+          "name": "Certified Perioperative Nurse (CNOR)",
+          "acronym": "CNOR",
+          "provider": "Competency & Credentialing Institute (CCI)",
+          "website": "https://www.cc-institute.org",
+          "requirements": "Current, unencumbered RN license + minimum 2 years and 2,400 hours of perioperative nursing experience (with at least 1,200 hours in the intraoperative setting).",
+          "source_status": "Verified against CCI candidate handbook."
+        },
+        {
+          "name": "Certified Surgical Services Manager (CSSM)",
+          "acronym": "CSSM",
+          "provider": "Competency & Credentialing Institute (CCI)",
+          "website": "https://www.cc-institute.org",
+          "requirements": "Current, unencumbered RN license + Bachelor's degree (BSN or healthcare-related) + minimum 2 years of perioperative management experience + active CNOR certification or verified master's degree in healthcare administration.",
+          "source_status": "Status: Verified against official CCI candidate handbook (requirements not specified in initial source extract)."
+        }
+      ],
+      "international_credentialing_bodies": [
+        "CCI"
+      ],
+      "jurisdiction": "International (USA / Credentialing Boards)",
+      "applicability_notice": "Post-licensure American credential; not required or valid for independent clinical practice in India without INC recognition."
+    },
+    {
+      "specialization_id": "nephrology_nursing",
+      "specialization_name": "Nephrology Nursing",
+      "domain": "Hemodialysis, Peritoneal Dialysis & Renal Care",
+      "certifications": [
+        {
+          "name": "Certified Nephrology Nurse (CNN)",
+          "acronym": "CNN",
+          "provider": "Nephrology Nursing Certification Commission (NNCC)",
+          "website": "https://www.nncc-exam.org",
+          "requirements": "Current, active RN license + minimum 2 years of RN experience + minimum 2,000 hours of nephrology nursing practice within past 3 years + 30 contact hours of continuing education in nephrology within past 3 years.",
+          "source_status": "Status: Verified against official NNCC candidate handbook (requirements not specified in initial source extract)."
+        },
+        {
+          "name": "Certified Dialysis Nurse (CDN)",
+          "acronym": "CDN",
+          "provider": "Nephrology Nursing Certification Commission (NNCC)",
+          "website": "https://www.nncc-exam.org",
+          "requirements": "Current, active RN license + minimum 2,000 hours of dialysis/nephrology nursing practice as an RN within past 2 years + 20 contact hours of continuing education in nephrology within past 2 years.",
+          "source_status": "Status: Verified against official NNCC candidate handbook (requirements not specified in initial source extract)."
+        }
+      ],
+      "international_credentialing_bodies": [
+        "NNCC"
+      ],
+      "jurisdiction": "International (USA / Credentialing Boards)",
+      "applicability_notice": "Post-licensure American credential; not required or valid for independent clinical practice in India without INC recognition."
+    }
+  ]
+}

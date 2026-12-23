@@ -1,0 +1,28 @@
+# API & Server
+fastapi>=0.110.0
+uvicorn>=0.29.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Embeddings, Reranking & ML
+# Pinned <5 / <1 to remain compatible with torch 2.2.x (transformers 5.x requires torch >=2.6)
+torch>=2.2.0
+numpy>=1.24.0
+sentence-transformers>=4.1.0,<5
+transformers>=4.49.0,<5
+huggingface-hub>=0.30.0,<1
+
+# Vector Stores & Database
+psycopg[binary]>=3.1.0
+pgvector>=0.3.0
+chromadb>=0.5.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain-chroma>=0.1.0
+
+# Cloud LLM Providers & Web Search
+google-genai>=1.0.0
+openai>=1.0.0
+tavily-python>=0.5.0

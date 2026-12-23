@@ -1,0 +1,1453 @@
+{
+  "knowledge_base": "nursing_chatbot",
+  "schema_version": "1.0",
+  "source_document": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+  "document_title": "B.Sc. Nursing Regulation 2023–24 — Necessary Curriculum, Clinical & Examination Content",
+  "dataset_scope": "INC/India qualification dataset",
+  "source_separation_note": "The source document states that this is an INC/B.Sc. Nursing regulation source, not a Tamil Nadu 2026–27 admission prospectus. Curriculum, clinical and examination details should remain in the INC/India qualification dataset and should not be inserted into a Tamil Nadu-specific sheet unless separately confirmed by a Tamil Nadu official source.",
+  "rag_ingestion_notes": [
+    "The source content is extracted from the supplied DOCX and has not been independently updated against current regulations.",
+    "This document is not evidence of Tamil Nadu-specific admission dates, fees, college lists, seat matrices, counselling schedules, or 2026–27 rules.",
+    "Page numbers are null where a reliable page mapping was not present in the Word structure.",
+    "Use source and section/table metadata to preserve traceability."
+  ],
+  "record_count": 73,
+  "records": [
+    {
+      "id": "NUR00001",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "B.Sc. NURSING REGULATION 2023–24 Necessary Curriculum, Clinical & Examination Content",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "General Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00002",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "Source: BSC NURSING REGULATION 2023-24 SYLLABUS AND STUFFS(1).pdf",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "General Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00003",
+      "category": "1. Programme Duration and Structure",
+      "title": "1. Programme Duration and Structure",
+      "content": "1. Programme Duration and Structure",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "1. Programme Duration and Structure",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00004",
+      "category": "1. Programme Duration and Structure",
+      "title": "1. Programme Duration and Structure",
+      "content": "B.Sc. Nursing is a four-year full-time programme with eight semesters. (pp. 1, 17)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "1. Programme Duration and Structure",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00005",
+      "category": "1. Programme Duration and Structure",
+      "title": "1. Programme Duration and Structure",
+      "content": "Semesters 1–7: 20 instructional weeks per semester; 40 hours per week = 800 hours per semester. (pp. 19, 23)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "1. Programme Duration and Structure",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00006",
+      "category": "1. Programme Duration and Structure",
+      "title": "1. Programme Duration and Structure",
+      "content": "Semester 8: internship of 22 weeks; 48 hours per week = 1056 hours. (pp. 23, 238)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "1. Programme Duration and Structure",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00007",
+      "category": "1. Programme Duration and Structure",
+      "title": "1. Programme Duration and Structure",
+      "content": "Total course credits including internship and electives: 156 = 141 course credits + 12 internship credits + 3 elective credits. (p. 238)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "1. Programme Duration and Structure",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00008",
+      "category": "2. Credit and Hour Distribution",
+      "title": "2. Credit and Hour Distribution",
+      "content": "2. Credit and Hour Distribution",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "2. Credit and Hour Distribution",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00009",
+      "category": "2. Credit and Hour Distribution",
+      "title": "2. Credit and Hour Distribution",
+      "content": "The regulation also gives the distribution across the eight semesters: Theory 90 credits/1800 hours (28%), Lab/Skill Lab 15 credits/600 hours (10%), and Clinical 36 credits/3936 hours (62%), giving 141 credits and 6336 hours. The 3936 clinical hours include the 2880 course-clinical hours plus the 1056-hour internship. (p. 23)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "2. Credit and Hour Distribution",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00010",
+      "category": "3. Curriculum / Subjects",
+      "title": "3. Curriculum / Subjects",
+      "content": "3. Curriculum / Subjects",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "3. Curriculum / Subjects",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00011",
+      "category": "3. Curriculum / Subjects",
+      "title": "3. Curriculum / Subjects",
+      "content": "The regulation states that institutions/universities will not modify the curriculum, but may add units/subjects when considered necessary. (p. 18)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "3. Curriculum / Subjects",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00012",
+      "category": "4. Mandatory and Elective Modules",
+      "title": "4. Mandatory and Elective Modules",
+      "content": "4. Mandatory and Elective Modules",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "4. Mandatory and Elective Modules",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00013",
+      "category": "4. Mandatory and Elective Modules",
+      "title": "4. Mandatory and Elective Modules",
+      "content": "Mandatory modules stated include Health Assessment; Fundamentals of Prescribing; First Aid; IMNCI; ENBC; FBNBC; PLS; Palliative Care; Safe Delivery App; and SBA module. BCLS/PLS may use standard national/international modules as stated. (p. 18)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "4. Mandatory and Elective Modules",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00014",
+      "category": "4. Mandatory and Elective Modules",
+      "title": "4. Mandatory and Elective Modules",
+      "content": "Three electives are to be completed: one by the end of Semester IV, one by the end of Semester VI, and one by the end of Semester VIII. Each elective module is 1 credit = 20 hours. (pp. 18–19)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "4. Mandatory and Elective Modules",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00015",
+      "category": "5. Clinical / Practical Requirements",
+      "title": "5. Clinical / Practical Requirements",
+      "content": "5. Clinical / Practical Requirements",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "5. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00016",
+      "category": "5. Clinical / Practical Requirements",
+      "title": "5. Clinical / Practical Requirements",
+      "content": "For the first seven semesters, the regulation lists 600 hours of lab/skill-lab/simulation-lab and 2880 clinical hours. Practicum excluding internship totals 3480 hours. (p. 23)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "5. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00017",
+      "category": "5. Clinical / Practical Requirements",
+      "title": "5. Clinical / Practical Requirements",
+      "content": "A specified clinical practicum is 2 credits / 160 hours, 10 weeks × 16 hours per week. (course-specific clinical practicum section)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "5. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00018",
+      "category": "5. Clinical / Practical Requirements",
+      "title": "5. Clinical / Practical Requirements",
+      "content": "Another specified clinical practicum is 6 credits / 480 hours, 20 weeks × 24 hours per week. (course-specific clinical practicum section)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "5. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00019",
+      "category": "5. Clinical / Practical Requirements",
+      "title": "5. Clinical / Practical Requirements",
+      "content": "Community clinical practicum is 2 credits / 160 hours, with 4 weeks × 40 hours per week and rural/urban postings. (course-specific clinical practicum section)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "5. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00020",
+      "category": "5. Clinical / Practical Requirements",
+      "title": "5. Clinical / Practical Requirements",
+      "content": "Semester VIII internship is 12 credits / 1056 hours over 22 weeks. Internship postings listed are Community Health Nursing – 4 weeks; Adult Health Nursing – 6 weeks; Child Health Nursing – 4 weeks; Mental Health Nursing – 4 weeks; Midwifery – 4 weeks. (p. 238)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "5. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00021",
+      "category": "5. Clinical / Practical Requirements",
+      "title": "5. Clinical / Practical Requirements",
+      "content": "Besides stipulated lab and clinical hours, up to 13% (400–450 hours) of clinical hours may be used for simulation/skill-lab learning, subject to the regulation's limit of not exceeding 30% of total hours. (p. 23)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "5. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00022",
+      "category": "6. Examination Scheme",
+      "title": "6. Examination Scheme",
+      "content": "6. Examination Scheme",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "6. Examination Scheme",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00023",
+      "category": "6. Examination Scheme",
+      "title": "6. Examination Scheme",
+      "content": "The regulation uses Internal Assessment, End Semester College Examination and End Semester University Examination. The detailed scheme is course-specific. (p. 23 onwards)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "6. Examination Scheme",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00024",
+      "category": "7. Examination Regulations, Attendance and Passing",
+      "title": "7. Examination Regulations, Attendance and Passing",
+      "content": "7. Examination Regulations, Attendance and Passing",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "7. Examination Regulations, Attendance and Passing",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00025",
+      "category": "7. Examination Regulations, Attendance and Passing",
+      "title": "7. Examination Regulations, Attendance and Passing",
+      "content": "Minimum 80% attendance, irrespective of the kind of absence, in theory and practical in each course/subject is required to appear for examination. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "7. Examination Regulations, Attendance and Passing",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00026",
+      "category": "7. Examination Regulations, Attendance and Passing",
+      "title": "7. Examination Regulations, Attendance and Passing",
+      "content": "100% attendance in each practical area is required before award of degree. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "7. Examination Regulations, Attendance and Passing",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00027",
+      "category": "7. Examination Regulations, Attendance and Passing",
+      "title": "7. Examination Regulations, Attendance and Passing",
+      "content": "Minimum pass marks are 50% in each theory and practical paper separately, except English. (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "7. Examination Regulations, Attendance and Passing",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00028",
+      "category": "7. Examination Regulations, Attendance and Passing",
+      "title": "7. Examination Regulations, Attendance and Passing",
+      "content": "English and elective modules require minimum 40% (P grade / 4 grade point). (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "7. Examination Regulations, Attendance and Passing",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00029",
+      "category": "7. Examination Regulations, Attendance and Passing",
+      "title": "7. Examination Regulations, Attendance and Passing",
+      "content": "Mandatory modules placed within courses must be passed; pass mark for each mandatory module is 50% (C Grade). (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "7. Examination Regulations, Attendance and Passing",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00030",
+      "category": "7. Examination Regulations, Attendance and Passing",
+      "title": "7. Examination Regulations, Attendance and Passing",
+      "content": "Communicative English, Health/Nursing Informatics & Technology, Professionalism/Professional Values & Ethics including Bioethics, and Introduction to Forensic Nursing & Indian Laws are conducted as College examinations with a minimum pass of 50% (C Grade). (p. 242)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "7. Examination Regulations, Attendance and Passing",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00031",
+      "category": "7. Examination Regulations, Attendance and Passing",
+      "title": "7. Examination Regulations, Attendance and Passing",
+      "content": "Maximum candidates for a practical examination should not exceed 20 per day. Practical examinations must be held in the respective clinical areas. One internal and one external examiner jointly conduct the practical examination for each student. (p. 243)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "7. Examination Regulations, Attendance and Passing",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00032",
+      "category": "8. Internal Assessment",
+      "title": "8. Internal Assessment",
+      "content": "8. Internal Assessment",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "8. Internal Assessment",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00033",
+      "category": "8. Internal Assessment",
+      "title": "8. Internal Assessment",
+      "content": "For theory, the regulation specifies continuous assessment and sessional examinations; the standard pattern shown is continuous assessment 10 marks + sessional examination 15 marks = 25 internal marks. (Appendix 1/2)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "8. Internal Assessment",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00034",
+      "category": "8. Internal Assessment",
+      "title": "8. Internal Assessment",
+      "content": "For practical courses, the regulation includes attendance, clinical assignments, continuous evaluation of clinical performance, OSCE/end-of-posting assessment and completion of procedures/clinical requirements within the internal-assessment framework. (Appendix 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "8. Internal Assessment",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00035",
+      "category": "8. Internal Assessment",
+      "title": "8. Internal Assessment",
+      "content": "For Semester VIII competency assessment, clinical performance evaluation is 10 × 5 specialties = 50 marks and OSCE is 10 × 5 specialties = 50 marks, total internal assessment 100 marks. (Appendix 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "8. Internal Assessment",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00036",
+      "category": "9. University Theory Question Pattern",
+      "title": "9. University Theory Question Pattern",
+      "content": "9. University Theory Question Pattern",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "9. University Theory Question Pattern",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00037",
+      "category": "9. University Theory Question Pattern",
+      "title": "9. University Theory Question Pattern",
+      "content": "For a 75-mark university theory paper, the regulation gives Section A = 37 marks and Section B = 38 marks for the specified combined subjects. (Appendix 3)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "9. University Theory Question Pattern",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00038",
+      "category": "9. University Theory Question Pattern",
+      "title": "9. University Theory Question Pattern",
+      "content": "Section A: MCQ 6×1 = 6; Essay 1×10 = 10; Short 3×5 = 15; Very Short 3×2 = 6. (Appendix 3)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "9. University Theory Question Pattern",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00039",
+      "category": "9. University Theory Question Pattern",
+      "title": "9. University Theory Question Pattern",
+      "content": "Section B: MCQ 7×1 = 7; Essay 1×10 = 10; Short 3×5 = 15; Very Short 3×2 = 6. (Appendix 3)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "9. University Theory Question Pattern",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00040",
+      "category": "10. Grading",
+      "title": "10. Grading",
+      "content": "10. Grading",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "10. Grading",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00041",
+      "category": "10. Grading",
+      "title": "10. Grading",
+      "content": "For Nursing Courses and all other courses, pass is at C Grade (5 grade point), 50% and above. For English and electives, pass is at P Grade (4 grade point), 40% and above. CGPA is calculated using SGPA of all semesters to two decimal points. (pp. 243–244)",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "10. Grading",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00042",
+      "category": "11. Source-Separation Note",
+      "title": "11. Source-Separation Note",
+      "content": "11. Source-Separation Note",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "11. Source-Separation Note",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00043",
+      "category": "11. Source-Separation Note",
+      "title": "11. Source-Separation Note",
+      "content": "This document has been rechecked against the attached BSC NURSING REGULATION 2023-24 SYLLABUS AND STUFFS(1).pdf. It is an INC/B.Sc Nursing regulation source, not a Tamil Nadu 2026–27 admission prospectus. Therefore, these curriculum, clinical and examination details should be maintained in the INC/India qualification dataset. They should not be inserted into the Tamil Nadu-specific sheet unless a Tamil Nadu official source separately confirms the relevant information.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "11. Source-Separation Note",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00044",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 1",
+      "content": "Component: Theory | Credits: 90 | Hours: 1800",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Component": "Theory",
+        "Credits": "90",
+        "Hours": "1800"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00045",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 2",
+      "content": "Component: Lab / Skill Lab | Credits: 15 | Hours: 600",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Component": "Lab / Skill Lab",
+        "Credits": "15",
+        "Hours": "600"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00046",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 3",
+      "content": "Component: Clinical – course credits | Credits: 36 | Hours: 2880",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Component": "Clinical – course credits",
+        "Credits": "36",
+        "Hours": "2880"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00047",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 4",
+      "content": "Component: Course credits total | Credits: 141 | Hours: 5280",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Component": "Course credits total",
+        "Credits": "141",
+        "Hours": "5280"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00048",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 5",
+      "content": "Component: Internship | Credits: 12 | Hours: 1056",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Component": "Internship",
+        "Credits": "12",
+        "Hours": "1056"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00049",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 6",
+      "content": "Component: Electives | Credits: 3 | Hours: 60",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Component": "Electives",
+        "Credits": "3",
+        "Hours": "60"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00050",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 7",
+      "content": "Component: Total including internship and electives | Credits: 156 | Hours: 6396",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Component": "Total including internship and electives",
+        "Credits": "156",
+        "Hours": "6396"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00051",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 1",
+      "content": "Semester: I | Subjects / Components stated in the regulation: Communicative English; Applied Anatomy; Applied Physiology; Applied Sociology; Applied Psychology; Nursing Foundation I including First Aid module.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Semester": "I",
+        "Subjects / Components stated in the regulation": "Communicative English; Applied Anatomy; Applied Physiology; Applied Sociology; Applied Psychology; Nursing Foundation I including First Aid module."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00052",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 2",
+      "content": "Semester: II | Subjects / Components stated in the regulation: Applied Biochemistry; Applied Nutrition and Dietetics; Nursing Foundations II; Health/Nursing Informatics & Technology.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Semester": "II",
+        "Subjects / Components stated in the regulation": "Applied Biochemistry; Applied Nutrition and Dietetics; Nursing Foundations II; Health/Nursing Informatics & Technology."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00053",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 3",
+      "content": "Semester: III | Subjects / Components stated in the regulation: Applied Microbiology and Infection Control including Safety; Pharmacology I; Pathology I; Adult Health Nursing I with integrated pathophysiology; BCLS module.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Semester": "III",
+        "Subjects / Components stated in the regulation": "Applied Microbiology and Infection Control including Safety; Pharmacology I; Pathology I; Adult Health Nursing I with integrated pathophysiology; BCLS module."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00054",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 4",
+      "content": "Semester: IV | Subjects / Components stated in the regulation: Pharmacology II; Pathology II & Genetics; Adult Health Nursing II with integrated pathophysiology including Geriatric Nursing; Professionalism, Professional Values & Ethics including Bioethics.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Semester": "IV",
+        "Subjects / Components stated in the regulation": "Pharmacology II; Pathology II & Genetics; Adult Health Nursing II with integrated pathophysiology including Geriatric Nursing; Professionalism, Professional Values & Ethics including Bioethics."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00055",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 5",
+      "content": "Semester: V | Subjects / Components stated in the regulation: Child Health Nursing I; Mental Health Nursing I; Community Health Nursing I including Environmental Science & Epidemiology; Educational Technology/Nursing Education; Introduction to Forensic Nursing and Indian Laws.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Semester": "V",
+        "Subjects / Components stated in the regulation": "Child Health Nursing I; Mental Health Nursing I; Community Health Nursing I including Environmental Science & Epidemiology; Educational Technology/Nursing Education; Introduction to Forensic Nursing and Indian Laws."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00056",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 6",
+      "content": "Semester: VI | Subjects / Components stated in the regulation: Child Health Nursing II; Mental Health Nursing II; Nursing Management & Leadership; Midwifery/Obstetrics & Gynecology Nursing I.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Semester": "VI",
+        "Subjects / Components stated in the regulation": "Child Health Nursing II; Mental Health Nursing II; Nursing Management & Leadership; Midwifery/Obstetrics & Gynecology Nursing I."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00057",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 7",
+      "content": "Semester: VII | Subjects / Components stated in the regulation: Community Health Nursing II; Nursing Research & Statistics; Midwifery/Obstetrics and Gynecology Nursing II.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Semester": "VII",
+        "Subjects / Components stated in the regulation": "Community Health Nursing II; Nursing Research & Statistics; Midwifery/Obstetrics and Gynecology Nursing II."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00058",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 8",
+      "content": "Semester: VIII | Subjects / Components stated in the regulation: Internship – Intensive Practicum/Residency Posting.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Semester": "VIII",
+        "Subjects / Components stated in the regulation": "Internship – Intensive Practicum/Residency Posting."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00059",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 1",
+      "content": "Semester: I | Examples directly stated in the regulation: Communicative English: 25 internal + 25 college exam = 50. Applied Anatomy & Applied Physiology: 25 internal + 75 university exam, 3 hours = 100. Applied Sociology & Applied Psychology: 25 + 75, 3 hours = 100. Nursing Foundations I internal marks are carried into Semester II as specified.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Semester": "I",
+        "Examples directly stated in the regulation": "Communicative English: 25 internal + 25 college exam = 50. Applied Anatomy & Applied Physiology: 25 internal + 75 university exam, 3 hours = 100. Applied Sociology & Applied Psychology: 25 + 75, 3 hours = 100. Nursing Foundations I internal marks are carried into Semester II as specified."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00060",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 2",
+      "content": "Semester: II | Examples directly stated in the regulation: Applied Biochemistry and Applied Nutrition & Dietetics: 25 + 75, 3 hours = 100. Nursing Foundations I & II: 25 internal (average of Sem I and II) + 75 university = 100. Nursing Foundations practical: 50 internal + 50 = 100.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Semester": "II",
+        "Examples directly stated in the regulation": "Applied Biochemistry and Applied Nutrition & Dietetics: 25 + 75, 3 hours = 100. Nursing Foundations I & II: 25 internal (average of Sem I and II) + 75 university = 100. Nursing Foundations practical: 50 internal + 50 = 100."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00061",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 3",
+      "content": "Semester: III | Examples directly stated in the regulation: Applied Microbiology and Infection Control: 25 + 75, 3 hours = 100. Adult Health Nursing I practical: 50 + 50 = 100.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Semester": "III",
+        "Examples directly stated in the regulation": "Applied Microbiology and Infection Control: 25 + 75, 3 hours = 100. Adult Health Nursing I practical: 50 + 50 = 100."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00062",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 4",
+      "content": "Semester: V | Examples directly stated in the regulation: Community Health Nursing I: 25 + 75, 3 hours = 100. Educational Technology/Nursing Education: 25 + 75, 3 hours = 100. Introduction to Forensic Nursing and Indian Laws: 25 + 25, 2 hours = 50. Community Health Nursing I practical: 50 + 50 = 100.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Semester": "V",
+        "Examples directly stated in the regulation": "Community Health Nursing I: 25 + 75, 3 hours = 100. Educational Technology/Nursing Education: 25 + 75, 3 hours = 100. Introduction to Forensic Nursing and Indian Laws: 25 + 25, 2 hours = 50. Community Health Nursing I practical: 50 + 50 = 100."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00063",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 5",
+      "content": "Semester: VI | Examples directly stated in the regulation: Child Health Nursing I & II and Mental Health Nursing I & II use the stated semester-averaging arrangement. Nursing Management & Leadership: 25 + 75, 3 hours = 100. Practical courses listed as 50 + 50 = 100.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Semester": "VI",
+        "Examples directly stated in the regulation": "Child Health Nursing I & II and Mental Health Nursing I & II use the stated semester-averaging arrangement. Nursing Management & Leadership: 25 + 75, 3 hours = 100. Practical courses listed as 50 + 50 = 100."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00064",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 6",
+      "content": "Semester: VII | Examples directly stated in the regulation: Community Health Nursing II: 25 + 75, 3 hours = 100. Nursing Research & Statistics: 25 + 75, 3 hours = 100. OBG Nursing I & II use the stated semester-averaging arrangement; practicals: 50 + 50 = 100.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Semester": "VII",
+        "Examples directly stated in the regulation": "Community Health Nursing II: 25 + 75, 3 hours = 100. Nursing Research & Statistics: 25 + 75, 3 hours = 100. OBG Nursing I & II use the stated semester-averaging arrangement; practicals: 50 + 50 = 100."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00065",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 7",
+      "content": "Semester: VIII | Examples directly stated in the regulation: Competency Assessment: 100 internal + 100 external/end-semester component = 200.",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Semester": "VIII",
+        "Examples directly stated in the regulation": "Competency Assessment: 100 internal + 100 external/end-semester component = 200."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00066",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 1",
+      "content": "Letter Grade: O – Outstanding | Grade Point: 10 | Percentage: 100%",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Letter Grade": "O – Outstanding",
+        "Grade Point": "10",
+        "Percentage": "100%"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00067",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 2",
+      "content": "Letter Grade: A+ – Excellent | Grade Point: 9 | Percentage: 90–99.99%",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Letter Grade": "A+ – Excellent",
+        "Grade Point": "9",
+        "Percentage": "90–99.99%"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00068",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 3",
+      "content": "Letter Grade: A – Very Good | Grade Point: 8 | Percentage: 80–89.99%",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Letter Grade": "A – Very Good",
+        "Grade Point": "8",
+        "Percentage": "80–89.99%"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00069",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 4",
+      "content": "Letter Grade: B+ – Good | Grade Point: 7 | Percentage: 70–79.99%",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Letter Grade": "B+ – Good",
+        "Grade Point": "7",
+        "Percentage": "70–79.99%"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00070",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 5",
+      "content": "Letter Grade: B – Above Average | Grade Point: 6 | Percentage: 60–69.99%",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Letter Grade": "B – Above Average",
+        "Grade Point": "6",
+        "Percentage": "60–69.99%"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00071",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 6",
+      "content": "Letter Grade: C – Average | Grade Point: 5 | Percentage: 50–59.99%",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Letter Grade": "C – Average",
+        "Grade Point": "5",
+        "Percentage": "50–59.99%"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00072",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 7",
+      "content": "Letter Grade: P – Pass | Grade Point: 4 | Percentage: 40–49.99%",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Letter Grade": "P – Pass",
+        "Grade Point": "4",
+        "Percentage": "40–49.99%"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    },
+    {
+      "id": "NUR00073",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 8",
+      "content": "Letter Grade: F – Fail | Grade Point: 0 | Percentage: Fail",
+      "keywords": [],
+      "source": {
+        "file_name": "BSc_Nursing_Regulation_2023_24_Necessary_Content_RECHECKED.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Letter Grade": "F – Fail",
+        "Grade Point": "0",
+        "Percentage": "Fail"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2412 @@
+{
+  "knowledge_base": "Tamil Nadu Post Basic B.Sc. Nursing 2026-2027 RAG Knowledge Base",
+  "schema_version": "1.0",
+  "source_document": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+  "document_title": "Post Basic B.Sc. (Nursing) — Tamil Nadu | PDF-Only Extraction | 2026-2027 Session",
+  "dataset_scope": {
+    "programme": "Post Basic B.Sc. (Nursing)",
+    "state": "Tamil Nadu",
+    "academic_year": "2026-2027",
+    "admission_scope": "Government Colleges and Government Quota Seats in Self-Financing Private Institutions",
+    "source_note": "Extracted only from the uploaded PDF-derived DOCX. Do not infer unlisted private colleges, exact counselling dates, curriculum, or post-course registration procedure."
+  },
+  "source_integrity_note": "No external information was added. Information not stated in the source is not invented. Page numbers are null where record-level mapping is not reliably available from the DOCX structure.",
+  "rag_ingestion_notes": [
+    "Keep this Tamil Nadu 2026-2027 admission dataset distinct from older Post Basic B.Sc. Nursing regulations and other nursing programmes.",
+    "Use source metadata to preserve traceability.",
+    "The prospectus lists government institutions and some seat figures but does not provide a college-by-college list of self-financing private institutions under government quota.",
+    "Do not treat missing fields as negative answers; they mean the source document does not specify them.",
+    "record_count is the number of extracted records, not the number of unique facts."
+  ],
+  "record_count": 100,
+  "records": [
+    {
+      "id": "TNPB00001",
+      "category": "document_content",
+      "title": "POST BASIC B.Sc. (NURSING) — TAMIL NADU",
+      "content": "POST BASIC B.Sc. (NURSING) — TAMIL NADU",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Document overview",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00002",
+      "category": "document_content",
+      "title": "Source details: Post Basic B.Sc. (Nursing) Course, Tamil Nadu, academic year 2026-2027. Source link",
+      "content": "Source details: Post Basic B.Sc. (Nursing) Course, Tamil Nadu, academic year 2026-2027. Source link stated in the PDF: www.tnmedicalselection.org (p. 1; p. 2).",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Document overview",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00003",
+      "category": "document_content",
+      "title": "Source document: Government of Tamil Nadu Prospectus for Admission to Post Basic B.Sc. (Nursing) Cou",
+      "content": "Source document: Government of Tamil Nadu Prospectus for Admission to Post Basic B.Sc. (Nursing) Course for Government Colleges and Government Quota Seats in Self-Financing Private Institutions, 2026-2027 Session. (p. 1)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Document overview",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00004",
+      "category": "document_content",
+      "title": "Important source note: This document uses only the uploaded PDF. No outside information has been add",
+      "content": "Important source note: This document uses only the uploaded PDF. No outside information has been added. Where the PDF does not specify a requested field, it is marked “Not specified in this document”.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Document overview",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00005",
+      "category": "section_heading",
+      "title": "1. Student Qualification Details",
+      "content": "1. Student Qualification Details",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00006",
+      "category": "section_heading",
+      "title": "2. Programme Details",
+      "content": "2. Programme Details",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00007",
+      "category": "section_heading",
+      "title": "3. Eligibility",
+      "content": "3. Eligibility",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "3. Eligibility",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00008",
+      "category": "section_heading",
+      "title": "4. Admission Details",
+      "content": "4. Admission Details",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00009",
+      "category": "section_heading",
+      "title": "5. Institutions",
+      "content": "5. Institutions",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00010",
+      "category": "document_content",
+      "title": "The PDF lists Government Medical Colleges under Category of Seats. It does not provide a separate di",
+      "content": "The PDF lists Government Medical Colleges under Category of Seats. It does not provide a separate district or university column for these institutions; therefore those fields are marked as not specified where applicable. (p. 10)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00011",
+      "category": "document_content",
+      "title": "Government Medical Colleges table total shown in the PDF: Category-I Service 70, Category-II Open 20",
+      "content": "Government Medical Colleges table total shown in the PDF: Category-I Service 70, Category-II Open 20, Total 90. (p. 10)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00012",
+      "category": "document_content",
+      "title": "The PDF also states, under G.O. (Ms.) No.506, Health and Family Welfare (PME-2) Department, dated 31",
+      "content": "The PDF also states, under G.O. (Ms.) No.506, Health and Family Welfare (PME-2) Department, dated 31.10.2025, Service candidates – 75%, Non-Service candidates – 25%, and no salary will be given for the newly sanctioned Service candidate seats at the Tamil Nadu Government Institute of Advanced Nursing Science and Research, Chennai. (p. 10)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00013",
+      "category": "document_content",
+      "title": "Government Quota Seats in Self-Financing Private Institutions are mentioned, but no college-by-colle",
+      "content": "Government Quota Seats in Self-Financing Private Institutions are mentioned, but no college-by-college list is provided in the PDF. Therefore, no additional private institution rows are added. (p. 10)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00014",
+      "category": "section_heading",
+      "title": "6. Registration",
+      "content": "6. Registration",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "6. Registration",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00015",
+      "category": "section_heading",
+      "title": "Missing Information",
+      "content": "Missing Information",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00016",
+      "category": "document_content",
+      "title": "Individual HSC subject requirements — not specified. (PDF review)",
+      "content": "Individual HSC subject requirements — not specified. (PDF review)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00017",
+      "category": "document_content",
+      "title": "Minimum percentage/marks requirement — not specified beyond the stated pass requirements. (PDF revie",
+      "content": "Minimum percentage/marks requirement — not specified beyond the stated pass requirements. (PDF review)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00018",
+      "category": "document_content",
+      "title": "Detailed curriculum — not specified. (PDF review)",
+      "content": "Detailed curriculum — not specified. (PDF review)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00019",
+      "category": "document_content",
+      "title": "Detailed clinical training requirements — not specified. (PDF review)",
+      "content": "Detailed clinical training requirements — not specified. (PDF review)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00020",
+      "category": "document_content",
+      "title": "Exact qualification/certificate awarded after completion — not specified. (PDF review)",
+      "content": "Exact qualification/certificate awarded after completion — not specified. (PDF review)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00021",
+      "category": "document_content",
+      "title": "Higher-study pathways — not specified. (PDF review)",
+      "content": "Higher-study pathways — not specified. (PDF review)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00022",
+      "category": "document_content",
+      "title": "Entrance examination and exam date — not specified. (PDF review)",
+      "content": "Entrance examination and exam date — not specified. (PDF review)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00023",
+      "category": "document_content",
+      "title": "Exact counselling dates — not specified; the PDF says the schedule will be released on the website.",
+      "content": "Exact counselling dates — not specified; the PDF says the schedule will be released on the website. (PDF review)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00024",
+      "category": "document_content",
+      "title": "College-by-college list of self-financing private institutions under Government Quota — not provided",
+      "content": "College-by-college list of self-financing private institutions under Government Quota — not provided. (PDF review)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00025",
+      "category": "document_content",
+      "title": "Institution-wise university/affiliation and district fields for the listed Government Medical Colleg",
+      "content": "Institution-wise university/affiliation and district fields for the listed Government Medical Colleges — not separately specified. (PDF review)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00026",
+      "category": "document_content",
+      "title": "Post-course registration procedure — not specified. (PDF review)",
+      "content": "Post-course registration procedure — not specified. (PDF review)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00027",
+      "category": "section_heading",
+      "title": "Document Use",
+      "content": "Document Use",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Document Use",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00028",
+      "category": "document_content",
+      "title": "Good for: eligibility, admission process, merit calculation, counselling rules, reservation, special",
+      "content": "Good for: eligibility, admission process, merit calculation, counselling rules, reservation, special-category rules, course duration, fees, required documents, service-candidate rules, and registration requirements stated in the prospectus.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Document Use",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00029",
+      "category": "document_content",
+      "title": "Keep in Excel instead: long college lists with seats/districts, rank lists, allotments, and vacancy",
+      "content": "Keep in Excel instead: long college lists with seats/districts, rank lists, allotments, and vacancy positions. This PDF contains only the institution/seat information reproduced in Section 5; no external college list has been added.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Document Use",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00030",
+      "category": "document_content",
+      "title": "This document is a PDF-only extraction and is not a substitute for the original prospectus or later",
+      "content": "This document is a PDF-only extraction and is not a substitute for the original prospectus or later official notices. The prospectus itself states that changes/modifications and relevant information will be made available on www.tnmedicalselection.org. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Document Use",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    },
+    {
+      "id": "TNPB00031",
+      "category": "structured_table",
+      "title": "Table 1 — row 2",
+      "content": "Field: Qualification name | Details: Post Basic B.Sc. (Nursing) Course. The prospectus states that it is for Diploma in Nursing course completed candidates only. (p. 1)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Qualification name",
+        "Details": "Post Basic B.Sc. (Nursing) Course. The prospectus states that it is for Diploma in Nursing course completed candidates only. (p. 1)"
+      }
+    },
+    {
+      "id": "TNPB00032",
+      "category": "structured_table",
+      "title": "Table 1 — row 3",
+      "content": "Field: Board/University | Details: Government quota seats in self-financing private institutions are stated to be affiliated to The Tamil Nadu Dr. M.G.R. Medical University. (p. 2) For candidates from other Universities/States, an Eligibility Certificate from The Tamil Nadu Dr. M.G.R. Medical University, Chennai–600 032 is required. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Board/University",
+        "Details": "Government quota seats in self-financing private institutions are stated to be affiliated to The Tamil Nadu Dr. M.G.R. Medical University. (p. 2) For candidates from other Universities/States, an Eligibility Certificate from The Tamil Nadu Dr. M.G.R. Medical University, Chennai–600 032 is required. (p. 6)"
+      }
+    },
+    {
+      "id": "TNPB00033",
+      "category": "structured_table",
+      "title": "Table 1 — row 4",
+      "content": "Field: Required subjects | Details: The PDF does not specify individual HSC subjects. It states that candidates should have passed the Diploma in Nursing Examination with a pass in the Higher Secondary course or Equivalent Examination recognized by the University. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Required subjects",
+        "Details": "The PDF does not specify individual HSC subjects. It states that candidates should have passed the Diploma in Nursing Examination with a pass in the Higher Secondary course or Equivalent Examination recognized by the University. (p. 4)"
+      }
+    },
+    {
+      "id": "TNPB00034",
+      "category": "structured_table",
+      "title": "Table 1 — row 5",
+      "content": "Field: Minimum marks | Details: Not specified in this document. The PDF requires a pass in the Diploma in Nursing Examination and a pass in the Higher Secondary course or equivalent examination. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Minimum marks",
+        "Details": "Not specified in this document. The PDF requires a pass in the Diploma in Nursing Examination and a pass in the Higher Secondary course or equivalent examination. (p. 4)"
+      }
+    },
+    {
+      "id": "TNPB00035",
+      "category": "structured_table",
+      "title": "Table 1 — row 6",
+      "content": "Field: Age requirement | Details: Non-Service Candidates: There is no age limit for Nursing Courses. Service Candidates: should not have completed 50 years as on 31st December 2026. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Age requirement",
+        "Details": "Non-Service Candidates: There is no age limit for Nursing Courses. Service Candidates: should not have completed 50 years as on 31st December 2026. (p. 4)"
+      }
+    },
+    {
+      "id": "TNPB00036",
+      "category": "structured_table",
+      "title": "Table 1 — row 7",
+      "content": "Field: State / Nativity | Details: Candidates belonging to other States cannot claim nativity of Tamil Nadu. Candidates who are native of Tamil Nadu alone will be considered for communal reservation. Other State candidates who are not native of Tamil Nadu but studied 8th standard to 12th standard and Diploma in Nursing in Tamil Nadu for 3 or 3½ years will be treated as OC (Open Competition). (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "State / Nativity",
+        "Details": "Candidates belonging to other States cannot claim nativity of Tamil Nadu. Candidates who are native of Tamil Nadu alone will be considered for communal reservation. Other State candidates who are not native of Tamil Nadu but studied 8th standard to 12th standard and Diploma in Nursing in Tamil Nadu for 3 or 3½ years will be treated as OC (Open Competition). (p. 4)"
+      }
+    },
+    {
+      "id": "TNPB00037",
+      "category": "structured_table",
+      "title": "Table 1 — row 8",
+      "content": "Field: Category requirements | Details: Communal reservation is for candidates who are native of Tamil Nadu. BC, BCM, MBC/DNC, SC, SCA and ST community certificates must be issued by the competent authority as specified; ST candidates must upload the permanent community card from the respective Revenue Divisional Officer. Community certificates from other states are not considered and such candidates are treated as Open Competition. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Category requirements",
+        "Details": "Communal reservation is for candidates who are native of Tamil Nadu. BC, BCM, MBC/DNC, SC, SCA and ST community certificates must be issued by the competent authority as specified; ST candidates must upload the permanent community card from the respective Revenue Divisional Officer. Community certificates from other states are not considered and such candidates are treated as Open Competition. (p. 6)"
+      }
+    },
+    {
+      "id": "TNPB00038",
+      "category": "structured_table",
+      "title": "Table 2 — row 2",
+      "content": "Field: Programme name | Details: Post Basic B.Sc. (Nursing) Course. (p. 1)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Programme name",
+        "Details": "Post Basic B.Sc. (Nursing) Course. (p. 1)"
+      }
+    },
+    {
+      "id": "TNPB00039",
+      "category": "structured_table",
+      "title": "Table 2 — row 3",
+      "content": "Field: Level | Details: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Level",
+        "Details": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPB00040",
+      "category": "structured_table",
+      "title": "Table 2 — row 4",
+      "content": "Field: Duration | Details: Two years. (p. 11)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Duration",
+        "Details": "Two years. (p. 11)"
+      }
+    },
+    {
+      "id": "TNPB00041",
+      "category": "structured_table",
+      "title": "Table 2 — row 5",
+      "content": "Field: Eligibility | Details: Citizen of India; Diploma in Nursing Examination pass with Higher Secondary course or equivalent examination recognized by the University; registered as Nurse & Midwife in the Tamil Nadu Nurses and Midwives Council or any other State Nursing Council; General Nursing and Midwifery certificate and registration as Register Nurse and Registered Midwife (RNRM) or equivalent with a State Nurses Registration Council. (p. 4; p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Eligibility",
+        "Details": "Citizen of India; Diploma in Nursing Examination pass with Higher Secondary course or equivalent examination recognized by the University; registered as Nurse & Midwife in the Tamil Nadu Nurses and Midwives Council or any other State Nursing Council; General Nursing and Midwifery certificate and registration as Register Nurse and Registered Midwife (RNRM) or equivalent with a State Nurses Registration Council. (p. 4; p. 5)"
+      }
+    },
+    {
+      "id": "TNPB00042",
+      "category": "structured_table",
+      "title": "Table 2 — row 6",
+      "content": "Field: Admission method | Details: Selection and admission are made on merit through online counselling, following the Government of Tamil Nadu rule of reservation / roster method and availability of seats. (p. 7–8)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Admission method",
+        "Details": "Selection and admission are made on merit through online counselling, following the Government of Tamil Nadu rule of reservation / roster method and availability of seats. (p. 7–8)"
+      }
+    },
+    {
+      "id": "TNPB00043",
+      "category": "structured_table",
+      "title": "Table 2 — row 7",
+      "content": "Field: Curriculum | Details: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Curriculum",
+        "Details": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPB00044",
+      "category": "structured_table",
+      "title": "Table 2 — row 8",
+      "content": "Field: Clinical requirements | Details: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Clinical requirements",
+        "Details": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPB00045",
+      "category": "structured_table",
+      "title": "Table 2 — row 9",
+      "content": "Field: Qualification awarded | Details: The prospectus is for admission to the Post Basic B.Sc. (Nursing) Course, but it does not specify the exact wording or form of the qualification awarded after completion. (p. 1; p. 11)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Qualification awarded",
+        "Details": "The prospectus is for admission to the Post Basic B.Sc. (Nursing) Course, but it does not specify the exact wording or form of the qualification awarded after completion. (p. 1; p. 11)"
+      }
+    },
+    {
+      "id": "TNPB00046",
+      "category": "structured_table",
+      "title": "Table 2 — row 10",
+      "content": "Field: Registration implications | Details: Candidates must be registered as Nurse & Midwife in the Tamil Nadu Nurses and Midwives Council or another State Nursing Council and must upload a Permanent Registration Certificate in General Nursing and Midwifery / Psychiatry Nursing registered with the Tamil Nadu Nursing Council. (p. 4; p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Registration implications",
+        "Details": "Candidates must be registered as Nurse & Midwife in the Tamil Nadu Nurses and Midwives Council or another State Nursing Council and must upload a Permanent Registration Certificate in General Nursing and Midwifery / Psychiatry Nursing registered with the Tamil Nadu Nursing Council. (p. 4; p. 6)"
+      }
+    },
+    {
+      "id": "TNPB00047",
+      "category": "structured_table",
+      "title": "Table 2 — row 11",
+      "content": "Field: Higher-study pathways | Details: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Higher-study pathways",
+        "Details": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPB00048",
+      "category": "structured_table",
+      "title": "Table 3 — row 2",
+      "content": "Field: Type of programme | Details: Post Basic B.Sc. (Nursing) Course. (p. 1)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Type of programme",
+        "Details": "Post Basic B.Sc. (Nursing) Course. (p. 1)"
+      }
+    },
+    {
+      "id": "TNPB00049",
+      "category": "structured_table",
+      "title": "Table 3 — row 3",
+      "content": "Field: Citizenship | Details: The candidate should be a citizen of India. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Citizenship",
+        "Details": "The candidate should be a citizen of India. (p. 4)"
+      }
+    },
+    {
+      "id": "TNPB00050",
+      "category": "structured_table",
+      "title": "Table 3 — row 4",
+      "content": "Field: Qualification | Details: Passed Diploma in Nursing Examination with a pass in Higher Secondary course or Equivalent Examination recognized by the University. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Qualification",
+        "Details": "Passed Diploma in Nursing Examination with a pass in Higher Secondary course or Equivalent Examination recognized by the University. (p. 4)"
+      }
+    },
+    {
+      "id": "TNPB00051",
+      "category": "structured_table",
+      "title": "Table 3 — row 5",
+      "content": "Field: Professional qualification / registration | Details: Certificate in General Nursing and Midwifery and registration as Register Nurse and Registered Midwife (RNRM), or equivalent, with the State Nurses Registration Council or any other State Nursing Council. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Professional qualification / registration",
+        "Details": "Certificate in General Nursing and Midwifery and registration as Register Nurse and Registered Midwife (RNRM), or equivalent, with the State Nurses Registration Council or any other State Nursing Council. (p. 5)"
+      }
+    },
+    {
+      "id": "TNPB00052",
+      "category": "structured_table",
+      "title": "Table 3 — row 6",
+      "content": "Field: Age — Non-Service | Details: There is no age limit for Nursing Courses. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Age — Non-Service",
+        "Details": "There is no age limit for Nursing Courses. (p. 4)"
+      }
+    },
+    {
+      "id": "TNPB00053",
+      "category": "structured_table",
+      "title": "Table 3 — row 7",
+      "content": "Field: Age — Service | Details: Should not have completed 50 years as on 31st December 2026. Evidence should be uploaded. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Age — Service",
+        "Details": "Should not have completed 50 years as on 31st December 2026. Evidence should be uploaded. (p. 4)"
+      }
+    },
+    {
+      "id": "TNPB00054",
+      "category": "structured_table",
+      "title": "Table 3 — row 8",
+      "content": "Field: Nativity | Details: Other State candidates cannot claim Tamil Nadu nativity. Tamil Nadu natives who studied 8th–12th standard and Diploma in Nursing for 3 or 3½ years in Tamil Nadu need not upload a Nativity Certificate. Tamil Nadu natives who studied outside Tamil Nadu must produce a Nativity Certificate from the competent Revenue Authority of Tamil Nadu. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Nativity",
+        "Details": "Other State candidates cannot claim Tamil Nadu nativity. Tamil Nadu natives who studied 8th–12th standard and Diploma in Nursing for 3 or 3½ years in Tamil Nadu need not upload a Nativity Certificate. Tamil Nadu natives who studied outside Tamil Nadu must produce a Nativity Certificate from the competent Revenue Authority of Tamil Nadu. (p. 4)"
+      }
+    },
+    {
+      "id": "TNPB00055",
+      "category": "structured_table",
+      "title": "Table 3 — row 9",
+      "content": "Field: Service candidates | Details: Diploma in Nursing qualified candidates serving in Tamil Nadu Medical Services are treated as Service candidates for selection under seats reserved exclusively for service candidates. Regular Tamil Nadu Medical Service candidates should have completed two years of continuous regular service as on 31-05-2026, subject to the conditions stated in the prospectus. Approved probationers serving in local bodies must have completed 2 years of service as on 31-05-2026. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Service candidates",
+        "Details": "Diploma in Nursing qualified candidates serving in Tamil Nadu Medical Services are treated as Service candidates for selection under seats reserved exclusively for service candidates. Regular Tamil Nadu Medical Service candidates should have completed two years of continuous regular service as on 31-05-2026, subject to the conditions stated in the prospectus. Approved probationers serving in local bodies must have completed 2 years of service as on 31-05-2026. (p. 6)"
+      }
+    },
+    {
+      "id": "TNPB00056",
+      "category": "structured_table",
+      "title": "Table 3 — row 10",
+      "content": "Field: Temporary service | Details: Candidates serving purely under the “temporary category” in Tamil Nadu Medical Service are considered non-service candidates. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Temporary service",
+        "Details": "Candidates serving purely under the “temporary category” in Tamil Nadu Medical Service are considered non-service candidates. (p. 6)"
+      }
+    },
+    {
+      "id": "TNPB00057",
+      "category": "structured_table",
+      "title": "Table 3 — row 11",
+      "content": "Field: Marks / merit | Details: Diploma in Nursing marks are reduced to a base of 90 marks. Experience marks are 10 marks, with one mark for each completed year of experience as on 31-05-2026, maximum 10 marks. Aggregate merit is out of 100 marks. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Marks / merit",
+        "Details": "Diploma in Nursing marks are reduced to a base of 90 marks. Experience marks are 10 marks, with one mark for each completed year of experience as on 31-05-2026, maximum 10 marks. Aggregate merit is out of 100 marks. (p. 7)"
+      }
+    },
+    {
+      "id": "TNPB00058",
+      "category": "structured_table",
+      "title": "Table 4 — row 2",
+      "content": "Field: Academic year | Details: 2026-2027 session. (p. 1; p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Academic year",
+        "Details": "2026-2027 session. (p. 1; p. 2)"
+      }
+    },
+    {
+      "id": "TNPB00059",
+      "category": "structured_table",
+      "title": "Table 4 — row 3",
+      "content": "Field: Programme | Details: Post Basic B.Sc. (Nursing) Course. (p. 1)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Programme",
+        "Details": "Post Basic B.Sc. (Nursing) Course. (p. 1)"
+      }
+    },
+    {
+      "id": "TNPB00060",
+      "category": "structured_table",
+      "title": "Table 4 — row 4",
+      "content": "Field: State | Details: Tamil Nadu. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "State",
+        "Details": "Tamil Nadu. (p. 2)"
+      }
+    },
+    {
+      "id": "TNPB00061",
+      "category": "structured_table",
+      "title": "Table 4 — row 5",
+      "content": "Field: Admission authority | Details: Selection Committee, Directorate of Medical Education and Research, #162, E.V.R. Periyar High Road, Kilpauk, Chennai 600 010. (p. 1)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Admission authority",
+        "Details": "Selection Committee, Directorate of Medical Education and Research, #162, E.V.R. Periyar High Road, Kilpauk, Chennai 600 010. (p. 1)"
+      }
+    },
+    {
+      "id": "TNPB00062",
+      "category": "structured_table",
+      "title": "Table 4 — row 6",
+      "content": "Field: Official website | Details: www.tnmedicalselection.org (p. 1; p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Official website",
+        "Details": "www.tnmedicalselection.org (p. 1; p. 2)"
+      }
+    },
+    {
+      "id": "TNPB00063",
+      "category": "structured_table",
+      "title": "Table 4 — row 7",
+      "content": "Field: Entrance examination | Details: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Entrance examination",
+        "Details": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPB00064",
+      "category": "structured_table",
+      "title": "Table 4 — row 8",
+      "content": "Field: Application start | Details: 28 – 08 – 2026 @ 12.1 p.m. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Application start",
+        "Details": "28 – 08 – 2026 @ 12.1 p.m. (p. 2)"
+      }
+    },
+    {
+      "id": "TNPB00065",
+      "category": "structured_table",
+      "title": "Table 4 — row 9",
+      "content": "Field: Application end | Details: 02 – 09 – 2026 upto 5.00 p.m. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Application end",
+        "Details": "02 – 09 – 2026 upto 5.00 p.m. (p. 2)"
+      }
+    },
+    {
+      "id": "TNPB00066",
+      "category": "structured_table",
+      "title": "Table 4 — row 10",
+      "content": "Field: Date of Notification | Details: 28 – 08 – 2026. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Date of Notification",
+        "Details": "28 – 08 – 2026. (p. 2)"
+      }
+    },
+    {
+      "id": "TNPB00067",
+      "category": "structured_table",
+      "title": "Table 4 — row 11",
+      "content": "Field: Exam date | Details: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Exam date",
+        "Details": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPB00068",
+      "category": "structured_table",
+      "title": "Table 4 — row 12",
+      "content": "Field: Merit declaration | Details: Expected date: Will be intimated later. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Merit declaration",
+        "Details": "Expected date: Will be intimated later. (p. 2)"
+      }
+    },
+    {
+      "id": "TNPB00069",
+      "category": "structured_table",
+      "title": "Table 4 — row 13",
+      "content": "Field: Tentative allotment | Details: Will be intimated later. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Tentative allotment",
+        "Details": "Will be intimated later. (p. 2)"
+      }
+    },
+    {
+      "id": "TNPB00070",
+      "category": "structured_table",
+      "title": "Table 4 — row 14",
+      "content": "Field: Last date of admission | Details: The Date as mentioned in the allotment order of the candidate. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Last date of admission",
+        "Details": "The Date as mentioned in the allotment order of the candidate. (p. 2)"
+      }
+    },
+    {
+      "id": "TNPB00071",
+      "category": "structured_table",
+      "title": "Table 4 — row 15",
+      "content": "Field: Counselling dates | Details: Online Counselling Schedule will be released only on the website. The date of such counselling will be published on the websites; no individual intimation will be sent. (p. 7–9)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Counselling dates",
+        "Details": "Online Counselling Schedule will be released only on the website. The date of such counselling will be published on the websites; no individual intimation will be sent. (p. 7–9)"
+      }
+    },
+    {
+      "id": "TNPB00072",
+      "category": "structured_table",
+      "title": "Table 4 — row 16",
+      "content": "Field: Application fee | Details: Rs.400/- (Rupees Four Hundred Only), paid via bank portal. For SC / SCA / SCC / ST candidates, the online application processing fee is exempted. (p. 3; p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Application fee",
+        "Details": "Rs.400/- (Rupees Four Hundred Only), paid via bank portal. For SC / SCA / SCC / ST candidates, the online application processing fee is exempted. (p. 3; p. 5)"
+      }
+    },
+    {
+      "id": "TNPB00073",
+      "category": "structured_table",
+      "title": "Table 4 — row 17",
+      "content": "Field: Counselling processing fee | Details: Rs. 250/-(Rupees Two Hundred and Fifty Only), paid through online mode via bank payment portal. (p. 8; p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Counselling processing fee",
+        "Details": "Rs. 250/-(Rupees Two Hundred and Fifty Only), paid through online mode via bank payment portal. (p. 8; p. 9)"
+      }
+    },
+    {
+      "id": "TNPB00074",
+      "category": "structured_table",
+      "title": "Table 4 — row 18",
+      "content": "Field: Selection method | Details: Selection is based on merit and the rule of reservation / roster method followed by the Government of Tamil Nadu. Online counselling is used for all categories of seats, subject to availability. (p. 7; p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Selection method",
+        "Details": "Selection is based on merit and the rule of reservation / roster method followed by the Government of Tamil Nadu. Online counselling is used for all categories of seats, subject to availability. (p. 7; p. 9)"
+      }
+    },
+    {
+      "id": "TNPB00075",
+      "category": "structured_table",
+      "title": "Table 4 — row 19",
+      "content": "Field: Reservation | Details: Open Competition: 31%; Backward Class: 30%; Most Backward / Denotified Community: 20%; Scheduled Caste: 18%; Scheduled Tribe: 1%. Within 30% BC reservation, 3.5% is provided for BC Muslims. 16% of seats out of the 18% SC quota are earmarked for the Arunthathiyar community. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Reservation",
+        "Details": "Open Competition: 31%; Backward Class: 30%; Most Backward / Denotified Community: 20%; Scheduled Caste: 18%; Scheduled Tribe: 1%. Within 30% BC reservation, 3.5% is provided for BC Muslims. 16% of seats out of the 18% SC quota are earmarked for the Arunthathiyar community. (p. 9)"
+      }
+    },
+    {
+      "id": "TNPB00076",
+      "category": "structured_table",
+      "title": "Table 4 — row 20",
+      "content": "Field: Open Competition eligibility | Details: BC, BCM, MBC/DNC, SC, SCA & ST candidates are eligible for selection under open competition as per merit in addition to the reservation made for them. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Open Competition eligibility",
+        "Details": "BC, BCM, MBC/DNC, SC, SCA & ST candidates are eligible for selection under open competition as per merit in addition to the reservation made for them. (p. 9)"
+      }
+    },
+    {
+      "id": "TNPB00077",
+      "category": "structured_table",
+      "title": "Table 4 — row 21",
+      "content": "Field: Service-seat rule | Details: If there are no eligible Service candidates opting for Post Basic B.Sc. (Nursing), the seats will be allotted to eligible Open Category candidates. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Service-seat rule",
+        "Details": "If there are no eligible Service candidates opting for Post Basic B.Sc. (Nursing), the seats will be allotted to eligible Open Category candidates. (p. 9)"
+      }
+    },
+    {
+      "id": "TNPB00078",
+      "category": "structured_table",
+      "title": "Table 4 — row 22",
+      "content": "Field: Special category — Differently Abled | Details: 5% of the total number of seats available in Government Colleges are reserved for Differently Abled candidates. Locomotor disability of lower extremity 40% to 50% alone is considered. The certificate must be obtained within three months prior to uploading the online application. (p. 11)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Special category — Differently Abled",
+        "Details": "5% of the total number of seats available in Government Colleges are reserved for Differently Abled candidates. Locomotor disability of lower extremity 40% to 50% alone is considered. The certificate must be obtained within three months prior to uploading the online application. (p. 11)"
+      }
+    },
+    {
+      "id": "TNPB00079",
+      "category": "structured_table",
+      "title": "Table 4 — row 23",
+      "content": "Field: Gender ratio | Details: Admission is open to both men and women in the ratio of 1:9 (10% for men and 90% for women). Third gender candidates who identify themselves as female by self declaration supported by the Tamil Nadu Third Gender Welfare Board certificate are eligible for allotment as female candidates. (p. 10)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Gender ratio",
+        "Details": "Admission is open to both men and women in the ratio of 1:9 (10% for men and 90% for women). Third gender candidates who identify themselves as female by self declaration supported by the Tamil Nadu Third Gender Welfare Board certificate are eligible for allotment as female candidates. (p. 10)"
+      }
+    },
+    {
+      "id": "TNPB00080",
+      "category": "structured_table",
+      "title": "Table 4 — row 24",
+      "content": "Field: Rounds | Details: Candidates who applied but did not participate or were not allotted seats in 1st round can participate in subsequent rounds. Candidates who joined the course during 1st phase are eligible for subsequent phases for re-allotment. Special Category counselling is before General Category, and there is no re-allotment / change of college allotted for the Special Category. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Rounds",
+        "Details": "Candidates who applied but did not participate or were not allotted seats in 1st round can participate in subsequent rounds. Candidates who joined the course during 1st phase are eligible for subsequent phases for re-allotment. Special Category counselling is before General Category, and there is no re-allotment / change of college allotted for the Special Category. (p. 8)"
+      }
+    },
+    {
+      "id": "TNPB00081",
+      "category": "structured_table",
+      "title": "Table 4 — row 25",
+      "content": "Field: Choice filling | Details: Candidates can choose colleges according to their own choices on merit basis; allotment is according to seat availability. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Choice filling",
+        "Details": "Candidates can choose colleges according to their own choices on merit basis; allotment is according to seat availability. (p. 8)"
+      }
+    },
+    {
+      "id": "TNPB00082",
+      "category": "structured_table",
+      "title": "Table 4 — row 26",
+      "content": "Field: Transfer | Details: Individual request for transfer of college and mutual transfer will not be entertained. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Transfer",
+        "Details": "Individual request for transfer of college and mutual transfer will not be entertained. (p. 8)"
+      }
+    },
+    {
+      "id": "TNPB00083",
+      "category": "structured_table",
+      "title": "Table 4 — row 27",
+      "content": "Field: Required documents | Details: Higher Secondary course Mark Sheet; Diploma in Nursing Mark Sheets (1st Year, 2nd Year & 3rd Year) with internship mark sheet; Midwifery / Psychiatry Nursing Mark Sheet; Transfer Certificate; Nativity Certificate where necessary; Permanent Community Certificate / Card where necessary; Provisional Certificate/Completion of Diploma in Nursing Certificate; Permanent Registration Certificate in General Nursing and Midwifery / Psychiatry Nursing registered with the Tamil Nadu Nursing Council; Eligibility Certificate from The Tamil Nadu Dr. M.G.R. Medical University for Tamil Nadu-origin candidates who studied in other Universities and other States. (p. 5–6)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Required documents",
+        "Details": "Higher Secondary course Mark Sheet; Diploma in Nursing Mark Sheets (1st Year, 2nd Year & 3rd Year) with internship mark sheet; Midwifery / Psychiatry Nursing Mark Sheet; Transfer Certificate; Nativity Certificate where necessary; Permanent Community Certificate / Card where necessary; Provisional Certificate/Completion of Diploma in Nursing Certificate; Permanent Registration Certificate in General Nursing and Midwifery / Psychiatry Nursing registered with the Tamil Nadu Nursing Council; Eligibility Certificate from The Tamil Nadu Dr. M.G.R. Medical University for Tamil Nadu-origin candidates who studied in other Universities and other States. (p. 5–6)"
+      }
+    },
+    {
+      "id": "TNPB00084",
+      "category": "structured_table",
+      "title": "Table 4 — row 28",
+      "content": "Field: Admission originals | Details: Selected candidates must produce the original mark sheet of the qualifying examination and other original documents such as proof of age, Community Certificate and transfer certificate at admission. Selection will be cancelled if all original documents and the original transfer certificate are not produced. (p. 12–13)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Admission originals",
+        "Details": "Selected candidates must produce the original mark sheet of the qualifying examination and other original documents such as proof of age, Community Certificate and transfer certificate at admission. Selection will be cancelled if all original documents and the original transfer certificate are not produced. (p. 12–13)"
+      }
+    },
+    {
+      "id": "TNPB00085",
+      "category": "structured_table",
+      "title": "Table 4 — row 29",
+      "content": "Field: Medical examination | Details: Candidates must undergo Medical Examination at the allotted College before the Medical Board. Only medically fit candidates will be admitted and permitted to pay the fee. (p. 13)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Medical examination",
+        "Details": "Candidates must undergo Medical Examination at the allotted College before the Medical Board. Only medically fit candidates will be admitted and permitted to pay the fee. (p. 13)"
+      }
+    },
+    {
+      "id": "TNPB00086",
+      "category": "structured_table",
+      "title": "Table 4 — row 30",
+      "content": "Field: Hepatitis-B | Details: All candidates selected for admission to first year Post Basic B.Sc. (Nursing) course should take the Hepatitis-B vaccine before admission and produce a certificate as in Annexure-III. (p. 13)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Hepatitis-B",
+        "Details": "All candidates selected for admission to first year Post Basic B.Sc. (Nursing) course should take the Hepatitis-B vaccine before admission and produce a certificate as in Annexure-III. (p. 13)"
+      }
+    },
+    {
+      "id": "TNPB00087",
+      "category": "structured_table",
+      "title": "Table 4 — row 31",
+      "content": "Field: Course duration | Details: Two years. (p. 11)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Course duration",
+        "Details": "Two years. (p. 11)"
+      }
+    },
+    {
+      "id": "TNPB00088",
+      "category": "structured_table",
+      "title": "Table 4 — row 32",
+      "content": "Field: Fees — Government Colleges | Details: Rs.3,000/- per annum. (p. 12)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Fees — Government Colleges",
+        "Details": "Rs.3,000/- per annum. (p. 12)"
+      }
+    },
+    {
+      "id": "TNPB00089",
+      "category": "structured_table",
+      "title": "Table 4 — row 33",
+      "content": "Field: Fees — Government Quota in Self-Financing Private Institutions | Details: Rs.60,000/- per annum. The stated fee includes tuition, admission, special, laboratory/computer/internet, library, sports, maintenance and amenities, extracurricular activities and other recurring expenditure; it does not include Hostel, Transport, Mess charges, etc. (p. 12)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Fees — Government Quota in Self-Financing Private Institutions",
+        "Details": "Rs.60,000/- per annum. The stated fee includes tuition, admission, special, laboratory/computer/internet, library, sports, maintenance and amenities, extracurricular activities and other recurring expenditure; it does not include Hostel, Transport, Mess charges, etc. (p. 12)"
+      }
+    },
+    {
+      "id": "TNPB00090",
+      "category": "structured_table",
+      "title": "Table 4 — row 34",
+      "content": "Field: Tuition fee exemptions | Details: SC / SCA / ST candidates are exempted from payment of tuition fee. Candidates selected under Differently Abled category are also exempted from tuition fee and special fee. Additional income-based exemptions are stated for specified SC/SCA/ST and SC converted Christianity students. (p. 12)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Tuition fee exemptions",
+        "Details": "SC / SCA / ST candidates are exempted from payment of tuition fee. Candidates selected under Differently Abled category are also exempted from tuition fee and special fee. Additional income-based exemptions are stated for specified SC/SCA/ST and SC converted Christianity students. (p. 12)"
+      }
+    },
+    {
+      "id": "TNPB00091",
+      "category": "structured_table",
+      "title": "Table 4 — row 35",
+      "content": "Field: Discontinuation fee | Details: Candidates allotted and joined in Government Medical Colleges who discontinue after the cut-off date should pay Rs.1,00,000/- (Rupees One Lakh only) by Demand Draft in favour of “The Secretary, Selection Committee”, payable at Chennai. (p. 13)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Discontinuation fee",
+        "Details": "Candidates allotted and joined in Government Medical Colleges who discontinue after the cut-off date should pay Rs.1,00,000/- (Rupees One Lakh only) by Demand Draft in favour of “The Secretary, Selection Committee”, payable at Chennai. (p. 13)"
+      }
+    },
+    {
+      "id": "TNPB00092",
+      "category": "structured_table",
+      "title": "Table 4 — row 36",
+      "content": "Field: INC admission last date | Details: As per the resolution of the Indian Nursing Council, the last date for Post Basic B.Sc. (Nursing) course for admission is 30-09-2026; any further extension announced by the Indian Nursing Council will be intimated on the website. (p. 13)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "INC admission last date",
+        "Details": "As per the resolution of the Indian Nursing Council, the last date for Post Basic B.Sc. (Nursing) course for admission is 30-09-2026; any further extension announced by the Indian Nursing Council will be intimated on the website. (p. 13)"
+      }
+    },
+    {
+      "id": "TNPB00093",
+      "category": "structured_table",
+      "title": "Table 5 — row 2",
+      "content": "column_1: Tamil Nadu Government Institute of Advanced Nursing Science and Research, Chennai | column_2: Government Medical College / institution (listed under Government Medical Colleges) | column_3: Not specified in this document. | column_4: Post Basic B.Sc. (Nursing) | column_5: Category-I Service: 30; Category-II Open: 10; Total: 40 | column_6: p. 10",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "column_1": "Tamil Nadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_2": "Government Medical College / institution (listed under Government Medical Colleges)",
+        "column_3": "Not specified in this document.",
+        "column_4": "Post Basic B.Sc. (Nursing)",
+        "column_5": "Category-I Service: 30; Category-II Open: 10; Total: 40",
+        "column_6": "p. 10"
+      }
+    },
+    {
+      "id": "TNPB00094",
+      "category": "structured_table",
+      "title": "Table 5 — row 3",
+      "content": "column_1: Govt. Mohan Kumaramangalam Medical College, Salem | column_2: Government Medical College | column_3: Not specified in this document. | column_4: Post Basic B.Sc. (Nursing) | column_5: Category-I Service: 40; Category-II Open: 10; Total: 50 | column_6: p. 10",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "column_1": "Govt. Mohan Kumaramangalam Medical College, Salem",
+        "column_2": "Government Medical College",
+        "column_3": "Not specified in this document.",
+        "column_4": "Post Basic B.Sc. (Nursing)",
+        "column_5": "Category-I Service: 40; Category-II Open: 10; Total: 50",
+        "column_6": "p. 10"
+      }
+    },
+    {
+      "id": "TNPB00095",
+      "category": "structured_table",
+      "title": "Table 5 — row 4",
+      "content": "column_1: Tamil Nadu Government Institute of Advanced Nursing Science and Research, Chennai | column_2: Government Medical College / institution | column_3: Not specified in this document. | column_4: Post Basic B.Sc. (Nursing) | column_5: Category-I Service: 8; Category-II Open: 2; Total: 10 (as per G.O. (Ms.) No.506, Health and Family Welfare (PME-2) Department, dated 31.10.2025) | column_6: p. 10",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "column_1": "Tamil Nadu Government Institute of Advanced Nursing Science and Research, Chennai",
+        "column_2": "Government Medical College / institution",
+        "column_3": "Not specified in this document.",
+        "column_4": "Post Basic B.Sc. (Nursing)",
+        "column_5": "Category-I Service: 8; Category-II Open: 2; Total: 10 (as per G.O. (Ms.) No.506, Health and Family Welfare (PME-2) Department, dated 31.10.2025)",
+        "column_6": "p. 10"
+      }
+    },
+    {
+      "id": "TNPB00096",
+      "category": "structured_table",
+      "title": "Table 6 — row 2",
+      "content": "Field: Registration required for eligibility | Details: Candidates must be registered as Nurse & Midwife in the Tamil Nadu Nurses and Midwives Council or any other State Nursing Council. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Registration required for eligibility",
+        "Details": "Candidates must be registered as Nurse & Midwife in the Tamil Nadu Nurses and Midwives Council or any other State Nursing Council. (p. 4)"
+      }
+    },
+    {
+      "id": "TNPB00097",
+      "category": "structured_table",
+      "title": "Table 6 — row 3",
+      "content": "Field: RNRM | Details: Candidates should have a certificate in General Nursing and Midwifery and be registered as Register Nurse and Registered Midwife (RNRM) or its equivalent with the State Nurses Registration Council or any other State Nursing Council. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "RNRM",
+        "Details": "Candidates should have a certificate in General Nursing and Midwifery and be registered as Register Nurse and Registered Midwife (RNRM) or its equivalent with the State Nurses Registration Council or any other State Nursing Council. (p. 5)"
+      }
+    },
+    {
+      "id": "TNPB00098",
+      "category": "structured_table",
+      "title": "Table 6 — row 4",
+      "content": "Field: Permanent registration document | Details: A Permanent Registration Certificate in General Nursing and Midwifery / Psychiatry Nursing registered with the Tamil Nadu Nursing Council must be uploaded. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Permanent registration document",
+        "Details": "A Permanent Registration Certificate in General Nursing and Midwifery / Psychiatry Nursing registered with the Tamil Nadu Nursing Council must be uploaded. (p. 6)"
+      }
+    },
+    {
+      "id": "TNPB00099",
+      "category": "structured_table",
+      "title": "Table 6 — row 5",
+      "content": "Field: Post-course registration | Details: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      },
+      "structured_data": {
+        "Field": "Post-course registration",
+        "Details": "Not specified in this document."
+      }
+    },
+    {
+      "id": "TNPB00100",
+      "category": "source_scope",
+      "title": "Source and academic-year scope",
+      "content": "This knowledge base is extracted only from the uploaded Tamil Nadu Government Prospectus for Admission to Post Basic B.Sc. (Nursing) Course for Government Colleges and Government Quota Seats in Self-Financing Private Institutions, 2026-2027 session. It is not a substitute for the original prospectus or later official notices. Fields not specified in the source remain unspecified.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_Post_Basic_BSc_Nursing_2026_27_PDF_Only_Extracted_Document.docx",
+        "section": "Source details and Document Use",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. (Nursing)",
+        "state": "Tamil Nadu",
+        "academic_year": "2026-2027",
+        "source_type": "state_admission_prospectus_extraction"
+      }
+    }
+  ]
+}

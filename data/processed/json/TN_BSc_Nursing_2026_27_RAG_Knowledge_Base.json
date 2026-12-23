@@ -1,0 +1,2136 @@
+{
+  "knowledge_base": "nursing_chatbot",
+  "schema_version": "1.0",
+  "source_document": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+  "document_title": "B.Sc. (Nursing) Degree Course — Tamil Nadu, Academic Year 2026–2027",
+  "dataset_scope": "Tamil Nadu-specific student admission information",
+  "source_control_note": "This document states that the information was extracted only from the attached PDF. It identifies tnmedicalselection.org as the official source link stated in the PDF. No outside knowledge has been used to fill missing information.",
+  "rag_ingestion_notes": [
+    "This dataset concerns Tamil Nadu B.Sc. Nursing admission information for academic year 2026-2027.",
+    "Information marked 'Not specified in this document' must be treated as unavailable from this source, not as a confirmed negative.",
+    "Institution names, districts, and seat matrix are not included because the source says the institution list will be intimated after seat-matrix approval.",
+    "The dates and fees are transcribed from the supplied document and should not be assumed to reflect later updates without checking the official admission website.",
+    "Page numbers are null where the DOCX structure did not reliably preserve page-level mapping."
+  ],
+  "record_count": 90,
+  "records": [
+    {
+      "id": "TNBN00001",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "B.Sc. (Nursing) Degree Course — Tamil Nadu",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "General Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00002",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "Academic Year 2026–2027 | Extracted only from the attached PDF",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "General Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00003",
+      "category": "Source Details",
+      "title": "Source Details",
+      "content": "Source Details",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Source Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00004",
+      "category": "1. Student Qualification Details",
+      "title": "1. Student Qualification Details",
+      "content": "1. Student Qualification Details",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00005",
+      "category": "2. Programme Details",
+      "title": "2. Programme Details",
+      "content": "2. Programme Details",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00006",
+      "category": "3. Eligibility",
+      "title": "3. Eligibility",
+      "content": "3. Eligibility",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "3. Eligibility",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00007",
+      "category": "4. Admission Details",
+      "title": "4. Admission Details",
+      "content": "4. Admission Details",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "4. Admission Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00008",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "5. Institutions",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00009",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "Institution list: Not specified in this document. Annexure III states: “The list of institutions will be intimated after the seat matrix is approved and issued by the University.” (p. 37)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00010",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "Therefore, college name, type, university, district, programme and seats: Not specified in this document. (p. 37)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00011",
+      "category": "6. Registration",
+      "title": "6. Registration",
+      "content": "6. Registration",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "6. Registration",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00012",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Missing Information",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00013",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Curriculum — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00014",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Clinical training requirements — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00015",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Qualification awarded — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00016",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Registration implications/procedure — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00017",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Higher-study pathways — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00018",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Entrance examination — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00019",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Exam date — Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00020",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Counselling dates — Not specified in this document; the document says the schedule will be available on the website. (p. 16)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00021",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Institution names, type, university, district and seats — Not specified in this document; Annexure III says the list will be intimated after seat-matrix approval. (p. 37)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00022",
+      "category": "Missing Information",
+      "title": "Missing Information",
+      "content": "Source discipline: Only the attached PDF was used. No outside knowledge was used to fill missing information.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00023",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 1",
+      "content": "Source PDF: Programme | BSC NURSING(1).pdf: B.Sc. (Nursing) Degree Course (p. 1)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Source PDF": "Programme",
+        "BSC NURSING(1).pdf": "B.Sc. (Nursing) Degree Course (p. 1)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00024",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 2",
+      "content": "Source PDF: State / Academic Year | BSC NURSING(1).pdf: Tamil Nadu / 2026–2027 (p. 1)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Source PDF": "State / Academic Year",
+        "BSC NURSING(1).pdf": "Tamil Nadu / 2026–2027 (p. 1)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00025",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 3",
+      "content": "Source PDF: Official source link stated in PDF | BSC NURSING(1).pdf: www.tnmedicalselection.org (p. 1–2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Source PDF": "Official source link stated in PDF",
+        "BSC NURSING(1).pdf": "www.tnmedicalselection.org (p. 1–2)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00026",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 1",
+      "content": "Qualification name: Board/University | B.Sc. (Nursing) Degree Course. (p. 1): B.Sc. (Nursing) Course of The Tamil Nadu Dr. M.G.R. Medical University, Chennai. (p. 1)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Qualification name": "Board/University",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "B.Sc. (Nursing) Course of The Tamil Nadu Dr. M.G.R. Medical University, Chennai. (p. 1)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00027",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 2",
+      "content": "Qualification name: Required subjects | B.Sc. (Nursing) Degree Course. (p. 1): English as one subject; Physics, Chemistry, Biology are mandatory OR Physics, Chemistry, Botany and Zoology. (p. 7–8)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Qualification name": "Required subjects",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "English as one subject; Physics, Chemistry, Biology are mandatory OR Physics, Chemistry, Botany and Zoology. (p. 7–8)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00028",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 3",
+      "content": "Qualification name: Minimum marks — OC | B.Sc. (Nursing) Degree Course. (p. 1): Not less than 45% aggregate marks in the aforesaid subjects. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Qualification name": "Minimum marks — OC",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Not less than 45% aggregate marks in the aforesaid subjects. (p. 8)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00029",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 4",
+      "content": "Qualification name: Minimum marks — BC/BCM/MBC&DNC | B.Sc. (Nursing) Degree Course. (p. 1): Not less than 40% aggregate marks in the aforesaid subjects. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Qualification name": "Minimum marks — BC/BCM/MBC&DNC",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Not less than 40% aggregate marks in the aforesaid subjects. (p. 8)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00030",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 5",
+      "content": "Qualification name: Minimum marks — SC/SCA/ST | B.Sc. (Nursing) Degree Course. (p. 1): Not less than 40% aggregate marks in the aforesaid subjects. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Qualification name": "Minimum marks — SC/SCA/ST",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Not less than 40% aggregate marks in the aforesaid subjects. (p. 8)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00031",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 6",
+      "content": "Qualification name: Age requirement | B.Sc. (Nursing) Degree Course. (p. 1): 17 years completed as on 31st December 2026; those born few days later can also be included, maximum 15 days. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Qualification name": "Age requirement",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "17 years completed as on 31st December 2026; those born few days later can also be included, maximum 15 days. (p. 7)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00032",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 7",
+      "content": "Qualification name: State | B.Sc. (Nursing) Degree Course. (p. 1): Candidate should be native of Tamil Nadu. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Qualification name": "State",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Candidate should be native of Tamil Nadu. (p. 5)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00033",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 8",
+      "content": "Qualification name: Category requirements | B.Sc. (Nursing) Degree Course. (p. 1): Open Competition 31%; Backward Class 30%; Most Backward Community 20%; Scheduled Caste 18%; Scheduled Tribe 1%. Within BC, 3.5% is for BC Muslims; 16% of the 18% SC quota is earmarked to Arunthathiyar community. (p. 18)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Qualification name": "Category requirements",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Open Competition 31%; Backward Class 30%; Most Backward Community 20%; Scheduled Caste 18%; Scheduled Tribe 1%. Within BC, 3.5% is for BC Muslims; 16% of the 18% SC quota is earmarked to Arunthathiyar community. (p. 18)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00034",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 9",
+      "content": "Qualification name: Community certificate | B.Sc. (Nursing) Degree Course. (p. 1): Other-State community certificates are not considered for communal reservation; such candidates are treated as Open Category. (p. 13–14)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 9
+      },
+      "structured_data": {
+        "Qualification name": "Community certificate",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Other-State community certificates are not considered for communal reservation; such candidates are treated as Open Category. (p. 13–14)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00035",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 1",
+      "content": "Programme name: Level | B.Sc. (Nursing) Degree Course. (p. 1): Degree course. (p. 1)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Programme name": "Level",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Degree course. (p. 1)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00036",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 2",
+      "content": "Programme name: Duration | B.Sc. (Nursing) Degree Course. (p. 1): 4 Academic years of 8 Semesters. Hostel Facility: YES. (p. 26)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Programme name": "Duration",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "4 Academic years of 8 Semesters. Hostel Facility: YES. (p. 26)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00037",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 3",
+      "content": "Programme name: Eligibility | B.Sc. (Nursing) Degree Course. (p. 1): See Section 3. (p. 5–10)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Programme name": "Eligibility",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "See Section 3. (p. 5–10)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00038",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 4",
+      "content": "Programme name: Admission method | B.Sc. (Nursing) Degree Course. (p. 1): Online counselling on the basis of merit by applying the rule of reservation. (p. 16)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Programme name": "Admission method",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Online counselling on the basis of merit by applying the rule of reservation. (p. 16)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00039",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 5",
+      "content": "Programme name: Curriculum | B.Sc. (Nursing) Degree Course. (p. 1): Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Programme name": "Curriculum",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00040",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 6",
+      "content": "Programme name: Clinical requirements | B.Sc. (Nursing) Degree Course. (p. 1): Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Programme name": "Clinical requirements",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00041",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 7",
+      "content": "Programme name: Qualification awarded | B.Sc. (Nursing) Degree Course. (p. 1): Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Programme name": "Qualification awarded",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00042",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 8",
+      "content": "Programme name: Registration implications | B.Sc. (Nursing) Degree Course. (p. 1): Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Programme name": "Registration implications",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00043",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 9",
+      "content": "Programme name: Higher-study pathways | B.Sc. (Nursing) Degree Course. (p. 1): Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 9
+      },
+      "structured_data": {
+        "Programme name": "Higher-study pathways",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00044",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 1",
+      "content": "Type of programme: Citizenship | B.Sc. (Nursing) Degree Course. (p. 1): Candidate should be a citizen of India. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Type of programme": "Citizenship",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Candidate should be a citizen of India. (p. 5)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00045",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 2",
+      "content": "Type of programme: Nativity | B.Sc. (Nursing) Degree Course. (p. 1): Candidate should be native of Tamil Nadu and submit Nativity Certificate from competent Revenue Authority. Candidates of other States cannot claim Tamil Nadu nativity. Permanent Residence Certificate in lieu of Nativity Certificate will not be accepted. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Type of programme": "Nativity",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Candidate should be native of Tamil Nadu and submit Nativity Certificate from competent Revenue Authority. Candidates of other States cannot claim Tamil Nadu nativity. Permanent Residence Certificate in lieu of Nativity Certificate will not be accepted. (p. 5)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00046",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 3",
+      "content": "Type of programme: Age | B.Sc. (Nursing) Degree Course. (p. 1): 17 years completed as on 31st December 2026; maximum 15 days provision for those born a few days later. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Type of programme": "Age",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "17 years completed as on 31st December 2026; maximum 15 days provision for those born a few days later. (p. 7)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00047",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 4",
+      "content": "Type of programme: Qualification | B.Sc. (Nursing) Degree Course. (p. 1): Passed all subjects of Higher Secondary Course conducted by Tamil Nadu State Board or any other Equivalent Board. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Type of programme": "Qualification",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Passed all subjects of Higher Secondary Course conducted by Tamil Nadu State Board or any other Equivalent Board. (p. 7)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00048",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 5",
+      "content": "Type of programme: Subjects | B.Sc. (Nursing) Degree Course. (p. 1): English; Physics, Chemistry, Biology OR Physics, Chemistry, Botany and Zoology. (p. 7–8)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Type of programme": "Subjects",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "English; Physics, Chemistry, Biology OR Physics, Chemistry, Botany and Zoology. (p. 7–8)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00049",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 6",
+      "content": "Type of programme: OC | B.Sc. (Nursing) Degree Course. (p. 1): 45% aggregate marks in aforesaid subjects. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Type of programme": "OC",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "45% aggregate marks in aforesaid subjects. (p. 8)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00050",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 7",
+      "content": "Type of programme: BC/BCM/MBC&DNC | B.Sc. (Nursing) Degree Course. (p. 1): 40% aggregate marks in aforesaid subjects. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Type of programme": "BC/BCM/MBC&DNC",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "40% aggregate marks in aforesaid subjects. (p. 8)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00051",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 8",
+      "content": "Type of programme: SC/SCA/ST | B.Sc. (Nursing) Degree Course. (p. 1): 40% aggregate marks in aforesaid subjects. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Type of programme": "SC/SCA/ST",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "40% aggregate marks in aforesaid subjects. (p. 8)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00052",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 9",
+      "content": "Type of programme: Vocational/private candidates | B.Sc. (Nursing) Degree Course. (p. 1): Higher Secondary vocational-stream / private candidates (open school) are eligible. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 9
+      },
+      "structured_data": {
+        "Type of programme": "Vocational/private candidates",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Higher Secondary vocational-stream / private candidates (open school) are eligible. (p. 9)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00053",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 10",
+      "content": "Type of programme: Equivalent examination | B.Sc. (Nursing) Degree Course. (p. 1): Candidates other than Tamil Nadu State Board / CBSE with same subject group should produce Eligibility Certificate from The Tamil Nadu Dr. M.G.R. Medical University before joining. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 10
+      },
+      "structured_data": {
+        "Type of programme": "Equivalent examination",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Candidates other than Tamil Nadu State Board / CBSE with same subject group should produce Eligibility Certificate from The Tamil Nadu Dr. M.G.R. Medical University before joining. (p. 8)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00054",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 11",
+      "content": "Type of programme: Normalization | B.Sc. (Nursing) Degree Course. (p. 1): Normalization is adopted for equivalent examinations; after normalization, qualified students of different Boards are merged into a common merit list. (p. 9–10)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 11
+      },
+      "structured_data": {
+        "Type of programme": "Normalization",
+        "B.Sc. (Nursing) Degree Course. (p. 1)": "Normalization is adopted for equivalent examinations; after normalization, qualified students of different Boards are merged into a common merit list. (p. 9–10)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00055",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 1",
+      "content": "column_1: Academic year | column_2: 2026–2027 session. (p. 1)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 1
+      },
+      "structured_data": {
+        "column_1": "Academic year",
+        "column_2": "2026–2027 session. (p. 1)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00056",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 2",
+      "content": "column_1: Programme | column_2: B.Sc. (Nursing) Degree Course. (p. 1)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 2
+      },
+      "structured_data": {
+        "column_1": "Programme",
+        "column_2": "B.Sc. (Nursing) Degree Course. (p. 1)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00057",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 3",
+      "content": "column_1: State | column_2: Tamil Nadu. (p. 1, 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 3
+      },
+      "structured_data": {
+        "column_1": "State",
+        "column_2": "Tamil Nadu. (p. 1, 5)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00058",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 4",
+      "content": "column_1: Admission authority | column_2: Selection Committee, Directorate of Medical Education & Research, #162, E.V.R. Periyar High Road, Kilpauk, Chennai – 600 010. (p. 1)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 4
+      },
+      "structured_data": {
+        "column_1": "Admission authority",
+        "column_2": "Selection Committee, Directorate of Medical Education & Research, #162, E.V.R. Periyar High Road, Kilpauk, Chennai – 600 010. (p. 1)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00059",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 5",
+      "content": "column_1: Application website | column_2: www.tnmedicalselection.org. (p. 1–2, 10–11)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 5
+      },
+      "structured_data": {
+        "column_1": "Application website",
+        "column_2": "www.tnmedicalselection.org. (p. 1–2, 10–11)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00060",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 6",
+      "content": "column_1: Notification date | column_2: 21–06–2026. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 6
+      },
+      "structured_data": {
+        "column_1": "Notification date",
+        "column_2": "21–06–2026. (p. 2)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00061",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 7",
+      "content": "column_1: Application start | column_2: 21–06–2026 @ 12.01 PM. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 7
+      },
+      "structured_data": {
+        "column_1": "Application start",
+        "column_2": "21–06–2026 @ 12.01 PM. (p. 2)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00062",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 8",
+      "content": "column_1: Application end | column_2: 03–07–2026 upto 05.00 PM. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 8
+      },
+      "structured_data": {
+        "column_1": "Application end",
+        "column_2": "03–07–2026 upto 05.00 PM. (p. 2)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00063",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 9",
+      "content": "column_1: Entrance examination | column_2: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 9
+      },
+      "structured_data": {
+        "column_1": "Entrance examination",
+        "column_2": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00064",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 10",
+      "content": "column_1: Exam date | column_2: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 10
+      },
+      "structured_data": {
+        "column_1": "Exam date",
+        "column_2": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00065",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 11",
+      "content": "column_1: Merit declaration | column_2: Will be intimated later. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 11
+      },
+      "structured_data": {
+        "column_1": "Merit declaration",
+        "column_2": "Will be intimated later. (p. 2)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00066",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 12",
+      "content": "column_1: Tentative allotment | column_2: Will be intimated later. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 12
+      },
+      "structured_data": {
+        "column_1": "Tentative allotment",
+        "column_2": "Will be intimated later. (p. 2)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00067",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 13",
+      "content": "column_1: Last date of admission | column_2: The date as mentioned in the allotment order of the candidate. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 13
+      },
+      "structured_data": {
+        "column_1": "Last date of admission",
+        "column_2": "The date as mentioned in the allotment order of the candidate. (p. 2)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00068",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 14",
+      "content": "column_1: Counselling dates | column_2: Not specified in this document. The online counselling schedule will be available only on the website. (p. 16)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 14
+      },
+      "structured_data": {
+        "column_1": "Counselling dates",
+        "column_2": "Not specified in this document. The online counselling schedule will be available only on the website. (p. 16)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00069",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 15",
+      "content": "column_1: Application fee | column_2: Rs.500/-. SC / SCA / ST candidates are exempted. (p. 11)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 15
+      },
+      "structured_data": {
+        "column_1": "Application fee",
+        "column_2": "Rs.500/-. SC / SCA / ST candidates are exempted. (p. 11)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00070",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 16",
+      "content": "column_1: Counselling processing fee | column_2: Rs.250/- through online mode via bank payment portal. (p. 16)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 16
+      },
+      "structured_data": {
+        "column_1": "Counselling processing fee",
+        "column_2": "Rs.250/- through online mode via bank payment portal. (p. 16)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00071",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 17",
+      "content": "column_1: Selection | column_2: Based on merit and Government of Tamil Nadu reservation rules. (p. 18)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 17
+      },
+      "structured_data": {
+        "column_1": "Selection",
+        "column_2": "Based on merit and Government of Tamil Nadu reservation rules. (p. 18)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00072",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 18",
+      "content": "column_1: Government colleges | column_2: Government Colleges. (p. 20)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 18
+      },
+      "structured_data": {
+        "column_1": "Government colleges",
+        "column_2": "Government Colleges. (p. 20)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00073",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 19",
+      "content": "column_1: Self-financing government quota | column_2: 65% of total seats in Non-Minority Institution and 50% of total seats in Minority Institution, subject to State Government policy and court orders. Actual seats displayed at counselling. (p. 20)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 19
+      },
+      "structured_data": {
+        "column_1": "Self-financing government quota",
+        "column_2": "65% of total seats in Non-Minority Institution and 50% of total seats in Minority Institution, subject to State Government policy and court orders. Actual seats displayed at counselling. (p. 20)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00074",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 20",
+      "content": "column_1: Ex-Servicemen special category | column_2: B.Sc. Nursing: 4 seats in Government Colleges; merit selection after certificate scrutiny. (p. 21)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 20
+      },
+      "structured_data": {
+        "column_1": "Ex-Servicemen special category",
+        "column_2": "B.Sc. Nursing: 4 seats in Government Colleges; merit selection after certificate scrutiny. (p. 21)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00075",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 21",
+      "content": "column_1: Benchmark Disability | column_2: 5% of total Government College seats reserved for Persons with Benchmark Disability. For B.Sc. Nursing, lower-extremity locomotor disability of 40% to 50% is stated for consideration. (p. 22)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 21
+      },
+      "structured_data": {
+        "column_1": "Benchmark Disability",
+        "column_2": "5% of total Government College seats reserved for Persons with Benchmark Disability. For B.Sc. Nursing, lower-extremity locomotor disability of 40% to 50% is stated for consideration. (p. 22)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00076",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 22",
+      "content": "column_1: Gender ratio | column_2: Men:women seat ratio 1:9. Third Gender candidates identifying as female with TNGWB certificate are eligible as female candidates. (p. 20)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 22
+      },
+      "structured_data": {
+        "column_1": "Gender ratio",
+        "column_2": "Men:women seat ratio 1:9. Third Gender candidates identifying as female with TNGWB certificate are eligible as female candidates. (p. 20)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00077",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 23",
+      "content": "column_1: Counselling rounds | column_2: Candidates not participating/not allotted in 1st round can participate in subsequent rounds. Candidates joined in 1st phase can participate in subsequent phases for re-allotment. Vacancies/additional seats may be filled through subsequent online counselling. (p. 17)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 23
+      },
+      "structured_data": {
+        "column_1": "Counselling rounds",
+        "column_2": "Candidates not participating/not allotted in 1st round can participate in subsequent rounds. Candidates joined in 1st phase can participate in subsequent phases for re-allotment. Vacancies/additional seats may be filled through subsequent online counselling. (p. 17)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00078",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 24",
+      "content": "column_1: Self-financing re-allotment | column_2: No re-allotment for any course within Self-financing Colleges. (p. 17)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 24
+      },
+      "structured_data": {
+        "column_1": "Self-financing re-allotment",
+        "column_2": "No re-allotment for any course within Self-financing Colleges. (p. 17)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00079",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 25",
+      "content": "column_1: Transfers | column_2: Individual transfer requests and mutual transfers are not entertained. (p. 18)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 25
+      },
+      "structured_data": {
+        "column_1": "Transfers",
+        "column_2": "Individual transfer requests and mutual transfers are not entertained. (p. 18)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00080",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 26",
+      "content": "column_1: Required documents | column_2: Class X Mark Sheet; H.S.C./equivalent mark sheets; Transfer Certificate; Nativity Certificate; Community Certificate; special-category certificates where applicable; proof of study from 6th–12th standard for candidates who studied in Tamil Nadu; First Graduate Certificate if applicable; Parent Community Certificate from Tamil Nadu Revenue Authority. (p. 12)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 26
+      },
+      "structured_data": {
+        "column_1": "Required documents",
+        "column_2": "Class X Mark Sheet; H.S.C./equivalent mark sheets; Transfer Certificate; Nativity Certificate; Community Certificate; special-category certificates where applicable; proof of study from 6th–12th standard for candidates who studied in Tamil Nadu; First Graduate Certificate if applicable; Parent Community Certificate from Tamil Nadu Revenue Authority. (p. 12)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00081",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 27",
+      "content": "column_1: ST certificate | column_2: ST candidates should upload Community Certificate from competent authority not below Revenue Divisional Officer rank; without it they are treated as Open Category. (p. 13)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 27
+      },
+      "structured_data": {
+        "column_1": "ST certificate",
+        "column_2": "ST candidates should upload Community Certificate from competent authority not below Revenue Divisional Officer rank; without it they are treated as Open Category. (p. 13)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00082",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 28",
+      "content": "column_1: Original documents | column_2: All original documents must be produced at admission; otherwise selection is cancelled. (p. 28)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 28
+      },
+      "structured_data": {
+        "column_1": "Original documents",
+        "column_2": "All original documents must be produced at admission; otherwise selection is cancelled. (p. 28)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00083",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 29",
+      "content": "column_1: Medical examination | column_2: Selected candidates must undergo Medical Examination at allotted college; only medically fit candidates will be admitted. (p. 28)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 29
+      },
+      "structured_data": {
+        "column_1": "Medical examination",
+        "column_2": "Selected candidates must undergo Medical Examination at allotted college; only medically fit candidates will be admitted. (p. 28)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00084",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 30",
+      "content": "column_1: Hepatitis-B | column_2: Selected candidates must take Hepatitis-B vaccine before admission and produce certificate in Annexure V. (p. 30)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 30
+      },
+      "structured_data": {
+        "column_1": "Hepatitis-B",
+        "column_2": "Selected candidates must take Hepatitis-B vaccine before admission and produce certificate in Annexure V. (p. 30)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00085",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 31",
+      "content": "column_1: Government College tuition fee | column_2: Rs.3,000/- per annum. (p. 26)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 31
+      },
+      "structured_data": {
+        "column_1": "Government College tuition fee",
+        "column_2": "Rs.3,000/- per annum. (p. 26)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00086",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 32",
+      "content": "column_1: Self-financing College fee | column_2: Rs.60,000/- per annum; Hostel, Transport, Mess charges etc. are not included. (p. 26)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 32
+      },
+      "structured_data": {
+        "column_1": "Self-financing College fee",
+        "column_2": "Rs.60,000/- per annum; Hostel, Transport, Mess charges etc. are not included. (p. 26)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00087",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 33",
+      "content": "column_1: Discontinuation fee | column_2: Rs.1,00,000/- after the cut-off date for students who joined seats in Government Medical Colleges and discontinue; payable by Demand Draft as specified. (p. 29)",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 33
+      },
+      "structured_data": {
+        "column_1": "Discontinuation fee",
+        "column_2": "Rs.1,00,000/- after the cut-off date for students who joined seats in Government Medical Colleges and discontinue; payable by Demand Draft as specified. (p. 29)"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00088",
+      "category": "Structured Table Data",
+      "title": "Table 6 — Row 1",
+      "content": "column_1: Registration / Nursing Council registration | column_2: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 6",
+        "page_number": null,
+        "table_number": 6,
+        "row_number": 1
+      },
+      "structured_data": {
+        "column_1": "Registration / Nursing Council registration",
+        "column_2": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00089",
+      "category": "Structured Table Data",
+      "title": "Table 6 — Row 2",
+      "content": "column_1: Registration procedure | column_2: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 6",
+        "page_number": null,
+        "table_number": 6,
+        "row_number": 2
+      },
+      "structured_data": {
+        "column_1": "Registration procedure",
+        "column_2": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    },
+    {
+      "id": "TNBN00090",
+      "category": "Structured Table Data",
+      "title": "Table 6 — Row 3",
+      "content": "column_1: Registration eligibility after completion | column_2: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "TN_BSc_Nursing_2026_27_PDF_Extracted_Student_Admission_Document.docx",
+        "section": "Table 6",
+        "page_number": null,
+        "table_number": 6,
+        "row_number": 3
+      },
+      "structured_data": {
+        "column_1": "Registration eligibility after completion",
+        "column_2": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "state_scope": "Tamil Nadu",
+        "academic_year": "2026-2027"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3646 @@
+{
+  "knowledge_base": "nursing_chatbot",
+  "schema_version": "1.0",
+  "source_document": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+  "document_title": "Nurse Practitioner in Critical Care — PDF-Only Final Extraction",
+  "dataset_scope": "INC/India programme-level source",
+  "source_integrity_note": "The source document states that the extraction is based only on the attached Indian Nursing Council Nurse Practitioner in Critical Care syllabus/regulations document. It is not a Tamil Nadu 2026–27 admission prospectus. Unsupported fields are marked as not specified in the source.",
+  "rag_ingestion_notes": [
+    "Keep these records separate from Tamil Nadu-specific admission rules unless a separate official Tamil Nadu source explicitly confirms applicability.",
+    "Do not treat 'Not specified in this document' as a confirmed negative; it means the source does not provide the information.",
+    "The source contains two different theory/practicum percentage statements; both are preserved as written, without reconciliation.",
+    "Page numbers are null where page-level mapping was not reliably preserved in the DOCX structure.",
+    "Clinical hours, examination rules, eligibility, and curriculum are source-extracted and not independently updated."
+  ],
+  "record_count": 168,
+  "records": [
+    {
+      "id": "NPCC00001",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "Nurse Practitioner in Critical Care PDF-Only Final Extraction",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "General Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00002",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "Source: “NP CRITICAL CARE REGULATIONS(2).pdf” — Indian Nursing Council, First Addition, 2016",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "General Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00003",
+      "category": "General Information",
+      "title": "General Information",
+      "content": "Extraction rule: This document contains only information supported by the attached PDF. No web source, outside knowledge, Tamil Nadu admission prospectus, or M.Sc. Nursing regulation was used. Where the PDF does not state something, it is marked “Not specified in this document.”",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "General Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00004",
+      "category": "1. Student Qualification Details",
+      "title": "1. Student Qualification Details",
+      "content": "1. Student Qualification Details",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00005",
+      "category": "1. Student Qualification Details",
+      "title": "1. Student Qualification Details",
+      "content": "Qualification / programme: Nurse Practitioner in Critical Care (NPCC), described as a postgraduate residency programme at Masters Level. (p. -1)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00006",
+      "category": "1. Student Qualification Details",
+      "title": "1. Student Qualification Details",
+      "content": "Programme focus: Preparation of registered B.Sc. nurses for advanced nursing care of critically ill patients in critical care units of tertiary care centres. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00007",
+      "category": "1. Student Qualification Details",
+      "title": "1. Student Qualification Details",
+      "content": "Board / University: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00008",
+      "category": "1. Student Qualification Details",
+      "title": "1. Student Qualification Details",
+      "content": "Required subjects for qualifying B.Sc.: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00009",
+      "category": "1. Student Qualification Details",
+      "title": "1. Student Qualification Details",
+      "content": "Minimum marks: Not less than 55% aggregate marks in the B.Sc. programme. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00010",
+      "category": "1. Student Qualification Details",
+      "title": "1. Student Qualification Details",
+      "content": "Age requirement: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00011",
+      "category": "1. Student Qualification Details",
+      "title": "1. Student Qualification Details",
+      "content": "State / domicile: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00012",
+      "category": "1. Student Qualification Details",
+      "title": "1. Student Qualification Details",
+      "content": "Category / community requirements: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00013",
+      "category": "1. Student Qualification Details",
+      "title": "1. Student Qualification Details",
+      "content": "Clinical experience before enrolment: Minimum one year clinical experience; preferably in any critical care setting prior to enrolment. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00014",
+      "category": "1. Student Qualification Details",
+      "title": "1. Student Qualification Details",
+      "content": "Recognition of qualifying B.Sc.: The B.Sc. must have been undergone in an institution recognized by the Indian Nursing Council. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00015",
+      "category": "1. Student Qualification Details",
+      "title": "1. Student Qualification Details",
+      "content": "Selection: Selection must be based on the merit of an entrance examination and interview held by the competent authority. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00016",
+      "category": "2. Programme Details",
+      "title": "2. Programme Details",
+      "content": "2. Programme Details",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00017",
+      "category": "2. Programme Details",
+      "title": "2. Programme Details",
+      "content": "Programme name: Nurse Practitioner in Critical Care (NPCC). (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00018",
+      "category": "2. Programme Details",
+      "title": "2. Programme Details",
+      "content": "Level / type: Postgraduate residency programme / Masters Level programme. (p. -1)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00019",
+      "category": "2. Programme Details",
+      "title": "2. Programme Details",
+      "content": "Duration: Two years. (p. 3)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00020",
+      "category": "2. Programme Details",
+      "title": "2. Programme Details",
+      "content": "Programme structure: The curriculum consists of core courses, advanced practice courses and clinical courses, besides clinical practicum, which is a major component. (p. 3)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00021",
+      "category": "2. Programme Details",
+      "title": "2. Programme Details",
+      "content": "Training approach: Competency-based training with a strong clinical component. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00022",
+      "category": "2. Programme Details",
+      "title": "2. Programme Details",
+      "content": "Qualification outcome: The document states that the programme leads to an M.Sc degree in critical care NP. It also states that the postgraduate degree will be registered as an additional qualification by the State Nursing Council. (p. 3)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00023",
+      "category": "2. Programme Details",
+      "title": "2. Programme Details",
+      "content": "Curriculum areas: Three major areas: Core Courses; Advanced Practice Courses; Critical Care Specialty Courses. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00024",
+      "category": "2. Programme Details",
+      "title": "2. Programme Details",
+      "content": "Clinical emphasis: The introduction states 15% theoretical instruction and 85% practicum. The detailed curriculum table later states Theory + Lab = 20% and Clinical = 80%. Both statements are retained here exactly as stated; no reconciliation has been made. (p. 2 and 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00025",
+      "category": "2. Programme Details",
+      "title": "2. Programme Details",
+      "content": "Registration implication: On completion of the programme and registration with the respective State Council, NPs are permitted to independently administer drugs and order diagnostic tests, procedures, medical equipment and therapies as per institutional protocols. The postgraduate degree is stated to be registered as an additional qualification by the State Nursing Council. (p. -1)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00026",
+      "category": "2. Programme Details",
+      "title": "2. Programme Details",
+      "content": "Higher-study pathway: The programme description states that it leads to an M.Sc degree in critical care NP. No further higher-study pathway is specified. (p. 3)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00027",
+      "category": "3. Eligibility",
+      "title": "3. Eligibility",
+      "content": "3. Eligibility",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "3. Eligibility",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00028",
+      "category": "4. Admission Details",
+      "title": "4. Admission Details",
+      "content": "4. Admission Details",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "4. Admission Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00029",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "5. Institutions",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00030",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "Specific college / institution list: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00031",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "Institution type requirement: The parent hospital should be a tertiary care centre with a minimum of 200 beds. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00032",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "ICU requirement: The hospital should have a minimum of 4 ICUs: medical ICU, surgical ICU, cardio/cardiothoracic ICU and emergency care unit, with a minimum of 5 beds each and a total of 20 beds. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00033",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "ICU staffing: Every ICU should have a charge nurse with B.Sc or M.Sc qualification; nurse-patient ratio 1:1 for ventilated patients and 1:2 for the rest of ICU beds per shift; doctor-patient ratio can be 1:5; additional 45% staff towards leave reserve. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00034",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "Faculty / clinical staff: The document specifies clinical faculty requirements including full-time qualified GNM with 6 years critical care experience, or B.Sc with 2 years critical care experience, or M.Sc in specified specialties with one year critical care experience; one faculty for every 10 students. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00035",
+      "category": "5. Institutions",
+      "title": "5. Institutions",
+      "content": "Preceptor ratio: Nursing 1:10; Medical 1:10. (p. 4)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00036",
+      "category": "6. Registration",
+      "title": "6. Registration",
+      "content": "6. Registration",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "6. Registration",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00037",
+      "category": "6. Registration",
+      "title": "6. Registration",
+      "content": "Registration requirement after completion: On completion of the programme and registration with the respective State Nursing Council, the NP is permitted to independently administer drugs and order diagnostic tests, procedures, medical equipment and therapies as per institutional protocols. (p. 2)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "6. Registration",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00038",
+      "category": "6. Registration",
+      "title": "6. Registration",
+      "content": "Additional qualification: The document states that the postgraduate degree will be registered as an additional qualification by the State Nursing Council. (p. 3)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "6. Registration",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00039",
+      "category": "6. Registration",
+      "title": "6. Registration",
+      "content": "Post-course registration procedure: The detailed application procedure, forms, fees and timelines for State Nursing Council registration are not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "6. Registration",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00040",
+      "category": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "title": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "content": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00041",
+      "category": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "title": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "content": "Overall duration: Two years. (p. 3)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00042",
+      "category": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "title": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "content": "Annual schedule: Each year has 46 available weeks: 52 weeks minus 6 weeks for annual leave, casual leave and sick leave. Each year is stated as 46 weeks × 48 hours = 2208 hours. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00043",
+      "category": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "title": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "content": "Total programme hours: 4416 hours. (p. -1)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00044",
+      "category": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "title": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "content": "Total theory: 624 hours. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00045",
+      "category": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "title": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "content": "Total skill-lab: 240 hours. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00046",
+      "category": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "title": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "content": "Total clinical: 3552 hours. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00047",
+      "category": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "title": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "content": "Year I: 336 theory + 96 skill-lab + 1776 clinical = 2208 hours. (p. -1)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00048",
+      "category": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "title": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "content": "Year II: 288 theory + 144 skill-lab + 1776 clinical = 2208 hours. (p. -1)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00049",
+      "category": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "title": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "content": "Clinical residency: Minimum 48 hours per week is prescribed; the document states flexibility with different shifts and off followed by on-call duty. It also states 8 hours duty with one day off in a week and on-call duty once per week. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00050",
+      "category": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "title": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+      "content": "Note on the curriculum table: The course-hour and clinical-week figures above are transcribed from the PDF's curriculum table. The PDF's printed table contains the same totals shown above; no outside calculation has been used.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "7. Duration, Subjects, Curriculum and Hours — Detailed Extraction",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00051",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "Curriculum content by subject",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00052",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "I. Theoretical Basis for Advanced Practice Nursing — 40 hrs (pp. 20–21)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00053",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "Global health care challenges and trends; health care delivery system in India; national health planning and National Health Policy; health economics and health care financing; health information systems including nursing informatics; advanced nursing practice definition, scope, philosophy, accountability, roles and responsibilities; regulation/accreditation/credentialing and ethical dimensions; nurse practitioner roles, types, competencies and clinical settings; preceptorship; future challenges of NP practice; nursing theories applied to APN; nursing process applied to APN; self-learning assignments.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00054",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "II. Research Application and Evidence Based Practice in Critical Care — Theory 56 hrs + practical/lab/assignments 24 hrs; research practicum/dissertation 336 hrs / 7 weeks. (pp. 22–23)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00055",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "Research and advanced practice nursing; research agenda for APN practice; research methodology, designs, sampling, literature review, conceptual framework, data collection, analysis and reporting; writing for publication; evidence-based practice, barriers, strategies and ICU integration; systematic review; research proposal; manuscript preparation; dissertation.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00056",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "III. Advanced Skills in Leadership, Management and Teaching — Theory 56 hrs + practical/lab 24 hrs. (pp. 24–25)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00057",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "Leadership and management theories; management in critical care; stress and conflict management; quality improvement and audit; problem solving, critical thinking and decision making; communication; team building, mentoring and motivation; budgeting/resources/staffing; change and innovation; staff performance evaluation; competency-based and outcome-based education; teaching methods, media and evaluation; patient/staff education; advocacy.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00058",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "IV. Advanced Pathophysiology Applied to Critical Care — Theory 60 hrs. (pp. 26–29)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00059",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "Advanced pathophysiological processes related to cardiovascular, pulmonary, neurological, renal, gastrointestinal/hepatobiliary, endocrine, hematological and reproductive conditions, including critical illnesses and their physiological changes.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00060",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "V. Advanced Pharmacology Relevant to Critical Care Nursing — Theory 54 hrs. (pp. 30–34)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00061",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "Pharmacology in critical care; pharmacokinetics/pharmacodynamics; drug administration and safety; cardiovascular, pulmonary, neurological, nephrology, gastrointestinal, endocrine, hematology, skin, multisystem and infectious critical-care pharmacology; institutional protocols/standing orders for critical-care emergencies.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00062",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "VI. Advanced Health/Physical Assessment in Critical Care Nursing — Theory 70 hrs + practical/lab 46 hrs. (pp. 35–37)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00063",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "History taking and physical examination; cardiovascular, respiratory, neurological, renal, gastrointestinal, endocrine, hematological, integumentary, musculoskeletal, reproductive and sensory assessment; assessment of children and older adults; monitoring clinical parameters; ordering and interpretation of screening and diagnostic tests.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00064",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "VII. Foundations of Critical Care Nursing Practice — Theory 96 hrs + practical/skill lab 48 hrs. (pp. 39–44)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00065",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "Introduction to critical care nursing; ICU setup and personnel; holistic care; nursing process; ICU admission/progress and management; assessment, monitoring and evaluation of critically ill patients; CPR/BLS/ACLS; airway and ventilator support; circulation/perfusion; fluids/electrolytes; acid-base; thermoregulation; glycemic control; pain; psychosocial/spiritual issues; family education; nutrition; sleep; infection control; legal/ethical issues; quality assurance; evidence-based practice.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00066",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "VIII. Critical Care Nursing I — Theory 96 hrs + practical 48 hrs. (pp. 45–48)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00067",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "Introduction; cardiovascular alterations; pulmonary alterations; neurological alterations; nephrology alterations; gastrointestinal alterations; endocrine alterations, with assessment, diagnostic studies, therapeutic management and recent advances.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00068",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "IX. Critical Care Nursing II — Theory 96 hrs + practical 48 hrs. (pp. 49–52)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00069",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "Hematological alterations; skin alterations; multisystem alterations requiring critical care; specific infections in critical care; critical care in obstetrics; critical care in children; critical care in older adults; critical care in perianesthetic period; other special situations in critical care.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00070",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "Dissertation and Viva — Final examination table: 50 internal + 50 external. (pp. 5–7)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00071",
+      "category": "Curriculum content by subject",
+      "title": "Curriculum content by subject",
+      "content": "The document requires a research proposal by 6 months in the first year and final dissertation submission 6 months before completion of the second year. Research guide and committee requirements are also stated.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Curriculum content by subject",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00072",
+      "category": "8. Clinical / Practical Requirements",
+      "title": "8. Clinical / Practical Requirements",
+      "content": "8. Clinical / Practical Requirements",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "8. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00073",
+      "category": "8. Clinical / Practical Requirements",
+      "title": "8. Clinical / Practical Requirements",
+      "content": "Clinical component: The programme is a clinical residency with a major clinical practicum component. (p. -1)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "8. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00074",
+      "category": "8. Clinical / Practical Requirements",
+      "title": "8. Clinical / Practical Requirements",
+      "content": "Total clinical hours: 3552 hours. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "8. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00075",
+      "category": "8. Clinical / Practical Requirements",
+      "title": "8. Clinical / Practical Requirements",
+      "content": "Year I clinical: 1776 hours over 44 clinical weeks, excluding 2 weeks of introductory block classes and workshop. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "8. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00076",
+      "category": "8. Clinical / Practical Requirements",
+      "title": "8. Clinical / Practical Requirements",
+      "content": "Year II clinical: 1776 hours over 45 weeks, excluding one week of block classes. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "8. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00077",
+      "category": "8. Clinical / Practical Requirements",
+      "title": "8. Clinical / Practical Requirements",
+      "content": "Clinical placements — Year I: Medical ICU – 12 weeks; Surgical ICU – 12 weeks; Cardio/Cardiothoracic ICU – 8 weeks; Emergency Department – 6 weeks; Other ICUs (Neurology, Burns, Dialysis unit) – 6 weeks. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "8. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00078",
+      "category": "8. Clinical / Practical Requirements",
+      "title": "8. Clinical / Practical Requirements",
+      "content": "Clinical placements — Year II: Medical ICU – 12 weeks; Surgical ICU – 12 weeks; Cardio/Cardiothoracic ICU – 8 weeks; Emergency Department – 8 weeks; Other ICUs (Neurology, Burns, Dialysis unit) – 6 weeks. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "8. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00079",
+      "category": "8. Clinical / Practical Requirements",
+      "title": "8. Clinical / Practical Requirements",
+      "content": "Clinical posting duty: Minimum 48 hours/week; 8 hours duty with one day off in a week and on-call duty once per week. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "8. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00080",
+      "category": "8. Clinical / Practical Requirements",
+      "title": "8. Clinical / Practical Requirements",
+      "content": "Clinical teaching methods: Clinical conference; case/clinical presentation; in-depth drug study, presentation and report; nursing rounds; clinical seminars; journal clubs; case study/nursing process; advanced health assessment; faculty lecture in clinical area; directed reading; assignments; case study analysis; workshops. (p. -1)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "8. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00081",
+      "category": "8. Clinical / Practical Requirements",
+      "title": "8. Clinical / Practical Requirements",
+      "content": "Logbook: At the end of each clinical posting, the clinical logbook containing specific competencies/clinical skills and clinical requirements has to be signed by the preceptor every fortnight. (p. 10)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "8. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00082",
+      "category": "8. Clinical / Practical Requirements",
+      "title": "8. Clinical / Practical Requirements",
+      "content": "Clinical requirements appendix: The appendix lists clinical conference, case/clinical presentation, nursing rounds, clinical seminar, journal club, nursing process/care study report, advanced health assessment, faculty lecture, self-directed learning, written assignment, workshop and case study analysis. The number under each category is to be finalized based on the implementation plan of theory, practical and clinical. (p. -1)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "8. Clinical / Practical Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00083",
+      "category": "9. Examination Scheme",
+      "title": "9. Examination Scheme",
+      "content": "9. Examination Scheme",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "9. Examination Scheme",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00084",
+      "category": "9. Examination Scheme",
+      "title": "9. Examination Scheme",
+      "content": "Assessment types: Formative and summative assessment. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "9. Examination Scheme",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00085",
+      "category": "9. Examination Scheme",
+      "title": "9. Examination Scheme",
+      "content": "Assessment components: Logbook/competency list and clinical requirements counter; clinical performance evaluation; nursing process/care study report; case/clinical presentation; written assignments/term papers; seminar; final examination; test papers; OSCE/OSPE. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "9. Examination Scheme",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00086",
+      "category": "9. Examination Scheme",
+      "title": "9. Examination Scheme",
+      "content": "Table note: The table above reproduces the values visible in the PDF's “Scheme of Final Examination” tables. Blank cells in the source are shown as “—”; no missing mark was inferred.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "9. Examination Scheme",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00087",
+      "category": "10. Attendance and Passing Rules",
+      "title": "10. Attendance and Passing Rules",
+      "content": "10. Attendance and Passing Rules",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "10. Attendance and Passing Rules",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00088",
+      "category": "11. Dissertation / Research Requirements",
+      "title": "11. Dissertation / Research Requirements",
+      "content": "11. Dissertation / Research Requirements",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "11. Dissertation / Research Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00089",
+      "category": "11. Dissertation / Research Requirements",
+      "title": "11. Dissertation / Research Requirements",
+      "content": "Research proposal: By 6 months in the first year. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "11. Dissertation / Research Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00090",
+      "category": "11. Dissertation / Research Requirements",
+      "title": "11. Dissertation / Research Requirements",
+      "content": "Final dissertation submission: 6 months before completion of the second year. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "11. Dissertation / Research Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00091",
+      "category": "11. Dissertation / Research Requirements",
+      "title": "11. Dissertation / Research Requirements",
+      "content": "Main guide: Nursing faculty with 3 years' experience teaching the NP programme. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "11. Dissertation / Research Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00092",
+      "category": "11. Dissertation / Research Requirements",
+      "title": "11. Dissertation / Research Requirements",
+      "content": "Co-guide: Medical preceptor. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "11. Dissertation / Research Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00093",
+      "category": "11. Dissertation / Research Requirements",
+      "title": "11. Dissertation / Research Requirements",
+      "content": "Guide-student ratio: 1:5. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "11. Dissertation / Research Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00094",
+      "category": "11. Dissertation / Research Requirements",
+      "title": "11. Dissertation / Research Requirements",
+      "content": "Research committee: Separate research committee in the college/hospital; minimum 5 members with principal or CNO-MScN. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "11. Dissertation / Research Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00095",
+      "category": "11. Dissertation / Research Requirements",
+      "title": "11. Dissertation / Research Requirements",
+      "content": "Ethical clearance: To be obtained by the hospital ethics committee. (p. 5)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "11. Dissertation / Research Requirements",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00096",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "12. Missing Information",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00097",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "Academic year / admission cycle.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00098",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "Tamil Nadu-specific applicability or adoption.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00099",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "Specific awarding university / board.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00100",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "Required B.Sc subjects.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00101",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "Age requirement.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00102",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "State / domicile requirement.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00103",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "Community / category / reservation rules.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00104",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "Application start and end dates.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00105",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "Entrance examination name, date and application procedure.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00106",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "Interview date and counselling schedule.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00107",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "Application fee.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00108",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "Quota / reservation rules.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00109",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "College-wise institution list and seat matrix.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00110",
+      "category": "12. Missing Information",
+      "title": "12. Missing Information",
+      "content": "Detailed State Nursing Council registration procedure, fee and timeline after completion.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "12. Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00111",
+      "category": "13. Source Integrity / Separation Note",
+      "title": "13. Source Integrity / Separation Note",
+      "content": "13. Source Integrity / Separation Note",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "13. Source Integrity / Separation Note",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00112",
+      "category": "13. Source Integrity / Separation Note",
+      "title": "13. Source Integrity / Separation Note",
+      "content": "Source used: Only the attached “NP CRITICAL CARE REGULATIONS(2).pdf”, a 69-page Indian Nursing Council document titled “Syllabus & Regulations — Post Graduate Residency Program — Nurse Practitioner in Critical Care.” (pp. 1–2)",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "13. Source Integrity / Separation Note",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00113",
+      "category": "13. Source Integrity / Separation Note",
+      "title": "13. Source Integrity / Separation Note",
+      "content": "Important for the Tamil Nadu dataset: This PDF is an INC Nurse Practitioner in Critical Care syllabus/regulation document. It is not a Tamil Nadu 2026–27 admission prospectus. Therefore, the extracted duration, curriculum, clinical hours, examination, attendance and passing rules should be stored as INC/India programme-level source data and should not be presented as Tamil Nadu-specific admission rules unless a separate Tamil Nadu official source explicitly adopts or states them.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "13. Source Integrity / Separation Note",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00114",
+      "category": "13. Source Integrity / Separation Note",
+      "title": "13. Source Integrity / Separation Note",
+      "content": "No outside data was added. Fields not supported by this PDF are explicitly marked as not specified.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "13. Source Integrity / Separation Note",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00115",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 1",
+      "content": "Requirement: Nationality | What the PDF states: Not specified in this document. | Page: —",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Requirement": "Nationality",
+        "What the PDF states": "Not specified in this document.",
+        "Page": "—"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00116",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 2",
+      "content": "Requirement: Qualifying qualification | What the PDF states: Registered B.Sc nurse. | Page: p. 4",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Requirement": "Qualifying qualification",
+        "What the PDF states": "Registered B.Sc nurse.",
+        "Page": "p. 4"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00117",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 3",
+      "content": "Requirement: B.Sc recognition | What the PDF states: B.Sc must have been undergone in an institution recognized by the Indian Nursing Council. | Page: p. 5",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Requirement": "B.Sc recognition",
+        "What the PDF states": "B.Sc must have been undergone in an institution recognized by the Indian Nursing Council.",
+        "Page": "p. 5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00118",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 4",
+      "content": "Requirement: Minimum marks | What the PDF states: Not less than 55% aggregate marks in the B.Sc programme. | Page: p. 5",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Requirement": "Minimum marks",
+        "What the PDF states": "Not less than 55% aggregate marks in the B.Sc programme.",
+        "Page": "p. 5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00119",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 5",
+      "content": "Requirement: Clinical experience | What the PDF states: Minimum one year clinical experience; preferably in any critical care setting prior to enrollment. | Page: p. 4",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Requirement": "Clinical experience",
+        "What the PDF states": "Minimum one year clinical experience; preferably in any critical care setting prior to enrollment.",
+        "Page": "p. 4"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00120",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 6",
+      "content": "Requirement: Age | What the PDF states: Not specified in this document. | Page: —",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Requirement": "Age",
+        "What the PDF states": "Not specified in this document.",
+        "Page": "—"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00121",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 7",
+      "content": "Requirement: State / domicile | What the PDF states: Not specified in this document. | Page: —",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Requirement": "State / domicile",
+        "What the PDF states": "Not specified in this document.",
+        "Page": "—"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00122",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 8",
+      "content": "Requirement: Community / category | What the PDF states: Not specified in this document. | Page: —",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Requirement": "Community / category",
+        "What the PDF states": "Not specified in this document.",
+        "Page": "—"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00123",
+      "category": "Structured Table Data",
+      "title": "Table 1 — Row 9",
+      "content": "Requirement: Entrance selection | What the PDF states: Merit of an entrance examination and interview held by the competent authority. | Page: p. 5",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null,
+        "table_number": 1,
+        "row_number": 9
+      },
+      "structured_data": {
+        "Requirement": "Entrance selection",
+        "What the PDF states": "Merit of an entrance examination and interview held by the competent authority.",
+        "Page": "p. 5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00124",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 1",
+      "content": "Field: Academic year | PDF-only extraction: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Field": "Academic year",
+        "PDF-only extraction": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00125",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 2",
+      "content": "Field: Programme | PDF-only extraction: Nurse Practitioner in Critical Care.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Field": "Programme",
+        "PDF-only extraction": "Nurse Practitioner in Critical Care."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00126",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 3",
+      "content": "Field: State | PDF-only extraction: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Field": "State",
+        "PDF-only extraction": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00127",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 4",
+      "content": "Field: Admission / competent authority | PDF-only extraction: A competent authority is mentioned for the entrance examination and interview; the specific authority is not named in the document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Field": "Admission / competent authority",
+        "PDF-only extraction": "A competent authority is mentioned for the entrance examination and interview; the specific authority is not named in the document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00128",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 5",
+      "content": "Field: Entrance examination | PDF-only extraction: Entrance examination is required; name of the examination is not specified.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Field": "Entrance examination",
+        "PDF-only extraction": "Entrance examination is required; name of the examination is not specified."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00129",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 6",
+      "content": "Field: Application start date | PDF-only extraction: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Field": "Application start date",
+        "PDF-only extraction": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00130",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 7",
+      "content": "Field: Application end date | PDF-only extraction: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Field": "Application end date",
+        "PDF-only extraction": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00131",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 8",
+      "content": "Field: Exam date | PDF-only extraction: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Field": "Exam date",
+        "PDF-only extraction": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00132",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 9",
+      "content": "Field: Interview date | PDF-only extraction: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 9
+      },
+      "structured_data": {
+        "Field": "Interview date",
+        "PDF-only extraction": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00133",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 10",
+      "content": "Field: Counselling dates | PDF-only extraction: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 10
+      },
+      "structured_data": {
+        "Field": "Counselling dates",
+        "PDF-only extraction": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00134",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 11",
+      "content": "Field: Application fee | PDF-only extraction: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 11
+      },
+      "structured_data": {
+        "Field": "Application fee",
+        "PDF-only extraction": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00135",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 12",
+      "content": "Field: Quota / reservation | PDF-only extraction: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 12
+      },
+      "structured_data": {
+        "Field": "Quota / reservation",
+        "PDF-only extraction": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00136",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 13",
+      "content": "Field: Rounds | PDF-only extraction: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 13
+      },
+      "structured_data": {
+        "Field": "Rounds",
+        "PDF-only extraction": "Not specified in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00137",
+      "category": "Structured Table Data",
+      "title": "Table 2 — Row 14",
+      "content": "Field: Required admission documents | PDF-only extraction: Not specified as an admission-document list in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null,
+        "table_number": 2,
+        "row_number": 14
+      },
+      "structured_data": {
+        "Field": "Required admission documents",
+        "PDF-only extraction": "Not specified as an admission-document list in this document."
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00138",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 1",
+      "content": "Year: I | Course / subject: Theoretical Basis for Advanced Practice Nursing | Theory: 40 hrs | Skill lab: 24 hrs | Clinical: — | Source: pp. 8, 11–14",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Year": "I",
+        "Course / subject": "Theoretical Basis for Advanced Practice Nursing",
+        "Theory": "40 hrs",
+        "Skill lab": "24 hrs",
+        "Clinical": "—",
+        "Source": "pp. 8, 11–14"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00139",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 2",
+      "content": "Year: I | Course / subject: Research Application and Evidence Based Practice in Critical Care | Theory: 56 hrs | Skill lab: 24 hrs | Clinical: 336 hrs / 7 wks | Source: pp. 8, 11–14",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Year": "I",
+        "Course / subject": "Research Application and Evidence Based Practice in Critical Care",
+        "Theory": "56 hrs",
+        "Skill lab": "24 hrs",
+        "Clinical": "336 hrs / 7 wks",
+        "Source": "pp. 8, 11–14"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00140",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 3",
+      "content": "Year: I | Course / subject: Advanced Skills in Leadership, Management and Teaching | Theory: 56 hrs | Skill lab: 24 hrs | Clinical: 184 hrs / 4 wks | Source: pp. 8, 11–14",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Year": "I",
+        "Course / subject": "Advanced Skills in Leadership, Management and Teaching",
+        "Theory": "56 hrs",
+        "Skill lab": "24 hrs",
+        "Clinical": "184 hrs / 4 wks",
+        "Source": "pp. 8, 11–14"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00141",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 4",
+      "content": "Year: I | Course / subject: Advanced Pathophysiology Applied to Critical Care | Theory: 60 hrs | Skill lab: — | Clinical: 336 hrs / 7 wks | Source: pp. 8, 11–14",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Year": "I",
+        "Course / subject": "Advanced Pathophysiology Applied to Critical Care",
+        "Theory": "60 hrs",
+        "Skill lab": "—",
+        "Clinical": "336 hrs / 7 wks",
+        "Source": "pp. 8, 11–14"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00142",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 5",
+      "content": "Year: I | Course / subject: Advanced Pharmacology Applied to Critical Care | Theory: 54 hrs | Skill lab: — | Clinical: 336 hrs / 7 wks | Source: pp. 8, 11–14",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Year": "I",
+        "Course / subject": "Advanced Pharmacology Applied to Critical Care",
+        "Theory": "54 hrs",
+        "Skill lab": "—",
+        "Clinical": "336 hrs / 7 wks",
+        "Source": "pp. 8, 11–14"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00143",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 6",
+      "content": "Year: I | Course / subject: Advanced Health/Physical Assessment | Theory: 70 hrs | Skill lab: 40 hrs | Clinical: 576 hrs / 12 wks | Source: pp. 8, 11–14",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Year": "I",
+        "Course / subject": "Advanced Health/Physical Assessment",
+        "Theory": "70 hrs",
+        "Skill lab": "40 hrs",
+        "Clinical": "576 hrs / 12 wks",
+        "Source": "pp. 8, 11–14"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00144",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 7",
+      "content": "Year: II | Course / subject: Foundations of Critical Care Nursing Practice | Theory: 96 hrs | Skill lab: 48 hrs | Clinical: 552 hrs / 11 wks | Source: pp. 8, 14",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Year": "II",
+        "Course / subject": "Foundations of Critical Care Nursing Practice",
+        "Theory": "96 hrs",
+        "Skill lab": "48 hrs",
+        "Clinical": "552 hrs / 11 wks",
+        "Source": "pp. 8, 14"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00145",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 8",
+      "content": "Year: II | Course / subject: Critical Care Nursing I | Theory: 96 hrs | Skill lab: 48 hrs | Clinical: 552 hrs / 13 wks | Source: pp. 8, 14",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Year": "II",
+        "Course / subject": "Critical Care Nursing I",
+        "Theory": "96 hrs",
+        "Skill lab": "48 hrs",
+        "Clinical": "552 hrs / 13 wks",
+        "Source": "pp. 8, 14"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00146",
+      "category": "Structured Table Data",
+      "title": "Table 3 — Row 9",
+      "content": "Year: II | Course / subject: Critical Care Nursing II | Theory: 96 hrs | Skill lab: 48 hrs | Clinical: 644 hrs / 13 wks | Source: pp. 8, 14",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null,
+        "table_number": 3,
+        "row_number": 9
+      },
+      "structured_data": {
+        "Year": "II",
+        "Course / subject": "Critical Care Nursing II",
+        "Theory": "96 hrs",
+        "Skill lab": "48 hrs",
+        "Clinical": "644 hrs / 13 wks",
+        "Source": "pp. 8, 14"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00147",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 1",
+      "content": "Year: I | Course: Theoretical Basis for Advanced Practice Nursing | Theory hours: 3 hrs | Theory Internal: 50 | Theory External: — | Practical hours: — | Practical Internal: — | Practical External: —",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 1
+      },
+      "structured_data": {
+        "Year": "I",
+        "Course": "Theoretical Basis for Advanced Practice Nursing",
+        "Theory hours": "3 hrs",
+        "Theory Internal": "50",
+        "Theory External": "—",
+        "Practical hours": "—",
+        "Practical Internal": "—",
+        "Practical External": "—"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00148",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 2",
+      "content": "Year: I | Course: Research Application and Evidence Based Practice in Critical Care | Theory hours: 3 hrs | Theory Internal: 30 | Theory External: 70 | Practical hours: — | Practical Internal: — | Practical External: —",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 2
+      },
+      "structured_data": {
+        "Year": "I",
+        "Course": "Research Application and Evidence Based Practice in Critical Care",
+        "Theory hours": "3 hrs",
+        "Theory Internal": "30",
+        "Theory External": "70",
+        "Practical hours": "—",
+        "Practical Internal": "—",
+        "Practical External": "—"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00149",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 3",
+      "content": "Year: I | Course: Advanced Skills in Leadership, Management and Teaching Skills | Theory hours: 3 hrs | Theory Internal: 30 | Theory External: 70 | Practical hours: — | Practical Internal: — | Practical External: —",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 3
+      },
+      "structured_data": {
+        "Year": "I",
+        "Course": "Advanced Skills in Leadership, Management and Teaching Skills",
+        "Theory hours": "3 hrs",
+        "Theory Internal": "30",
+        "Theory External": "70",
+        "Practical hours": "—",
+        "Practical Internal": "—",
+        "Practical External": "—"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00150",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 4",
+      "content": "Year: I | Course: Advanced Pathophysiology & Advanced Pharmacology relevant to Critical Care | Theory hours: 3 hrs | Theory Internal: 30 | Theory External: 70 | Practical hours: — | Practical Internal: — | Practical External: —",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 4
+      },
+      "structured_data": {
+        "Year": "I",
+        "Course": "Advanced Pathophysiology & Advanced Pharmacology relevant to Critical Care",
+        "Theory hours": "3 hrs",
+        "Theory Internal": "30",
+        "Theory External": "70",
+        "Practical hours": "—",
+        "Practical Internal": "—",
+        "Practical External": "—"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00151",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 5",
+      "content": "Year: I | Course: Advanced Health/Physical Assessment | Theory hours: 3 hrs | Theory Internal: 30 | Theory External: 70 | Practical hours: — | Practical Internal: 50 | Practical External: 50",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 5
+      },
+      "structured_data": {
+        "Year": "I",
+        "Course": "Advanced Health/Physical Assessment",
+        "Theory hours": "3 hrs",
+        "Theory Internal": "30",
+        "Theory External": "70",
+        "Practical hours": "—",
+        "Practical Internal": "50",
+        "Practical External": "50"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00152",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 6",
+      "content": "Year: II | Course: Foundations of Critical Care Nursing Practice | Theory hours: 3 hrs | Theory Internal: 30 | Theory External: 70 | Practical hours: — | Practical Internal: 100 | Practical External: 100",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 6
+      },
+      "structured_data": {
+        "Year": "II",
+        "Course": "Foundations of Critical Care Nursing Practice",
+        "Theory hours": "3 hrs",
+        "Theory Internal": "30",
+        "Theory External": "70",
+        "Practical hours": "—",
+        "Practical Internal": "100",
+        "Practical External": "100"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00153",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 7",
+      "content": "Year: II | Course: Critical Care Nursing I | Theory hours: 3 hrs | Theory Internal: 30 | Theory External: 70 | Practical hours: — | Practical Internal: 100 | Practical External: 100",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 7
+      },
+      "structured_data": {
+        "Year": "II",
+        "Course": "Critical Care Nursing I",
+        "Theory hours": "3 hrs",
+        "Theory Internal": "30",
+        "Theory External": "70",
+        "Practical hours": "—",
+        "Practical Internal": "100",
+        "Practical External": "100"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00154",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 8",
+      "content": "Year: II | Course: Critical Care Nursing II | Theory hours: 3 hrs | Theory Internal: 30 | Theory External: 70 | Practical hours: — | Practical Internal: 100 | Practical External: 100",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 8
+      },
+      "structured_data": {
+        "Year": "II",
+        "Course": "Critical Care Nursing II",
+        "Theory hours": "3 hrs",
+        "Theory Internal": "30",
+        "Theory External": "70",
+        "Practical hours": "—",
+        "Practical Internal": "100",
+        "Practical External": "100"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00155",
+      "category": "Structured Table Data",
+      "title": "Table 4 — Row 9",
+      "content": "Year: II | Course: Dissertation and Viva | Theory hours: 3 hrs | Theory Internal: 50 | Theory External: 50 | Practical hours: — | Practical Internal: — | Practical External: —",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null,
+        "table_number": 4,
+        "row_number": 9
+      },
+      "structured_data": {
+        "Year": "II",
+        "Course": "Dissertation and Viva",
+        "Theory hours": "3 hrs",
+        "Theory Internal": "50",
+        "Theory External": "50",
+        "Practical hours": "—",
+        "Practical Internal": "—",
+        "Practical External": "—"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00156",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 1",
+      "content": "column_1: Rule | column_2: PDF statement | column_3: Page",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 1
+      },
+      "structured_data": {
+        "column_1": "Rule",
+        "column_2": "PDF statement",
+        "column_3": "Page"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00157",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 2",
+      "content": "column_1: Attendance | column_2: Theory, practical and clinical – 100%. | column_3: p. 5 / p. 12",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 2
+      },
+      "structured_data": {
+        "column_1": "Attendance",
+        "column_2": "Theory, practical and clinical – 100%.",
+        "column_3": "p. 5 / p. 12"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00158",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 3",
+      "content": "column_1: Eligibility for examination | column_2: Attendance is stated as 100% for theory, practical and clinical. | column_3: p. 5",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 3
+      },
+      "structured_data": {
+        "column_1": "Eligibility for examination",
+        "column_2": "Attendance is stated as 100% for theory, practical and clinical.",
+        "column_3": "p. 5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00159",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 4",
+      "content": "column_1: Pass mark | column_2: 50% pass in theory and Clinical Practicum. | column_3: p. 5",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 4
+      },
+      "structured_data": {
+        "column_1": "Pass mark",
+        "column_2": "50% pass in theory and Clinical Practicum.",
+        "column_3": "p. 5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00160",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 5",
+      "content": "column_1: Failure | column_2: If a candidate fails in theory or practical, he/she has to reappear for the paper in which he/she has failed. | column_3: p. 5",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 5
+      },
+      "structured_data": {
+        "column_1": "Failure",
+        "column_2": "If a candidate fails in theory or practical, he/she has to reappear for the paper in which he/she has failed.",
+        "column_3": "p. 5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00161",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 6",
+      "content": "column_1: Maximum attempts | column_2: 2. | column_3: p. 5",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 6
+      },
+      "structured_data": {
+        "column_1": "Maximum attempts",
+        "column_2": "2.",
+        "column_3": "p. 5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00162",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 7",
+      "content": "column_1: Maximum completion period | column_2: 4 years. | column_3: p. 5",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 7
+      },
+      "structured_data": {
+        "column_1": "Maximum completion period",
+        "column_2": "4 years.",
+        "column_3": "p. 5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00163",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 8",
+      "content": "column_1: Result classification | column_2: Distinction: 75% and above; First Division: 60–74%; Second Division: 50–59%. | column_3: p. 5",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 8
+      },
+      "structured_data": {
+        "column_1": "Result classification",
+        "column_2": "Distinction: 75% and above; First Division: 60–74%; Second Division: 50–59%.",
+        "column_3": "p. 5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00164",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 9",
+      "content": "column_1: Rank | column_2: For declaring the rank, aggregate of two years marks will be considered. | column_3: p. 5",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 9
+      },
+      "structured_data": {
+        "column_1": "Rank",
+        "column_2": "For declaring the rank, aggregate of two years marks will be considered.",
+        "column_3": "p. 5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00165",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 10",
+      "content": "column_1: Examiner | column_2: One internal and one external examiner; examiner should be MSc faculty teaching the NP programme with minimum two years of experience. | column_3: p. 5",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 10
+      },
+      "structured_data": {
+        "column_1": "Examiner",
+        "column_2": "One internal and one external examiner; examiner should be MSc faculty teaching the NP programme with minimum two years of experience.",
+        "column_3": "p. 5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00166",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 11",
+      "content": "column_1: Examination venue | column_2: Examination should be held in the clinical area only. | column_3: p. 5",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 11
+      },
+      "structured_data": {
+        "column_1": "Examination venue",
+        "column_2": "Examination should be held in the clinical area only.",
+        "column_3": "p. 5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00167",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 12",
+      "content": "column_1: Students per day | column_2: Maximum 5 students per day. | column_3: p. 5",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 12
+      },
+      "structured_data": {
+        "column_1": "Students per day",
+        "column_2": "Maximum 5 students per day.",
+        "column_3": "p. 5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    },
+    {
+      "id": "NPCC00168",
+      "category": "Structured Table Data",
+      "title": "Table 5 — Row 13",
+      "content": "column_1: Practicum examination | column_2: 6 hours of examination per student. | column_3: p. 5",
+      "keywords": [],
+      "source": {
+        "file_name": "NP_Critical_Care_PDF_Only_Final_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null,
+        "table_number": 5,
+        "row_number": 13
+      },
+      "structured_data": {
+        "column_1": "Practicum examination",
+        "column_2": "6 hours of examination per student.",
+        "column_3": "p. 5"
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Nurse Practitioner in Critical Care",
+        "dataset_scope": "INC/India programme-level source"
+      }
+    }
+  ]
+}

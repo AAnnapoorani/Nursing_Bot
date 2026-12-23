@@ -1,0 +1,160 @@
+{
+  "knowledge_base": "TNNMC NOC and Foreign Verification RAG Knowledge Base",
+  "schema_version": "1.0",
+  "source_document": "Noc and Foregin Verification Update doc.docx",
+  "document_title": "Source Tracker – TNNMC Circular: NOC and Foreign Verification Update",
+  "dataset_scope": {
+    "issuer": "Tamil Nadu Nurses and Midwives Council (TNNMC)",
+    "jurisdiction": "Tamil Nadu",
+    "topic": [
+      "Registration",
+      "NOC",
+      "Foreign Verification",
+      "Renewal",
+      "CNE",
+      "IMS",
+      "online services"
+    ],
+    "circular_date": "2026-07-23",
+    "tracker_saved_date": "2026-10-06"
+  },
+  "source_integrity_note": "This JSON is based only on the uploaded source-tracker document. The document reports a temporary service delay during a TNNMC software revamp; it does not provide detailed NOC or Foreign Verification steps and does not establish the circular's current status after 23/07/2026.",
+  "rag_ingestion_notes": [
+    "Keep this record time-sensitive; verify the TNNMC portal for newer circulars before answering current-status questions.",
+    "Do not present the temporary software-revamp delay as a permanent policy.",
+    "The detailed NOC and Foreign Verification procedure is stated to be behind login on the TNNMC portal and is not included in this document.",
+    "The tracker saved date is not the circular's publication date or proof of current validity."
+  ],
+  "record_count": 5,
+  "records": [
+    {
+      "id": "TNNMCNOC00001",
+      "category": "source_tracker",
+      "title": "TNNMC circular source details",
+      "content": "Source Tracker – TNNMC Circular. Source URL: https://tamilnadunursingcouncil.com/#/home/circular:~:text=CIRCULAR%20%E2%80%93%20Date%3A%2023,Sd/%2D%20REGISTRAR%2C%20TNNMC. Date saved to tracker: 06/10/2026. Issuer: Registrar, Tamil Nadu Nurses and Midwives Council (TNNMC). Circular date: 23/07/2026.",
+      "keywords": [
+        "TNNMC",
+        "circular",
+        "source tracker",
+        "registrar",
+        "23/07/2026"
+      ],
+      "source": {
+        "file_name": "Noc and Foregin Verification Update doc.docx",
+        "section": "Source Tracker – TNNMC Circular",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_metadata",
+        "verification_status": "source_extracted",
+        "jurisdiction": "Tamil Nadu",
+        "topic": "NOC and Foreign Verification"
+      }
+    },
+    {
+      "id": "TNNMCNOC00002",
+      "category": "circular_notification",
+      "title": "Temporary delays during TNNMC software revamp",
+      "content": "23/07/2026 – Registrar, TNNMC: The Council is revamping its software, so queries about Registration, NOC, Foreign Verification, Renewal, CNE, IMS, and other online services may take longer than usual to resolve. The Council expressed regret for the inconvenience and asked institutions, nurses, and nursing students for patience while the system is improved and normal service is restored.",
+      "keywords": [
+        "registration",
+        "NOC",
+        "foreign verification",
+        "renewal",
+        "CNE",
+        "IMS",
+        "software revamp",
+        "processing delay"
+      ],
+      "source": {
+        "file_name": "Noc and Foregin Verification Update doc.docx",
+        "section": "Relevant Notifications",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "notification",
+        "verification_status": "source_extracted",
+        "jurisdiction": "Tamil Nadu",
+        "issuer": "Registrar, TNNMC",
+        "circular_date": "2026-07-23",
+        "temporal_status": "time_sensitive_temporary_notice"
+      }
+    },
+    {
+      "id": "TNNMCNOC00003",
+      "category": "source_limitation",
+      "title": "Circular status must be checked for updates",
+      "content": "The source tracker states that the notification status is as of 23/07/2026 and instructs readers to check the TNNMC site for the latest. This circular describes a temporary service situation and should not be presented as a permanent rule. If TNNMC later publishes a newer circular stating that services are back to normal, this notification should be replaced or updated.",
+      "keywords": [
+        "current status",
+        "temporary notice",
+        "latest circular",
+        "update",
+        "service restoration"
+      ],
+      "source": {
+        "file_name": "Noc and Foregin Verification Update doc.docx",
+        "section": "Relevant Notifications",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "source_limitation",
+        "verification_status": "source_extracted",
+        "jurisdiction": "Tamil Nadu",
+        "temporal_status": "requires_current_verification"
+      }
+    },
+    {
+      "id": "TNNMCNOC00004",
+      "category": "procedure_reference",
+      "title": "NOC and Foreign Verification procedure",
+      "content": "The detailed procedure for NOC and Foreign Verification is on the TNNMC online portal and requires login. The circular dated 23/07/2026 says processing may be delayed during a software revamp. The uploaded document does not provide the detailed step-by-step procedure.",
+      "keywords": [
+        "NOC",
+        "foreign verification",
+        "online portal",
+        "login",
+        "procedure",
+        "processing delay"
+      ],
+      "source": {
+        "file_name": "Noc and Foregin Verification Update doc.docx",
+        "section": "NOC and Foreign Verification",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "procedure_reference",
+        "verification_status": "source_extracted",
+        "jurisdiction": "Tamil Nadu",
+        "temporal_status": "requires_current_verification"
+      }
+    },
+    {
+      "id": "TNNMCNOC00005",
+      "category": "tracker_note",
+      "title": "Meaning of tracker saved date",
+      "content": "The date saved to tracker is 06/10/2026. This records when the notification was added to the tracker; it does not indicate that the circular remains current after 23/07/2026.",
+      "keywords": [
+        "saved date",
+        "tracker",
+        "circular date",
+        "current status"
+      ],
+      "source": {
+        "file_name": "Noc and Foregin Verification Update doc.docx",
+        "section": "Tracker Use Note",
+        "page_number": 1
+      },
+      "metadata": {
+        "language": "English",
+        "content_type": "tracker_note",
+        "verification_status": "source_extracted",
+        "jurisdiction": "Tamil Nadu"
+      }
+    }
+  ]
+}

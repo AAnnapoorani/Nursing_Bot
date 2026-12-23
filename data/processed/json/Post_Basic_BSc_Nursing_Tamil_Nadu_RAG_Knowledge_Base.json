@@ -1,0 +1,3976 @@
+{
+  "knowledge_base": "Tamil Nadu Post Basic B.Sc. Nursing RAG Knowledge Base",
+  "schema_version": "1.0",
+  "source_document": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+  "document_title": "Post Basic B.Sc. Degree Course in Nursing — PDF-Only Extraction",
+  "dataset_scope": {
+    "programme": "Post Basic B.Sc. Degree Course in Nursing",
+    "state_context": "Tamil Nadu",
+    "requested_academic_year": "2026-2027",
+    "source_regulation_year": "2010-2011",
+    "scope_warning": "The source does not establish 2026-2027 admission rules or dates. Keep these regulations distinct from current-year admission notifications."
+  },
+  "source_integrity_note": "Records are extracted from the uploaded DOCX only. No outside facts have been added. Details absent from the source remain unspecified; page numbers are null where record-level mapping is not reliable.",
+  "rag_ingestion_notes": [
+    "Use source and metadata fields to preserve traceability.",
+    "Do not treat the requested academic year as the source regulation year.",
+    "Do not infer college lists, seat matrices, application dates, entrance exams, or counselling schedules absent from the source.",
+    "The source includes curriculum, subject hours, examination schemes, attendance and passing rules.",
+    "Repeated source information may appear in multiple records; record_count is not a count of unique facts."
+  ],
+  "record_count": 163,
+  "records": [
+    {
+      "id": "PBBSCN00001",
+      "category": "document_content",
+      "title": "Tamil Nadu | Requested academic year: 2026-27",
+      "content": "Tamil Nadu | Requested academic year: 2026-27",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "General",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00002",
+      "category": "source_scope",
+      "title": "Source-control statement",
+      "content": "Source-control statement: This document uses only the uploaded PDF. The PDF is titled “REGULATION AND SYLLABUS FOR POST BASIC B.Sc DEGREE COURSE IN NURSING 2010–2011” and is issued by The Tamil Nadu Dr.M.G.R. Medical University, Chennai. The regulations state that they come into force from the academic year 2010-2011 onwards. Therefore, 2026-27 is not stated in the PDF and is not treated as the source academic year. (pp. 1-2, 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "General",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00003",
+      "category": "document_content",
+      "title": "Source link: Not specified in this document.",
+      "content": "Source link: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "General",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00004",
+      "category": "document_content",
+      "title": "Programme: Post Basic B.Sc. Degree Course in Nursing. (pp. 1-2, 6)",
+      "content": "Programme: Post Basic B.Sc. Degree Course in Nursing. (pp. 1-2, 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "General",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00005",
+      "category": "document_content",
+      "title": "State: Tamil Nadu is stated in the University name and the Tamil Nadu Nursing Council requirement. (pp. 1, 6)",
+      "content": "State: Tamil Nadu is stated in the University name and the Tamil Nadu Nursing Council requirement. (pp. 1, 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "General",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00006",
+      "category": "document_content",
+      "title": "PDF academic year: 2010-2011. (pp. 1-2, 6)",
+      "content": "PDF academic year: 2010-2011. (pp. 1-2, 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "General",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00007",
+      "category": "document_content",
+      "title": "Requested academic year 2026-27: Not specified in this document.",
+      "content": "Requested academic year 2026-27: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "General",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00008",
+      "category": "section_heading",
+      "title": "1. Student Qualification Details",
+      "content": "1. Student Qualification Details",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "1. Student Qualification Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00009",
+      "category": "section_heading",
+      "title": "2. Programme Details",
+      "content": "2. Programme Details",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "2. Programme Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00010",
+      "category": "section_heading",
+      "title": "Course of Instruction — Subjects and Hours",
+      "content": "Course of Instruction — Subjects and Hours",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Course of Instruction — Subjects and Hours",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00011",
+      "category": "section_heading",
+      "title": "Curriculum / Syllabus Details Extracted from the PDF",
+      "content": "Curriculum / Syllabus Details Extracted from the PDF",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Curriculum / Syllabus Details Extracted from the PDF",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00012",
+      "category": "section_heading",
+      "title": "3. Eligibility",
+      "content": "3. Eligibility",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "3. Eligibility",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00013",
+      "category": "section_heading",
+      "title": "4. Admission Details",
+      "content": "4. Admission Details",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "4. Admission Details",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00014",
+      "category": "section_heading",
+      "title": "5. Institutions",
+      "content": "5. Institutions",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00015",
+      "category": "document_content",
+      "title": "The PDF does not list college names, government/private type, district-wise colleges, university-wise college lists, or",
+      "content": "The PDF does not list college names, government/private type, district-wise colleges, university-wise college lists, or college-specific seat matrices.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00016",
+      "category": "document_content",
+      "title": "College name: Not specified in this document.",
+      "content": "College name: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00017",
+      "category": "document_content",
+      "title": "Type (government/private): Not specified in this document.",
+      "content": "Type (government/private): Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00018",
+      "category": "document_content",
+      "title": "University: Not specified in this document.",
+      "content": "University: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00019",
+      "category": "document_content",
+      "title": "District: Not specified in this document.",
+      "content": "District: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00020",
+      "category": "document_content",
+      "title": "College-specific programme: Not specified in this document.",
+      "content": "College-specific programme: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00021",
+      "category": "document_content",
+      "title": "College-specific seats: Not specified in this document.",
+      "content": "College-specific seats: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00022",
+      "category": "document_content",
+      "title": "Institution reference in the regulations: The document refers to affiliated Nursing colleges/institutions of the Univers",
+      "content": "Institution reference in the regulations: The document refers to affiliated Nursing colleges/institutions of the University but does not provide a college list. (pp. 7, 16)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "5. Institutions",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00023",
+      "category": "section_heading",
+      "title": "6. Registration",
+      "content": "6. Registration",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "6. Registration",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00024",
+      "category": "section_heading",
+      "title": "Examination Scheme",
+      "content": "Examination Scheme",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Examination Scheme",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00025",
+      "category": "section_heading",
+      "title": "Attendance and Passing Rules",
+      "content": "Attendance and Passing Rules",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Attendance and Passing Rules",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00026",
+      "category": "section_heading",
+      "title": "Missing Information",
+      "content": "Missing Information",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00027",
+      "category": "document_content",
+      "title": "Source link / official URL: Not specified in this document.",
+      "content": "Source link / official URL: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00028",
+      "category": "document_content",
+      "title": "Academic year 2026-27: Not specified in this document; the PDF states 2010-2011. (p. 6)",
+      "content": "Academic year 2026-27: Not specified in this document; the PDF states 2010-2011. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00029",
+      "category": "document_content",
+      "title": "Required 10+2 subjects: Not specified in this document.",
+      "content": "Required 10+2 subjects: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00030",
+      "category": "document_content",
+      "title": "Minimum qualifying marks for the entry qualification: Not specified in this document.",
+      "content": "Minimum qualifying marks for the entry qualification: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00031",
+      "category": "document_content",
+      "title": "Application start date: Not specified in this document.",
+      "content": "Application start date: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00032",
+      "category": "document_content",
+      "title": "Application end date: Not specified in this document.",
+      "content": "Application end date: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00033",
+      "category": "document_content",
+      "title": "Entrance examination: Not specified in this document.",
+      "content": "Entrance examination: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00034",
+      "category": "document_content",
+      "title": "Entrance examination date: Not specified in this document.",
+      "content": "Entrance examination date: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00035",
+      "category": "document_content",
+      "title": "Counselling dates: Not specified in this document.",
+      "content": "Counselling dates: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00036",
+      "category": "document_content",
+      "title": "Application fee amount: Not specified in this document; only prescribed fees are mentioned. (p. 7)",
+      "content": "Application fee amount: Not specified in this document; only prescribed fees are mentioned. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00037",
+      "category": "document_content",
+      "title": "Quota/reservation rules: Not specified in this document.",
+      "content": "Quota/reservation rules: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00038",
+      "category": "document_content",
+      "title": "Admission rounds: Not specified in this document.",
+      "content": "Admission rounds: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00039",
+      "category": "document_content",
+      "title": "College-by-college list, government/private type, districts, universities and college-specific seats: Not specified in t",
+      "content": "College-by-college list, government/private type, districts, universities and college-specific seats: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00040",
+      "category": "document_content",
+      "title": "Higher-study pathways: Not specified in this document.",
+      "content": "Higher-study pathways: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Missing Information",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00041",
+      "category": "section_heading",
+      "title": "What this Word document is good for, and what it isn't",
+      "content": "What this Word document is good for, and what it isn't",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "What this Word document is good for, and what it isn't",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "section_heading",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00042",
+      "category": "document_content",
+      "title": "Good for: eligibility, admission requirements, registration procedure, programme duration, subjects, curriculum/syllabus",
+      "content": "Good for: eligibility, admission requirements, registration procedure, programme duration, subjects, curriculum/syllabus topics, clinical/practical hours, examination scheme, attendance rules and passing rules extracted from this PDF.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "What this Word document is good for, and what it isn't",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00043",
+      "category": "document_content",
+      "title": "Keep in Excel instead: college lists with seats and districts, rank lists, allotments and vacancy positions.",
+      "content": "Keep in Excel instead: college lists with seats and districts, rank lists, allotments and vacancy positions.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "What this Word document is good for, and what it isn't",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00044",
+      "category": "document_content",
+      "title": "This document should not be used as a 2026-27 Tamil Nadu admission notification because the uploaded PDF itself states 2",
+      "content": "This document should not be used as a 2026-27 Tamil Nadu admission notification because the uploaded PDF itself states 2010-2011 and does not contain 2026-27 admission dates or counselling information. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "What this Word document is good for, and what it isn't",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    },
+    {
+      "id": "PBBSCN00045",
+      "category": "structured_table",
+      "title": "Table 1 — row 2",
+      "content": "Field: Qualification name | PDF-extracted information: Diploma in Nursing / General Nursing and Midwifery (GNM) qualification, with registration as specified. (pp. 6-7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Qualification name",
+        "PDF-extracted information": "Diploma in Nursing / General Nursing and Midwifery (GNM) qualification, with registration as specified. (pp. 6-7)"
+      }
+    },
+    {
+      "id": "PBBSCN00046",
+      "category": "structured_table",
+      "title": "Table 1 — row 3",
+      "content": "Field: Board/University | PDF-extracted information: Higher Secondary or Senior Secondary or Intermediate or 10+2 or an equivalent examination recognized by the University. Those who did 10+1 in or before 1986 are eligible. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Board/University",
+        "PDF-extracted information": "Higher Secondary or Senior Secondary or Intermediate or 10+2 or an equivalent examination recognized by the University. Those who did 10+1 in or before 1986 are eligible. (p. 7)"
+      }
+    },
+    {
+      "id": "PBBSCN00047",
+      "category": "structured_table",
+      "title": "Table 1 — row 4",
+      "content": "Field: Required subjects | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Required subjects",
+        "PDF-extracted information": "Not specified in this document."
+      }
+    },
+    {
+      "id": "PBBSCN00048",
+      "category": "structured_table",
+      "title": "Table 1 — row 5",
+      "content": "Field: Minimum marks | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Minimum marks",
+        "PDF-extracted information": "Not specified in this document."
+      }
+    },
+    {
+      "id": "PBBSCN00049",
+      "category": "structured_table",
+      "title": "Table 1 — row 6",
+      "content": "Field: Age requirement | PDF-extracted information: There shall be no upper age limit for admission to the first year of Post Basic B.Sc. Degree Course in Nursing. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Age requirement",
+        "PDF-extracted information": "There shall be no upper age limit for admission to the first year of Post Basic B.Sc. Degree Course in Nursing. (p. 7)"
+      }
+    },
+    {
+      "id": "PBBSCN00050",
+      "category": "structured_table",
+      "title": "Table 1 — row 7",
+      "content": "Field: State | PDF-extracted information: Tamil Nadu Nursing Council is specifically named. Candidates registered with another State Nursing Council must also register in the Tamil Nadu Nursing Council as accepted by the University authority. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "State",
+        "PDF-extracted information": "Tamil Nadu Nursing Council is specifically named. Candidates registered with another State Nursing Council must also register in the Tamil Nadu Nursing Council as accepted by the University authority. (p. 6)"
+      }
+    },
+    {
+      "id": "PBBSCN00051",
+      "category": "structured_table",
+      "title": "Table 1 — row 8",
+      "content": "Field: Category requirements | PDF-extracted information: Candidates belonging to all categories for admission to the course of Post Basic B.Sc. Nursing. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Category requirements",
+        "PDF-extracted information": "Candidates belonging to all categories for admission to the course of Post Basic B.Sc. Nursing. (p. 6)"
+      }
+    },
+    {
+      "id": "PBBSCN00052",
+      "category": "structured_table",
+      "title": "Table 1 — row 9",
+      "content": "Field: Nursing qualification | PDF-extracted information: Candidate should have obtained a certificate in General Nursing and Midwifery and be registered as R.N.R.M. with the State Nurses Registration Council. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Nursing qualification",
+        "PDF-extracted information": "Candidate should have obtained a certificate in General Nursing and Midwifery and be registered as R.N.R.M. with the State Nurses Registration Council. (p. 7)"
+      }
+    },
+    {
+      "id": "PBBSCN00053",
+      "category": "structured_table",
+      "title": "Table 1 — row 10",
+      "content": "Field: Work experience | PDF-extracted information: After GNM with the Registration certificate from the State Nursing Council, the candidate can be permitted to join in Post Basic B.Sc. Nursing without work experience. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Work experience",
+        "PDF-extracted information": "After GNM with the Registration certificate from the State Nursing Council, the candidate can be permitted to join in Post Basic B.Sc. Nursing without work experience. (p. 6)"
+      }
+    },
+    {
+      "id": "PBBSCN00054",
+      "category": "structured_table",
+      "title": "Table 1 — row 11",
+      "content": "Field: Medical fitness | PDF-extracted information: Before admission, every candidate shall submit to the Principal a certificate of medical fitness from an authorized medical officer stating that the candidate is physically fit to undergo the academic course. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Medical fitness",
+        "PDF-extracted information": "Before admission, every candidate shall submit to the Principal a certificate of medical fitness from an authorized medical officer stating that the candidate is physically fit to undergo the academic course. (p. 7)"
+      }
+    },
+    {
+      "id": "PBBSCN00055",
+      "category": "structured_table",
+      "title": "Table 1 — row 12",
+      "content": "Field: Special male-nurse provision | PDF-extracted information: A male nurse trained before implementation of the new integrated course, besides being registered as a nurse with State Nurses Registration Council, shall produce evidence of training approved by Indian Nursing Council for a similar duration in one of the listed areas: O.T. Techniques; Ophthalmic Nursing; Leprosy Nursing; TB Nursing; Psychiatric Nursing; Neurological and Neuro Surgical Nursing; Community Health Nursing; Cancer Nursing; Orthopedic Nursing; Occupational Nursing. (pp. 6-7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 1",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Special male-nurse provision",
+        "PDF-extracted information": "A male nurse trained before implementation of the new integrated course, besides being registered as a nurse with State Nurses Registration Council, shall produce evidence of training approved by Indian Nursing Council for a similar duration in one of the listed areas: O.T. Techniques; Ophthalmic Nursing; Leprosy Nursing; TB Nursing; Psychiatric Nursing; Neurological and Neuro Surgical Nursing; Community Health Nursing; Cancer Nursing; Orthopedic Nursing; Occupational Nursing. (pp. 6-7)"
+      }
+    },
+    {
+      "id": "PBBSCN00056",
+      "category": "structured_table",
+      "title": "Table 2 — row 2",
+      "content": "Field: Programme name | PDF-extracted information: Post Basic B.Sc. Degree Course in Nursing. (pp. 1-2, 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Programme name",
+        "PDF-extracted information": "Post Basic B.Sc. Degree Course in Nursing. (pp. 1-2, 6)"
+      }
+    },
+    {
+      "id": "PBBSCN00057",
+      "category": "structured_table",
+      "title": "Table 2 — row 3",
+      "content": "Field: Level | PDF-extracted information: Post Basic B.Sc. Degree Course in Nursing. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Level",
+        "PDF-extracted information": "Post Basic B.Sc. Degree Course in Nursing. (p. 6)"
+      }
+    },
+    {
+      "id": "PBBSCN00058",
+      "category": "structured_table",
+      "title": "Table 2 — row 4",
+      "content": "Field: Duration | PDF-extracted information: Two academic years. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Duration",
+        "PDF-extracted information": "Two academic years. (p. 8)"
+      }
+    },
+    {
+      "id": "PBBSCN00059",
+      "category": "structured_table",
+      "title": "Table 2 — row 5",
+      "content": "Field: Eligibility | PDF-extracted information: Diploma in Nursing / GNM, registration as R.N.R.M. with the State Nurses Registration Council, qualifying 10+2/equivalent examination, and medical fitness certificate. (pp. 6-7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Eligibility",
+        "PDF-extracted information": "Diploma in Nursing / GNM, registration as R.N.R.M. with the State Nurses Registration Council, qualifying 10+2/equivalent examination, and medical fitness certificate. (pp. 6-7)"
+      }
+    },
+    {
+      "id": "PBBSCN00060",
+      "category": "structured_table",
+      "title": "Table 2 — row 6",
+      "content": "Field: Admission method | PDF-extracted information: Candidates seeking admission to an affiliated Nursing college shall obtain an Eligibility Certificate from the University by remitting the prescribed fees along with the application form. The PDF does not specify an entrance examination. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Admission method",
+        "PDF-extracted information": "Candidates seeking admission to an affiliated Nursing college shall obtain an Eligibility Certificate from the University by remitting the prescribed fees along with the application form. The PDF does not specify an entrance examination. (p. 7)"
+      }
+    },
+    {
+      "id": "PBBSCN00061",
+      "category": "structured_table",
+      "title": "Table 2 — row 7",
+      "content": "Field: Curriculum | PDF-extracted information: The curriculum and syllabus shall be as prescribed from time to time by the Standing Academic Board of the University. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Curriculum",
+        "PDF-extracted information": "The curriculum and syllabus shall be as prescribed from time to time by the Standing Academic Board of the University. (p. 8)"
+      }
+    },
+    {
+      "id": "PBBSCN00062",
+      "category": "structured_table",
+      "title": "Table 2 — row 8",
+      "content": "Field: Medium of instruction | PDF-extracted information: English for all subjects of study and examinations. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Medium of instruction",
+        "PDF-extracted information": "English for all subjects of study and examinations. (p. 8)"
+      }
+    },
+    {
+      "id": "PBBSCN00063",
+      "category": "structured_table",
+      "title": "Table 2 — row 9",
+      "content": "Field: Academic working days | PDF-extracted information: Each academic year shall consist of not less than 270 working days. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Academic working days",
+        "PDF-extracted information": "Each academic year shall consist of not less than 270 working days. (p. 8)"
+      }
+    },
+    {
+      "id": "PBBSCN00064",
+      "category": "structured_table",
+      "title": "Table 2 — row 10",
+      "content": "Field: Commencement | PDF-extracted information: The course will commence from 1st August of the academic year. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Commencement",
+        "PDF-extracted information": "The course will commence from 1st August of the academic year. (p. 8)"
+      }
+    },
+    {
+      "id": "PBBSCN00065",
+      "category": "structured_table",
+      "title": "Table 2 — row 11",
+      "content": "Field: Clinical requirements | PDF-extracted information: The curriculum contains practical/clinical hours by subject, including 300 hours each for Maternal Nursing, Child Health Nursing, Medical & Surgical Nursing, Community Health Nursing and Mental Health Nursing, and other practical hours as listed in the Course of Instruction. (p. 11)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Clinical requirements",
+        "PDF-extracted information": "The curriculum contains practical/clinical hours by subject, including 300 hours each for Maternal Nursing, Child Health Nursing, Medical & Surgical Nursing, Community Health Nursing and Mental Health Nursing, and other practical hours as listed in the Course of Instruction. (p. 11)"
+      }
+    },
+    {
+      "id": "PBBSCN00066",
+      "category": "structured_table",
+      "title": "Table 2 — row 12",
+      "content": "Field: Qualification awarded | PDF-extracted information: Post Basic B.Sc. Degree in Nursing. (pp. 6-8)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Qualification awarded",
+        "PDF-extracted information": "Post Basic B.Sc. Degree in Nursing. (pp. 6-8)"
+      }
+    },
+    {
+      "id": "PBBSCN00067",
+      "category": "structured_table",
+      "title": "Table 2 — row 13",
+      "content": "Field: Registration implications | PDF-extracted information: An admitted candidate shall register his/her name with the University through the affiliated institution within 60 days from the cut-off date prescribed for admission, with the prescribed application form, fee and declaration. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Registration implications",
+        "PDF-extracted information": "An admitted candidate shall register his/her name with the University through the affiliated institution within 60 days from the cut-off date prescribed for admission, with the prescribed application form, fee and declaration. (p. 7)"
+      }
+    },
+    {
+      "id": "PBBSCN00068",
+      "category": "structured_table",
+      "title": "Table 2 — row 14",
+      "content": "Field: Higher-study pathways | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Higher-study pathways",
+        "PDF-extracted information": "Not specified in this document."
+      }
+    },
+    {
+      "id": "PBBSCN00069",
+      "category": "structured_table",
+      "title": "Table 2 — row 15",
+      "content": "Field: Re-admission after break of study | PDF-extracted information: As per the University Common Regulation for Re-admission after break of study for all courses. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 2",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Re-admission after break of study",
+        "PDF-extracted information": "As per the University Common Regulation for Re-admission after break of study for all courses. (p. 8)"
+      }
+    },
+    {
+      "id": "PBBSCN00070",
+      "category": "structured_table",
+      "title": "Table 3 — row 2",
+      "content": "Year: First Year | Subject: Nursing Foundation | Theory hours: 60 | Practical hours: -- | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "First Year",
+        "Subject": "Nursing Foundation",
+        "Theory hours": "60",
+        "Practical hours": "--",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00071",
+      "category": "structured_table",
+      "title": "Table 3 — row 3",
+      "content": "Year: First Year | Subject: Nutrition & Dietetics | Theory hours: 50 | Practical hours: 20 | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "First Year",
+        "Subject": "Nutrition & Dietetics",
+        "Theory hours": "50",
+        "Practical hours": "20",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00072",
+      "category": "structured_table",
+      "title": "Table 3 — row 4",
+      "content": "Year: First Year | Subject: Biochemistry & Biophysics | Theory hours: 80 | Practical hours: -- | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "First Year",
+        "Subject": "Biochemistry & Biophysics",
+        "Theory hours": "80",
+        "Practical hours": "--",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00073",
+      "category": "structured_table",
+      "title": "Table 3 — row 5",
+      "content": "Year: First Year | Subject: Psychology | Theory hours: 80 | Practical hours: 20 | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "First Year",
+        "Subject": "Psychology",
+        "Theory hours": "80",
+        "Practical hours": "20",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00074",
+      "category": "structured_table",
+      "title": "Table 3 — row 6",
+      "content": "Year: First Year | Subject: Maternal Nursing | Theory hours: 90 | Practical hours: 300 | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "First Year",
+        "Subject": "Maternal Nursing",
+        "Theory hours": "90",
+        "Practical hours": "300",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00075",
+      "category": "structured_table",
+      "title": "Table 3 — row 7",
+      "content": "Year: First Year | Subject: Child Health Nursing | Theory hours: 90 | Practical hours: 300 | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "First Year",
+        "Subject": "Child Health Nursing",
+        "Theory hours": "90",
+        "Practical hours": "300",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00076",
+      "category": "structured_table",
+      "title": "Table 3 — row 8",
+      "content": "Year: First Year | Subject: Microbiology | Theory hours: 70 | Practical hours: 30 | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "First Year",
+        "Subject": "Microbiology",
+        "Theory hours": "70",
+        "Practical hours": "30",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00077",
+      "category": "structured_table",
+      "title": "Table 3 — row 9",
+      "content": "Year: First Year | Subject: Medical & Surgical Nursing | Theory hours: 120 | Practical hours: 300 | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "First Year",
+        "Subject": "Medical & Surgical Nursing",
+        "Theory hours": "120",
+        "Practical hours": "300",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00078",
+      "category": "structured_table",
+      "title": "Table 3 — row 10",
+      "content": "Year: First Year | Subject: English* | Theory hours: 60 | Practical hours: -- | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "First Year",
+        "Subject": "English*",
+        "Theory hours": "60",
+        "Practical hours": "--",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00079",
+      "category": "structured_table",
+      "title": "Table 3 — row 11",
+      "content": "Year: First Year | Subject: Library | Theory hours: 30 | Practical hours: -- | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "First Year",
+        "Subject": "Library",
+        "Theory hours": "30",
+        "Practical hours": "--",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00080",
+      "category": "structured_table",
+      "title": "Table 3 — row 12",
+      "content": "Year: First Year total | Subject: Total | Theory hours: 700 | Practical hours: 970 | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "First Year total",
+        "Subject": "Total",
+        "Theory hours": "700",
+        "Practical hours": "970",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00081",
+      "category": "structured_table",
+      "title": "Table 3 — row 13",
+      "content": "Year: Second Year | Subject: Sociology | Theory hours: 90 | Practical hours: -- | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "Second Year",
+        "Subject": "Sociology",
+        "Theory hours": "90",
+        "Practical hours": "--",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00082",
+      "category": "structured_table",
+      "title": "Table 3 — row 14",
+      "content": "Year: Second Year | Subject: Community Health Nursing | Theory hours: 100 | Practical hours: 300 | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "Second Year",
+        "Subject": "Community Health Nursing",
+        "Theory hours": "100",
+        "Practical hours": "300",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00083",
+      "category": "structured_table",
+      "title": "Table 3 — row 15",
+      "content": "Year: Second Year | Subject: Mental Health Nursing | Theory hours: 100 | Practical hours: 300 | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "Second Year",
+        "Subject": "Mental Health Nursing",
+        "Theory hours": "100",
+        "Practical hours": "300",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00084",
+      "category": "structured_table",
+      "title": "Table 3 — row 16",
+      "content": "Year: Second Year | Subject: Introduction to Nursing Education | Theory hours: 100 | Practical hours: 90 | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "Second Year",
+        "Subject": "Introduction to Nursing Education",
+        "Theory hours": "100",
+        "Practical hours": "90",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00085",
+      "category": "structured_table",
+      "title": "Table 3 — row 17",
+      "content": "Year: Second Year | Subject: Introduction to Nursing Administration | Theory hours: 100 | Practical hours: 220 | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "Second Year",
+        "Subject": "Introduction to Nursing Administration",
+        "Theory hours": "100",
+        "Practical hours": "220",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00086",
+      "category": "structured_table",
+      "title": "Table 3 — row 18",
+      "content": "Year: Second Year | Subject: Introduction to Nursing Research and Statistics | Theory hours: 70 | Practical hours: 180 | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "Second Year",
+        "Subject": "Introduction to Nursing Research and Statistics",
+        "Theory hours": "70",
+        "Practical hours": "180",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00087",
+      "category": "structured_table",
+      "title": "Table 3 — row 19",
+      "content": "Year: Second Year | Subject: Library | Theory hours: 50 | Practical hours: -- | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "Second Year",
+        "Subject": "Library",
+        "Theory hours": "50",
+        "Practical hours": "--",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00088",
+      "category": "structured_table",
+      "title": "Table 3 — row 20",
+      "content": "Year: Second Year total | Subject: Total | Theory hours: 560 | Practical hours: 1090 | Page: p. 11",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 3",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year": "Second Year total",
+        "Subject": "Total",
+        "Theory hours": "560",
+        "Practical hours": "1090",
+        "Page": "p. 11"
+      }
+    },
+    {
+      "id": "PBBSCN00089",
+      "category": "structured_table",
+      "title": "Table 4 — row 2",
+      "content": "Subject: Nursing Foundation | Curriculum details from the PDF: The course covers philosophy, objectives and responsibilities of nursing, professional aspects, nursing theories, ethical aspects, nursing process, role of the nurse, quality assurance and current trends in health and nursing. (pp. 17-19)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "Nursing Foundation",
+        "Curriculum details from the PDF": "The course covers philosophy, objectives and responsibilities of nursing, professional aspects, nursing theories, ethical aspects, nursing process, role of the nurse, quality assurance and current trends in health and nursing. (pp. 17-19)"
+      }
+    },
+    {
+      "id": "PBBSCN00090",
+      "category": "structured_table",
+      "title": "Table 4 — row 3",
+      "content": "Subject: Nutrition & Dietetics | Curriculum details from the PDF: The course covers nutrition and dietetics in the Indian setting, principles and practices of nutrition, therapeutic diets, nutritional needs of different age groups, meal preparation, diet therapy, child nutrition and cookery/nutrient preservation. (pp. 21-25)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "Nutrition & Dietetics",
+        "Curriculum details from the PDF": "The course covers nutrition and dietetics in the Indian setting, principles and practices of nutrition, therapeutic diets, nutritional needs of different age groups, meal preparation, diet therapy, child nutrition and cookery/nutrient preservation. (pp. 21-25)"
+      }
+    },
+    {
+      "id": "PBBSCN00091",
+      "category": "structured_table",
+      "title": "Table 4 — row 4",
+      "content": "Subject: Biochemistry & Biophysics | Curriculum details from the PDF: Biochemistry covers introduction, fluid and electrolytes, enzymes, carbohydrates, proteins and lipids. Suggested practicals include biochemical tests of blood and urine, liver function tests, kidney function tests and a visit to a biochemical lab. Biophysics covers units/measurements, motion, gravity, force/work/energy, heat, light, pressure, sound, atomic energy and principles of electronics. (pp. 25-31)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "Biochemistry & Biophysics",
+        "Curriculum details from the PDF": "Biochemistry covers introduction, fluid and electrolytes, enzymes, carbohydrates, proteins and lipids. Suggested practicals include biochemical tests of blood and urine, liver function tests, kidney function tests and a visit to a biochemical lab. Biophysics covers units/measurements, motion, gravity, force/work/energy, heat, light, pressure, sound, atomic energy and principles of electronics. (pp. 25-31)"
+      }
+    },
+    {
+      "id": "PBBSCN00092",
+      "category": "structured_table",
+      "title": "Table 4 — row 5",
+      "content": "Subject: Psychology | Curriculum details from the PDF: The course covers introduction, sensation/attention/perception, motivation, emotions, personality, psychological aspects of nursing, individual differences, intelligence and abilities, learning, memory/forgetting, attitudes and related practical activities. (pp. 32-36)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "Psychology",
+        "Curriculum details from the PDF": "The course covers introduction, sensation/attention/perception, motivation, emotions, personality, psychological aspects of nursing, individual differences, intelligence and abilities, learning, memory/forgetting, attitudes and related practical activities. (pp. 32-36)"
+      }
+    },
+    {
+      "id": "PBBSCN00093",
+      "category": "structured_table",
+      "title": "Table 4 — row 6",
+      "content": "Subject: Maternal Nursing | Curriculum details from the PDF: The course covers obstetrics during pregnancy, labour and puerperium, nursing care of child-bearing mothers, gynecological problems, reproductive system, pregnancy/labour/puerperium, newborn care, abnormal pregnancy/labour/puerperium, drugs in obstetrics and MCH programmes. Practical/clinical activities are included. (pp. 37-42)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "Maternal Nursing",
+        "Curriculum details from the PDF": "The course covers obstetrics during pregnancy, labour and puerperium, nursing care of child-bearing mothers, gynecological problems, reproductive system, pregnancy/labour/puerperium, newborn care, abnormal pregnancy/labour/puerperium, drugs in obstetrics and MCH programmes. Practical/clinical activities are included. (pp. 37-42)"
+      }
+    },
+    {
+      "id": "PBBSCN00094",
+      "category": "structured_table",
+      "title": "Table 4 — row 7",
+      "content": "Subject: Child Health Nursing | Curriculum details from the PDF: The course covers modern child care, child health nursing, normal growth and development, care of sick and healthy neonates and children, preventive pediatric nursing, newborn care, growth and development, and practical/clinical activities including pediatric assessment, newborn care and related procedures. (pp. 43-52)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "Child Health Nursing",
+        "Curriculum details from the PDF": "The course covers modern child care, child health nursing, normal growth and development, care of sick and healthy neonates and children, preventive pediatric nursing, newborn care, growth and development, and practical/clinical activities including pediatric assessment, newborn care and related procedures. (pp. 43-52)"
+      }
+    },
+    {
+      "id": "PBBSCN00095",
+      "category": "structured_table",
+      "title": "Table 4 — row 8",
+      "content": "Subject: Microbiology | Curriculum details from the PDF: The course covers fundamentals of microbiology, microorganisms, microscopy, identification, growth, destruction of microorganisms, sterilization/disinfection and hospital infection control. Practical work includes microscopy, staining, culture techniques, specimen handling and related activities. (pp. 53-57)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "Microbiology",
+        "Curriculum details from the PDF": "The course covers fundamentals of microbiology, microorganisms, microscopy, identification, growth, destruction of microorganisms, sterilization/disinfection and hospital infection control. Practical work includes microscopy, staining, culture techniques, specimen handling and related activities. (pp. 53-57)"
+      }
+    },
+    {
+      "id": "PBBSCN00096",
+      "category": "structured_table",
+      "title": "Table 4 — row 9",
+      "content": "Subject: Medical & Surgical Nursing | Curriculum details from the PDF: The course covers medical-surgical nursing, relevant anatomy and physiology, pathophysiology, drugs and nursing implications, recent treatment advances and comprehensive nursing care. Clinical postings include selected medical and surgical areas, patient assignments, health teaching, clinical teaching, case presentation and drug study. (pp. 58-67)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "Medical & Surgical Nursing",
+        "Curriculum details from the PDF": "The course covers medical-surgical nursing, relevant anatomy and physiology, pathophysiology, drugs and nursing implications, recent treatment advances and comprehensive nursing care. Clinical postings include selected medical and surgical areas, patient assignments, health teaching, clinical teaching, case presentation and drug study. (pp. 58-67)"
+      }
+    },
+    {
+      "id": "PBBSCN00097",
+      "category": "structured_table",
+      "title": "Table 4 — row 10",
+      "content": "Subject: English | Curriculum details from the PDF: The course covers grammar, vocabulary and reading, written communication and oral communication. Practicum includes clinical experience in wards and bedside nursing, writing and conversation through discussions, debates, seminars and symposia. (pp. 67-70)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "English",
+        "Curriculum details from the PDF": "The course covers grammar, vocabulary and reading, written communication and oral communication. Practicum includes clinical experience in wards and bedside nursing, writing and conversation through discussions, debates, seminars and symposia. (pp. 67-70)"
+      }
+    },
+    {
+      "id": "PBBSCN00098",
+      "category": "structured_table",
+      "title": "Table 4 — row 11",
+      "content": "Subject: Sociology | Curriculum details from the PDF: The course covers sociology related to community and social institutions in India and relationships with health, illness and nursing. Units include introduction, individual and society, culture, social organization, social process, social change, social problems and community. (pp. 71-74)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "Sociology",
+        "Curriculum details from the PDF": "The course covers sociology related to community and social institutions in India and relationships with health, illness and nursing. Units include introduction, individual and society, culture, social organization, social process, social change, social problems and community. (pp. 71-74)"
+      }
+    },
+    {
+      "id": "PBBSCN00099",
+      "category": "structured_table",
+      "title": "Table 4 — row 12",
+      "content": "Subject: Community Health Nursing | Curriculum details from the PDF: The course covers national health care delivery, community health nursing, family health services, organization/administration of health services, health education, national health programmes, epidemiology and environmental health. Practical hours are integrated into the units. (pp. 75-83)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "Community Health Nursing",
+        "Curriculum details from the PDF": "The course covers national health care delivery, community health nursing, family health services, organization/administration of health services, health education, national health programmes, epidemiology and environmental health. Practical hours are integrated into the units. (pp. 75-83)"
+      }
+    },
+    {
+      "id": "PBBSCN00100",
+      "category": "structured_table",
+      "title": "Table 4 — row 13",
+      "content": "Subject: Mental Health Nursing | Curriculum details from the PDF: The course covers mental health and psychiatric nursing, psychopathology, therapeutic communication, management of mental disorders, substance-use disorders, mental sub-normality, psychiatric emergencies, therapeutic modalities and community psychiatry. Practicum includes patient observation, nursing needs assessment, counselling, psychiatric-team activities and field visits. (pp. 84-93)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "Mental Health Nursing",
+        "Curriculum details from the PDF": "The course covers mental health and psychiatric nursing, psychopathology, therapeutic communication, management of mental disorders, substance-use disorders, mental sub-normality, psychiatric emergencies, therapeutic modalities and community psychiatry. Practicum includes patient observation, nursing needs assessment, counselling, psychiatric-team activities and field visits. (pp. 84-93)"
+      }
+    },
+    {
+      "id": "PBBSCN00101",
+      "category": "structured_table",
+      "title": "Table 4 — row 14",
+      "content": "Subject: Introduction to Nursing Education | Curriculum details from the PDF: The course covers philosophy and principles of education, teaching-learning, curriculum, teaching methods, educational media, assessment, school-of-nursing administration, in-service education, counselling and guidance. (pp. 94-100)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "Introduction to Nursing Education",
+        "Curriculum details from the PDF": "The course covers philosophy and principles of education, teaching-learning, curriculum, teaching methods, educational media, assessment, school-of-nursing administration, in-service education, counselling and guidance. (pp. 94-100)"
+      }
+    },
+    {
+      "id": "PBBSCN00102",
+      "category": "structured_table",
+      "title": "Table 4 — row 15",
+      "content": "Subject: Introduction to Nursing Service Administration | Curriculum details from the PDF: The course covers administration, supervision, personnel management, budgeting, nursing-unit management, organizational behaviour and leadership. Practical work includes planning, organizing and managing nursing services. (pp. 100-106)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "Introduction to Nursing Service Administration",
+        "Curriculum details from the PDF": "The course covers administration, supervision, personnel management, budgeting, nursing-unit management, organizational behaviour and leadership. Practical work includes planning, organizing and managing nursing services. (pp. 100-106)"
+      }
+    },
+    {
+      "id": "PBBSCN00103",
+      "category": "structured_table",
+      "title": "Table 4 — row 16",
+      "content": "Subject: Introduction to Nursing Research and Statistics | Curriculum details from the PDF: The course covers research methodology, historical development of nursing research, research process, research approaches, data collection, sampling, instruments, data analysis and statistics, and a group research project. (pp. 107-112)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 4",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Subject": "Introduction to Nursing Research and Statistics",
+        "Curriculum details from the PDF": "The course covers research methodology, historical development of nursing research, research process, research approaches, data collection, sampling, instruments, data analysis and statistics, and a group research project. (pp. 107-112)"
+      }
+    },
+    {
+      "id": "PBBSCN00104",
+      "category": "structured_table",
+      "title": "Table 5 — row 2",
+      "content": "Field: Type of programme | PDF-extracted information: Post Basic B.Sc. Degree Course in Nursing. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Type of programme",
+        "PDF-extracted information": "Post Basic B.Sc. Degree Course in Nursing. (p. 6)"
+      }
+    },
+    {
+      "id": "PBBSCN00105",
+      "category": "structured_table",
+      "title": "Table 5 — row 3",
+      "content": "Field: Qualification | PDF-extracted information: Passed Higher Secondary/Senior Secondary/Intermediate/10+2 or equivalent recognized by the University; obtained GNM certificate and registered as R.N.R.M. with State Nurses Registration Council. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Qualification",
+        "PDF-extracted information": "Passed Higher Secondary/Senior Secondary/Intermediate/10+2 or equivalent recognized by the University; obtained GNM certificate and registered as R.N.R.M. with State Nurses Registration Council. (p. 7)"
+      }
+    },
+    {
+      "id": "PBBSCN00106",
+      "category": "structured_table",
+      "title": "Table 5 — row 4",
+      "content": "Field: Marks | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Marks",
+        "PDF-extracted information": "Not specified in this document."
+      }
+    },
+    {
+      "id": "PBBSCN00107",
+      "category": "structured_table",
+      "title": "Table 5 — row 5",
+      "content": "Field: Age | PDF-extracted information: No upper age limit for admission to the first year. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Age",
+        "PDF-extracted information": "No upper age limit for admission to the first year. (p. 7)"
+      }
+    },
+    {
+      "id": "PBBSCN00108",
+      "category": "structured_table",
+      "title": "Table 5 — row 6",
+      "content": "Field: Course-based requirements | PDF-extracted information: Diploma in Nursing/General Nursing and Midwifery; registration; medical fitness; eligibility certificate from University; no work experience required after GNM with registration certificate. (pp. 6-7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 5",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Course-based requirements",
+        "PDF-extracted information": "Diploma in Nursing/General Nursing and Midwifery; registration; medical fitness; eligibility certificate from University; no work experience required after GNM with registration certificate. (pp. 6-7)"
+      }
+    },
+    {
+      "id": "PBBSCN00109",
+      "category": "structured_table",
+      "title": "Table 6 — row 2",
+      "content": "Field: Academic year | PDF-extracted information: The regulations state that they come into force from academic year 2010-2011 onwards. 2026-27 is not specified in this document. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Academic year",
+        "PDF-extracted information": "The regulations state that they come into force from academic year 2010-2011 onwards. 2026-27 is not specified in this document. (p. 6)"
+      }
+    },
+    {
+      "id": "PBBSCN00110",
+      "category": "structured_table",
+      "title": "Table 6 — row 3",
+      "content": "Field: Programme | PDF-extracted information: Post Basic B.Sc. Degree Course in Nursing. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Programme",
+        "PDF-extracted information": "Post Basic B.Sc. Degree Course in Nursing. (p. 6)"
+      }
+    },
+    {
+      "id": "PBBSCN00111",
+      "category": "structured_table",
+      "title": "Table 6 — row 4",
+      "content": "Field: State | PDF-extracted information: Tamil Nadu is stated through the University and Tamil Nadu Nursing Council references. (pp. 1, 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "State",
+        "PDF-extracted information": "Tamil Nadu is stated through the University and Tamil Nadu Nursing Council references. (pp. 1, 6)"
+      }
+    },
+    {
+      "id": "PBBSCN00112",
+      "category": "structured_table",
+      "title": "Table 6 — row 5",
+      "content": "Field: Admission authority | PDF-extracted information: The Tamil Nadu Dr.M.G.R. Medical University is the University issuing the regulations. Candidates must obtain an Eligibility Certificate from the University before seeking admission to an affiliated Nursing college. (pp. 6-7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Admission authority",
+        "PDF-extracted information": "The Tamil Nadu Dr.M.G.R. Medical University is the University issuing the regulations. Candidates must obtain an Eligibility Certificate from the University before seeking admission to an affiliated Nursing college. (pp. 6-7)"
+      }
+    },
+    {
+      "id": "PBBSCN00113",
+      "category": "structured_table",
+      "title": "Table 6 — row 6",
+      "content": "Field: Entrance examination | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Entrance examination",
+        "PDF-extracted information": "Not specified in this document."
+      }
+    },
+    {
+      "id": "PBBSCN00114",
+      "category": "structured_table",
+      "title": "Table 6 — row 7",
+      "content": "Field: Application start date | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Application start date",
+        "PDF-extracted information": "Not specified in this document."
+      }
+    },
+    {
+      "id": "PBBSCN00115",
+      "category": "structured_table",
+      "title": "Table 6 — row 8",
+      "content": "Field: Application end date | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Application end date",
+        "PDF-extracted information": "Not specified in this document."
+      }
+    },
+    {
+      "id": "PBBSCN00116",
+      "category": "structured_table",
+      "title": "Table 6 — row 9",
+      "content": "Field: Exam date | PDF-extracted information: University examinations commence from 1st August / 1st February; if the date falls on Saturday, Sunday or a declared public holiday, examination begins on the next working day. (p. 13)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Exam date",
+        "PDF-extracted information": "University examinations commence from 1st August / 1st February; if the date falls on Saturday, Sunday or a declared public holiday, examination begins on the next working day. (p. 13)"
+      }
+    },
+    {
+      "id": "PBBSCN00117",
+      "category": "structured_table",
+      "title": "Table 6 — row 10",
+      "content": "Field: Counselling dates | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Counselling dates",
+        "PDF-extracted information": "Not specified in this document."
+      }
+    },
+    {
+      "id": "PBBSCN00118",
+      "category": "structured_table",
+      "title": "Table 6 — row 11",
+      "content": "Field: Application fee | PDF-extracted information: The Eligibility Certificate requires prescribed fees, but the amount is not specified. Registration also requires the prescribed fee. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Application fee",
+        "PDF-extracted information": "The Eligibility Certificate requires prescribed fees, but the amount is not specified. Registration also requires the prescribed fee. (p. 7)"
+      }
+    },
+    {
+      "id": "PBBSCN00119",
+      "category": "structured_table",
+      "title": "Table 6 — row 12",
+      "content": "Field: Quota and reservation rules | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Quota and reservation rules",
+        "PDF-extracted information": "Not specified in this document."
+      }
+    },
+    {
+      "id": "PBBSCN00120",
+      "category": "structured_table",
+      "title": "Table 6 — row 13",
+      "content": "Field: Rounds | PDF-extracted information: Not specified in this document.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Rounds",
+        "PDF-extracted information": "Not specified in this document."
+      }
+    },
+    {
+      "id": "PBBSCN00121",
+      "category": "structured_table",
+      "title": "Table 6 — row 14",
+      "content": "Field: Required documents | PDF-extracted information: Eligibility Certificate application; GNM certificate; State Nurses Registration Council registration as R.N.R.M.; medical fitness certificate; registration application and declaration. For a male nurse covered by the special provision, evidence of approved training is required. (pp. 6-7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Required documents",
+        "PDF-extracted information": "Eligibility Certificate application; GNM certificate; State Nurses Registration Council registration as R.N.R.M.; medical fitness certificate; registration application and declaration. For a male nurse covered by the special provision, evidence of approved training is required. (pp. 6-7)"
+      }
+    },
+    {
+      "id": "PBBSCN00122",
+      "category": "structured_table",
+      "title": "Table 6 — row 15",
+      "content": "Field: Admission cut-off | PDF-extracted information: All kinds of admission shall be completed on or before 30th September of the academic year. There shall not be any admission after 30th September even if seats are vacant. (p. 10)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Admission cut-off",
+        "PDF-extracted information": "All kinds of admission shall be completed on or before 30th September of the academic year. There shall not be any admission after 30th September even if seats are vacant. (p. 10)"
+      }
+    },
+    {
+      "id": "PBBSCN00123",
+      "category": "structured_table",
+      "title": "Table 6 — row 16",
+      "content": "Field: Registration after admission | PDF-extracted information: Candidates admitted to an affiliated institution shall register their name with the University through the affiliated institution within 60 days from the cut-off date prescribed for admission. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 6",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Field": "Registration after admission",
+        "PDF-extracted information": "Candidates admitted to an affiliated institution shall register their name with the University through the affiliated institution within 60 days from the cut-off date prescribed for admission. (p. 7)"
+      }
+    },
+    {
+      "id": "PBBSCN00124",
+      "category": "structured_table",
+      "title": "Table 7 — row 2",
+      "content": "Registration item: Eligibility Certificate | PDF-extracted information: Before seeking admission to an affiliated Nursing college, candidates shall obtain an Eligibility Certificate from the University by remitting the prescribed fees along with the application form. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 7",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Registration item": "Eligibility Certificate",
+        "PDF-extracted information": "Before seeking admission to an affiliated Nursing college, candidates shall obtain an Eligibility Certificate from the University by remitting the prescribed fees along with the application form. (p. 7)"
+      }
+    },
+    {
+      "id": "PBBSCN00125",
+      "category": "structured_table",
+      "title": "Table 7 — row 3",
+      "content": "Registration item: University registration | PDF-extracted information: An admitted candidate shall register his/her name with the University using the prescribed application form, prescribed fee and declaration, through the affiliated institution, within 60 days from the admission cut-off date prescribed for the course. The application should have the date of admission. (p. 7)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 7",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Registration item": "University registration",
+        "PDF-extracted information": "An admitted candidate shall register his/her name with the University using the prescribed application form, prescribed fee and declaration, through the affiliated institution, within 60 days from the admission cut-off date prescribed for the course. The application should have the date of admission. (p. 7)"
+      }
+    },
+    {
+      "id": "PBBSCN00126",
+      "category": "structured_table",
+      "title": "Table 7 — row 4",
+      "content": "Registration item: Nursing Council registration | PDF-extracted information: For admission, the candidate must be registered as R.N.R.M. with the State Nurses Registration Council. The PDF specifically refers to Tamil Nadu Nursing Council and to candidates from another State Nursing Council also registering in Tamil Nadu Nursing Council as accepted by the University authority. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 7",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Registration item": "Nursing Council registration",
+        "PDF-extracted information": "For admission, the candidate must be registered as R.N.R.M. with the State Nurses Registration Council. The PDF specifically refers to Tamil Nadu Nursing Council and to candidates from another State Nursing Council also registering in Tamil Nadu Nursing Council as accepted by the University authority. (p. 6)"
+      }
+    },
+    {
+      "id": "PBBSCN00127",
+      "category": "structured_table",
+      "title": "Table 7 — row 5",
+      "content": "Registration item: Registration certificate substitute | PDF-extracted information: If the registration certificate cannot be obtained immediately, original evidence of registration such as a receipt or other authenticated document from the State Nursing Council office is acceptable in lieu of the Registration Certificate. (p. 6)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 7",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Registration item": "Registration certificate substitute",
+        "PDF-extracted information": "If the registration certificate cannot be obtained immediately, original evidence of registration such as a receipt or other authenticated document from the State Nursing Council office is acceptable in lieu of the Registration Certificate. (p. 6)"
+      }
+    },
+    {
+      "id": "PBBSCN00128",
+      "category": "structured_table",
+      "title": "Table 7 — row 6",
+      "content": "Registration item: Transcript | PDF-extracted information: The University is the authority for issuing the Transcript after remitting the prescribed fee. (p. 15)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 7",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Registration item": "Transcript",
+        "PDF-extracted information": "The University is the authority for issuing the Transcript after remitting the prescribed fee. (p. 15)"
+      }
+    },
+    {
+      "id": "PBBSCN00129",
+      "category": "structured_table",
+      "title": "Table 8 — row 2",
+      "content": "Year / component: First-year theory | PDF-extracted scheme: Nursing Foundation: Duration 2, Internal 50, University 50, Total 100. Nutrition & Dietetics: Duration 2, Internal 50, University 50, Total 100. Biochemistry & Biophysics: Duration 3, Internal 50, University 100, Total 150. Psychology: Duration 3, Internal 50, University 100, Total 150. Maternal Nursing: Duration 3, Internal 50, University 100, Total 150. Child Health Nursing: Duration 3, Internal 50, University 100, Total 150. Microbiology: Duration 3, Internal 50, University 100, Total 150. Medical & Surgical Nursing: Duration 3, Internal 50, University 100, Total 150. English: 100 internal, no university marks, total 100. (p. 12)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "First-year theory",
+        "PDF-extracted scheme": "Nursing Foundation: Duration 2, Internal 50, University 50, Total 100. Nutrition & Dietetics: Duration 2, Internal 50, University 50, Total 100. Biochemistry & Biophysics: Duration 3, Internal 50, University 100, Total 150. Psychology: Duration 3, Internal 50, University 100, Total 150. Maternal Nursing: Duration 3, Internal 50, University 100, Total 150. Child Health Nursing: Duration 3, Internal 50, University 100, Total 150. Microbiology: Duration 3, Internal 50, University 100, Total 150. Medical & Surgical Nursing: Duration 3, Internal 50, University 100, Total 150. English: 100 internal, no university marks, total 100. (p. 12)"
+      }
+    },
+    {
+      "id": "PBBSCN00130",
+      "category": "structured_table",
+      "title": "Table 8 — row 3",
+      "content": "Year / component: First-year practical | PDF-extracted scheme: Medical & Surgical Nursing: Internal 50, University 50, Total 100. Maternal Nursing: Internal 50, University 50, Total 100. Child Health Nursing: Internal 50, University 50, Total 100. (p. 12)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "First-year practical",
+        "PDF-extracted scheme": "Medical & Surgical Nursing: Internal 50, University 50, Total 100. Maternal Nursing: Internal 50, University 50, Total 100. Child Health Nursing: Internal 50, University 50, Total 100. (p. 12)"
+      }
+    },
+    {
+      "id": "PBBSCN00131",
+      "category": "structured_table",
+      "title": "Table 8 — row 4",
+      "content": "Year / component: Second-year theory | PDF-extracted scheme: Sociology: Duration 3, Internal 50, University 100, Total 150. Community Health Nursing: Duration 3, Internal 50, University 100, Total 150. Mental Health Nursing: Duration 3, Internal 50, University 100, Total 150. Introduction to Nursing Education: Duration 3, Internal 50, University 100, Total 150. Introduction to Nursing Administration: Duration 3, Internal 50, University 100, Total 150. Introduction to Nursing Research & Statistics: Internal 50, no university marks, total 50. (p. 13)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "Second-year theory",
+        "PDF-extracted scheme": "Sociology: Duration 3, Internal 50, University 100, Total 150. Community Health Nursing: Duration 3, Internal 50, University 100, Total 150. Mental Health Nursing: Duration 3, Internal 50, University 100, Total 150. Introduction to Nursing Education: Duration 3, Internal 50, University 100, Total 150. Introduction to Nursing Administration: Duration 3, Internal 50, University 100, Total 150. Introduction to Nursing Research & Statistics: Internal 50, no university marks, total 50. (p. 13)"
+      }
+    },
+    {
+      "id": "PBBSCN00132",
+      "category": "structured_table",
+      "title": "Table 8 — row 5",
+      "content": "Year / component: Second-year practical | PDF-extracted scheme: Community Health Nursing: Internal 50, University 50, Total 100. Mental Health Nursing: Internal 50, University 50, Total 100. Research Project: Internal 50, no university marks, total 50. (p. 13)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "Second-year practical",
+        "PDF-extracted scheme": "Community Health Nursing: Internal 50, University 50, Total 100. Mental Health Nursing: Internal 50, University 50, Total 100. Research Project: Internal 50, no university marks, total 50. (p. 13)"
+      }
+    },
+    {
+      "id": "PBBSCN00133",
+      "category": "structured_table",
+      "title": "Table 8 — row 6",
+      "content": "Year / component: Examination commencement | PDF-extracted scheme: 1st August / 1st February. If the date falls on Saturday, Sunday or declared Public holiday, examination begins on the next working day. (p. 13)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "Examination commencement",
+        "PDF-extracted scheme": "1st August / 1st February. If the date falls on Saturday, Sunday or declared Public holiday, examination begins on the next working day. (p. 13)"
+      }
+    },
+    {
+      "id": "PBBSCN00134",
+      "category": "structured_table",
+      "title": "Table 8 — row 7",
+      "content": "Year / component: 100-mark question pattern | PDF-extracted scheme: Essay questions 2×20 = 40 marks; Short Notes 8×5 = 40 marks; Short Answers 10×2 = 20 marks. (p. 13)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "100-mark question pattern",
+        "PDF-extracted scheme": "Essay questions 2×20 = 40 marks; Short Notes 8×5 = 40 marks; Short Answers 10×2 = 20 marks. (p. 13)"
+      }
+    },
+    {
+      "id": "PBBSCN00135",
+      "category": "structured_table",
+      "title": "Table 8 — row 8",
+      "content": "Year / component: 50-mark question pattern | PDF-extracted scheme: Essay questions 1×20 = 20 marks; Short Notes 4×5 = 20 marks; Short Answers 5×2 = 10 marks. (p. 14)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "50-mark question pattern",
+        "PDF-extracted scheme": "Essay questions 1×20 = 20 marks; Short Notes 4×5 = 20 marks; Short Answers 5×2 = 10 marks. (p. 14)"
+      }
+    },
+    {
+      "id": "PBBSCN00136",
+      "category": "structured_table",
+      "title": "Table 8 — row 9",
+      "content": "Year / component: Internal theory assessment | PDF-extracted scheme: 50 marks: Term test 30 marks; Assignment 20 marks. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "Internal theory assessment",
+        "PDF-extracted scheme": "50 marks: Term test 30 marks; Assignment 20 marks. (p. 9)"
+      }
+    },
+    {
+      "id": "PBBSCN00137",
+      "category": "structured_table",
+      "title": "Table 8 — row 10",
+      "content": "Year / component: Internal practical assessment | PDF-extracted scheme: 50 marks: Practical Examination 25 marks; Clinical Evaluation 10 marks; Case study/case book 5 marks; Practical record 5 marks; Observational/field visit 5 marks. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "Internal practical assessment",
+        "PDF-extracted scheme": "50 marks: Practical Examination 25 marks; Clinical Evaluation 10 marks; Case study/case book 5 marks; Practical record 5 marks; Observational/field visit 5 marks. (p. 9)"
+      }
+    },
+    {
+      "id": "PBBSCN00138",
+      "category": "structured_table",
+      "title": "Table 8 — row 11",
+      "content": "Year / component: English | PDF-extracted scheme: English is an internal subject conducted at institution level; minimum pass is 50% and marks are sent to the University. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "English",
+        "PDF-extracted scheme": "English is an internal subject conducted at institution level; minimum pass is 50% and marks are sent to the University. (p. 9)"
+      }
+    },
+    {
+      "id": "PBBSCN00139",
+      "category": "structured_table",
+      "title": "Table 8 — row 12",
+      "content": "Year / component: Periodic internal assessment | PDF-extracted scheme: Minimum of three written examinations in each subject during a year. Average of the three performances is used for internal assessment marks. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "Periodic internal assessment",
+        "PDF-extracted scheme": "Minimum of three written examinations in each subject during a year. Average of the three performances is used for internal assessment marks. (p. 9)"
+      }
+    },
+    {
+      "id": "PBBSCN00140",
+      "category": "structured_table",
+      "title": "Table 8 — row 13",
+      "content": "Year / component: Practical internal assessment | PDF-extracted scheme: Minimum of one practical examination in each subject where practicals are included; ongoing clinical evaluation is considered for sessional marks. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "Practical internal assessment",
+        "PDF-extracted scheme": "Minimum of one practical examination in each subject where practicals are included; ongoing clinical evaluation is considered for sessional marks. (p. 9)"
+      }
+    },
+    {
+      "id": "PBBSCN00141",
+      "category": "structured_table",
+      "title": "Table 8 — row 14",
+      "content": "Year / component: Improvement of internal marks | PDF-extracted scheme: A failed candidate should be provided an opportunity to improve internal assessment marks through a minimum of two examinations in theory and practical separately; average may be considered. If the candidate does not appear, previous internal marks are carried over for subsequent appearance(s). (p. 10)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "Improvement of internal marks",
+        "PDF-extracted scheme": "A failed candidate should be provided an opportunity to improve internal assessment marks through a minimum of two examinations in theory and practical separately; average may be considered. If the candidate does not appear, previous internal marks are carried over for subsequent appearance(s). (p. 10)"
+      }
+    },
+    {
+      "id": "PBBSCN00142",
+      "category": "structured_table",
+      "title": "Table 8 — row 15",
+      "content": "Year / component: Minimum internal marks for University exam | PDF-extracted scheme: A minimum of 50% in theory and practical separately in each subject/practical is mandatory for permitting candidates to University Examinations. (p. 10)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "Minimum internal marks for University exam",
+        "PDF-extracted scheme": "A minimum of 50% in theory and practical separately in each subject/practical is mandatory for permitting candidates to University Examinations. (p. 10)"
+      }
+    },
+    {
+      "id": "PBBSCN00143",
+      "category": "structured_table",
+      "title": "Table 8 — row 16",
+      "content": "Year / component: Practical record | PDF-extracted scheme: The Practical Record is submitted to the Principal 15 days before theory examination and presented to the external university practical examiner. Candidate must submit a duly certified Practical Record Book at the practical examination. (p. 10)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "Practical record",
+        "PDF-extracted scheme": "The Practical Record is submitted to the Principal 15 days before theory examination and presented to the external university practical examiner. Candidate must submit a duly certified Practical Record Book at the practical examination. (p. 10)"
+      }
+    },
+    {
+      "id": "PBBSCN00144",
+      "category": "structured_table",
+      "title": "Table 8 — row 17",
+      "content": "Year / component: Practical examination size | PDF-extracted scheme: Maximum number of candidates for practical examination should not exceed 20 per day. (p. 14)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "Practical examination size",
+        "PDF-extracted scheme": "Maximum number of candidates for practical examination should not exceed 20 per day. (p. 14)"
+      }
+    },
+    {
+      "id": "PBBSCN00145",
+      "category": "structured_table",
+      "title": "Table 8 — row 18",
+      "content": "Year / component: Practical examiners | PDF-extracted scheme: One internal and one external examiner jointly conduct practical/oral examination for each student. (p. 15)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "Practical examiners",
+        "PDF-extracted scheme": "One internal and one external examiner jointly conduct practical/oral examination for each student. (p. 15)"
+      }
+    },
+    {
+      "id": "PBBSCN00146",
+      "category": "structured_table",
+      "title": "Table 8 — row 19",
+      "content": "Year / component: Revaluation | PDF-extracted scheme: Revaluation of answer papers is not permitted. Only re-totaling of theory answer papers is allowed in failed subjects if applied through the institution. (p. 15)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 8",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Year / component": "Revaluation",
+        "PDF-extracted scheme": "Revaluation of answer papers is not permitted. Only re-totaling of theory answer papers is allowed in failed subjects if applied through the institution. (p. 15)"
+      }
+    },
+    {
+      "id": "PBBSCN00147",
+      "category": "structured_table",
+      "title": "Table 9 — row 2",
+      "content": "Rule: Attendance for examinations | PDF-extracted information: Minimum 90% attendance in both theory and practical separately in each subject before admission to examinations. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Attendance for examinations",
+        "PDF-extracted information": "Minimum 90% attendance in both theory and practical separately in each subject before admission to examinations. (p. 8)"
+      }
+    },
+    {
+      "id": "PBBSCN00148",
+      "category": "structured_table",
+      "title": "Table 9 — row 3",
+      "content": "Rule: Attendance certificate | PDF-extracted information: Candidate must have attended the course for the prescribed period in an affiliated institution and produce the necessary certificate of study, attendance and progress from the head of the institution. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Attendance certificate",
+        "PDF-extracted information": "Candidate must have attended the course for the prescribed period in an affiliated institution and produce the necessary certificate of study, attendance and progress from the head of the institution. (p. 8)"
+      }
+    },
+    {
+      "id": "PBBSCN00149",
+      "category": "structured_table",
+      "title": "Table 9 — row 4",
+      "content": "Rule: Lack of attendance | PDF-extracted information: If attendance is lacking in any subject, the candidate is detained for that subject but may appear for other subjects where the minimum required attendance is met. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Lack of attendance",
+        "PDF-extracted information": "If attendance is lacking in any subject, the candidate is detained for that subject but may appear for other subjects where the minimum required attendance is met. (p. 8)"
+      }
+    },
+    {
+      "id": "PBBSCN00150",
+      "category": "structured_table",
+      "title": "Table 9 — row 5",
+      "content": "Rule: Attendance before degree | PDF-extracted information: 100% attendance in each practical area is required before award of Degree. (p. 8)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Attendance before degree",
+        "PDF-extracted information": "100% attendance in each practical area is required before award of Degree. (p. 8)"
+      }
+    },
+    {
+      "id": "PBBSCN00151",
+      "category": "structured_table",
+      "title": "Table 9 — row 6",
+      "content": "Rule: Condonation | PDF-extracted information: There shall be no condonation for lack of attendance, including leave for any reason including Pregnancy, Child Birth, Medical conditions of any nature. (p. 9)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Condonation",
+        "PDF-extracted information": "There shall be no condonation for lack of attendance, including leave for any reason including Pregnancy, Child Birth, Medical conditions of any nature. (p. 9)"
+      }
+    },
+    {
+      "id": "PBBSCN00152",
+      "category": "structured_table",
+      "title": "Table 9 — row 7",
+      "content": "Rule: Pass — institution-level internal evaluation | PDF-extracted information: 50% of marks in subjects where internal evaluation alone is conducted at institution level. (p. 14)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Pass — institution-level internal evaluation",
+        "PDF-extracted information": "50% of marks in subjects where internal evaluation alone is conducted at institution level. (p. 14)"
+      }
+    },
+    {
+      "id": "PBBSCN00153",
+      "category": "structured_table",
+      "title": "Table 9 — row 8",
+      "content": "Rule: Pass — University theory | PDF-extracted information: 50% of marks in University theory examinations. (p. 14)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Pass — University theory",
+        "PDF-extracted information": "50% of marks in University theory examinations. (p. 14)"
+      }
+    },
+    {
+      "id": "PBBSCN00154",
+      "category": "structured_table",
+      "title": "Table 9 — row 9",
+      "content": "Rule: Pass — University practical | PDF-extracted information: 50% of marks in University practical examination. (p. 14)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Pass — University practical",
+        "PDF-extracted information": "50% of marks in University practical examination. (p. 14)"
+      }
+    },
+    {
+      "id": "PBBSCN00155",
+      "category": "structured_table",
+      "title": "Table 9 — row 10",
+      "content": "Rule: Pass — aggregate | PDF-extracted information: 50% of marks in aggregate in theory, practical and internal assessment marks taken together. (p. 14)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Pass — aggregate",
+        "PDF-extracted information": "50% of marks in aggregate in theory, practical and internal assessment marks taken together. (p. 14)"
+      }
+    },
+    {
+      "id": "PBBSCN00156",
+      "category": "structured_table",
+      "title": "Table 9 — row 11",
+      "content": "Rule: Combined paper Sections A & B | PDF-extracted information: 50% in each Section A & B separately where two subjects are combined in a single paper. If minimum 50% is not secured in either Section A or B, the candidate has to write both Sections again. (p. 14)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Combined paper Sections A & B",
+        "PDF-extracted information": "50% in each Section A & B separately where two subjects are combined in a single paper. If minimum 50% is not secured in either Section A or B, the candidate has to write both Sections again. (p. 14)"
+      }
+    },
+    {
+      "id": "PBBSCN00157",
+      "category": "structured_table",
+      "title": "Table 9 — row 12",
+      "content": "Rule: Carry-over | PDF-extracted information: A candidate may carry over a maximum of three subjects to the next academic year and must pass carried-over subjects before appearing for second-year University Examinations. (p. 14)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Carry-over",
+        "PDF-extracted information": "A candidate may carry over a maximum of three subjects to the next academic year and must pass carried-over subjects before appearing for second-year University Examinations. (p. 14)"
+      }
+    },
+    {
+      "id": "PBBSCN00158",
+      "category": "structured_table",
+      "title": "Table 9 — row 13",
+      "content": "Rule: More than three failures | PDF-extracted information: A candidate who has failed in more than three subjects shall not be permitted to undergo study and training of the next year. (p. 14)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "More than three failures",
+        "PDF-extracted information": "A candidate who has failed in more than three subjects shall not be permitted to undergo study and training of the next year. (p. 14)"
+      }
+    },
+    {
+      "id": "PBBSCN00159",
+      "category": "structured_table",
+      "title": "Table 9 — row 14",
+      "content": "Rule: Failed-subject examination | PDF-extracted information: Failed candidates can appear for the ensuing February/August examinations. (p. 14)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Failed-subject examination",
+        "PDF-extracted information": "Failed candidates can appear for the ensuing February/August examinations. (p. 14)"
+      }
+    },
+    {
+      "id": "PBBSCN00160",
+      "category": "structured_table",
+      "title": "Table 9 — row 15",
+      "content": "Rule: Attempts | PDF-extracted information: Only three attempts are allowed in each subject including first attempt. (p. 14)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Attempts",
+        "PDF-extracted information": "Only three attempts are allowed in each subject including first attempt. (p. 14)"
+      }
+    },
+    {
+      "id": "PBBSCN00161",
+      "category": "structured_table",
+      "title": "Table 9 — row 16",
+      "content": "Rule: Record requirement | PDF-extracted information: Practical Record Book must be duly certified and submitted at practical examination. (p. 10)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Record requirement",
+        "PDF-extracted information": "Practical Record Book must be duly certified and submitted at practical examination. (p. 10)"
+      }
+    },
+    {
+      "id": "PBBSCN00162",
+      "category": "structured_table",
+      "title": "Table 9 — row 17",
+      "content": "Rule: Practical area requirement | PDF-extracted information: All practical/clinical requirements in the course are reflected through the stated practical hours and subject-specific practicum. (p. 11 and syllabus pages 17-112)",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Table 9",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "table_row",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      },
+      "structured_data": {
+        "Rule": "Practical area requirement",
+        "PDF-extracted information": "All practical/clinical requirements in the course are reflected through the stated practical hours and subject-specific practicum. (p. 11 and syllabus pages 17-112)"
+      }
+    },
+    {
+      "id": "PBBSCN00163",
+      "category": "source_scope",
+      "title": "Academic-year scope and limitation",
+      "content": "The uploaded source is titled 'Regulation and Syllabus for Post Basic B.Sc Degree Course in Nursing 2010–2011' and states that the regulations come into force from academic year 2010–2011 onwards. The requested year 2026–2027 is not stated in the PDF. Do not treat this document as a 2026–2027 Tamil Nadu admission notification; it does not provide 2026–2027 admission dates or counselling information.",
+      "keywords": [],
+      "source": {
+        "file_name": "Post_Basic_BSc_Nursing_Tamil_Nadu_PDF_Extraction.docx",
+        "section": "Source-control statement and final document-use note",
+        "page_number": null
+      },
+      "metadata": {
+        "language": "en",
+        "content_type": "paragraph",
+        "verification_status": "source_extracted",
+        "programme": "Post Basic B.Sc. Degree Course in Nursing",
+        "state_scope": "Tamil Nadu context as stated in source",
+        "requested_academic_year": "2026-2027 (requested; not specified as source year)",
+        "source_regulation_year": "2010-2011"
+      }
+    }
+  ]
+}

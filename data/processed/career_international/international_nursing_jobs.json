@@ -1,0 +1,238 @@
+{
+  "dataset_metadata": {
+    "title": "International Nursing Employment & Licensing Knowledge Base",
+    "category": "CAREER - JOBS (INTERNATIONAL)",
+    "geographic_scope": "INTERNATIONAL (USA, UK, Middle East/Gulf, Australia, Canada)",
+    "regulatory_framework": "Foreign Statutory Nursing Boards (US State Boards/NCSBN, UK NMC, Australia NMBA/Ahpra, Gulf Health Authorities)",
+    "version": "2.1.0",
+    "last_updated": "October 2026",
+    "provenance": "Extracted from jobs.json (Section 9 and overseas subsections), US Bureau of Labor Statistics, UK NHS Agenda for Change, and foreign regulatory candidate bulletins.",
+    "section_reconciliation_note": "Organized into 4 focused international sections: 1. Employment Destinations, 2. Licensure & Registration, 3. Salary & Compensation Benchmarks, 4. Advanced Practice & Alternative Careers."
+  },
+  "sections": [
+    {
+      "section_number": 1,
+      "section_title": "International Nursing Employment Destinations",
+      "jurisdiction": "International",
+      "source_authority": "Foreign Health Authorities & Immigration Directorates",
+      "source_reference_docs": [
+        "US Department of State / USCIS Foreign Healthcare Workers Guidance",
+        "UK Home Office Health and Care Worker Visa Guidance",
+        "Australian Department of Home Affairs Skilled Migration Bulletin"
+      ],
+      "verification_date": "2026-10",
+      "confidence_level": "High (Official Immigration & Health Portals)",
+      "content": [
+        {
+          "type": "heading",
+          "text": "United States of America (USA)"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Hospital Systems: Magnet-designated hospitals, university medical centres, and acute care networks.",
+            "Federal Healthcare: Veterans Health Administration (VA) hospitals, Department of Defense (DoD), and Indian Health Service.",
+            "Visa Categories: Employment-based immigrant visa (EB-3 permanent residency) requiring VisaScreen certificate; temporary H-1B specialty visa for advanced roles."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "United Kingdom (UK)"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Healthcare Employer: National Health Service (NHS) Trust Hospitals and independent healthcare providers.",
+            "Grading Framework: Agenda for Change (AfC) Pay Bands (Band 5 entry RN, Band 6 Senior/Specialist Nurse, Band 7 Advanced Nurse Practitioner / Unit Manager).",
+            "Visa Category: Health and Care Worker Visa under the skilled worker route."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Middle East / Gulf Cooperation Council (GCC)"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Destinations: United Arab Emirates (Dubai, Abu Dhabi), Kingdom of Saudi Arabia, Qatar, Oman, and Kuwait.",
+            "Hospital Systems: Government health authorities (DHA, SEHA, MOH Saudi Arabia) and private tertiary hospitals (Cleveland Clinic Abu Dhabi, American Hospital Dubai).",
+            "Employment Terms: 2-3 year renewable tax-free employment contracts with employer-provided accommodation and medical coverage."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Australia & Canada"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Australia: Public state hospitals and private networks; migration via General Skilled Migration (Subclass 189/190/491) or employer nomination.",
+            "Canada: Provincial health authorities; licensing via NNAS (National Nursing Assessment Service) and provincial colleges of nurses."
+          ]
+        }
+      ]
+    },
+    {
+      "section_number": 2,
+      "section_title": "Overseas Licensure and Registration Processes",
+      "jurisdiction": "International",
+      "source_authority": "Statutory Nursing Regulators (NCSBN, UK NMC, Ahpra, Gulf Health Authorities)",
+      "source_reference_docs": [
+        "NCSBN NCLEX-RN Examination Candidate Bulletin",
+        "UK NMC Test of Competence (CBT & OSCE) Guidance",
+        "Ahpra Nursing and Midwifery Board of Australia OBA Guidelines",
+        "DataFlow Group Primary Source Verification (PSV) Guidelines"
+      ],
+      "verification_date": "2026-10",
+      "confidence_level": "High (Regulatory Licensure Manuals)",
+      "content": [
+        {
+          "type": "heading",
+          "text": "United States: NCLEX-RN & State Board Licensure"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Credential Evaluation: Foreign credential assessment through CGFNS International (CES report) or Josef Silny & Associates to establish US BSN equivalency.",
+            "Board Application: Application to an individual US State Board of Nursing (e.g. New York, Texas, Illinois) for Authorization to Test (ATT).",
+            "Examination: National Council Licensure Examination for Registered Nurses (NCLEX-RN) administered via Pearson VUE computer adaptive testing.",
+            "VisaScreen: CGFNS certification validating education, active license, and English language proficiency (IELTS Academic or TOEFL iBT) for visa issuance."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "United Kingdom: NMC Registration Pathway"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Eligibility Assessment: Verification of Indian qualification (B.Sc Nursing or GNM) and active home registration with TNNMC.",
+            "English Language: IELTS Academic (minimum 7.0 reading, listening, speaking; 6.5 writing) or OET (minimum Grade B in reading, listening, speaking; C+ in writing).",
+            "Test of Competence Part 1: Computer-Based Test (CBT) covering numeracy and clinical theory, sat in Pearson VUE centres in India.",
+            "Test of Competence Part 2: Objective Structured Clinical Examination (OSCE) testing practical clinical stations, sat upon arrival in the UK."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Middle East / Gulf Licensing Exams"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Dubai: Dubai Health Authority (DHA) Prometric examination.",
+            "Abu Dhabi: Department of Health (DOH) / HAAD Prometric examination.",
+            "Saudi Arabia: Saudi Commission for Health Specialties (SCFHS) Prometric exam.",
+            "Primary Source Verification (PSV): Verification of educational credentials and registration directly through DataFlow Group."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Australia Registration Pathway (NMBA / Ahpra)"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Self-Check: Initial online tool on Ahpra portal to determine qualification assessment stream.",
+            "Outcome-Based Assessment (OBA): Stage 1 - Multiple-choice knowledge examination (NCLEX-RN); Stage 2 - Objective Structured Clinical Examination (OSCE) conducted at Adelaide Health Simulation."
+          ]
+        }
+      ]
+    },
+    {
+      "section_number": 3,
+      "section_title": "International Salary and Compensation Benchmarks",
+      "jurisdiction": "International",
+      "source_authority": "US Bureau of Labor Statistics & UK NHS Employers",
+      "source_reference_docs": [
+        "US BLS Occupational Employment and Wage Statistics (May 2023/2024)",
+        "UK NHS Agenda for Change Pay Circular (NHS Employers 2024/2025)",
+        "Gulf Healthcare Sector Compensation & Remuneration Surveys"
+      ],
+      "verification_date": "2026-10",
+      "confidence_level": "High (Published National Statistical Bulletins)",
+      "content": [
+        {
+          "type": "heading",
+          "text": "United States Compensation Standards (BLS Official Data)"
+        },
+        {
+          "type": "items",
+          "items": [
+            "National Average RN Salary: $77,600 to $89,000 annually (approx. $37 to $43 per hour).",
+            "High-Paying States: California ($120,560+), Hawaii ($106,530), Oregon ($98,630), New York ($89,760).",
+            "Economic Consideration: Figures subject to mandatory federal and state income tax deductions, private health insurance premiums, and high local living costs."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "United Kingdom NHS Agenda for Change (AfC) Pay"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Band 5 (Staff Nurse Entry): Approx. £28,407 to £34,581 annually.",
+            "Band 6 (Senior / Specialist Nurse): Approx. £35,392 to £42,618 annually.",
+            "Band 7 (Advanced Nurse Practitioner / Ward Manager): Approx. £43,742 to £50,056 annually.",
+            "London Weighting: High Cost Area Supplement providing up to 20% inner London allowance."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Middle East / Gulf Tax-Free Compensation"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Staff Nurse (UAE): Approx. AED 8,000 to AED 14,000 per month (tax-free).",
+            "Staff Nurse (Saudi Arabia): Approx. SAR 7,000 to SAR 12,000 per month (tax-free).",
+            "Additional Benefits: Fully paid bachelor or family accommodation, medical insurance, 30-45 days annual paid leave, and annual return flight tickets."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Economic Notice: These international salary figures reflect foreign living costs and economic environments. They must never be represented as achievable domestic Indian salary figures."
+        }
+      ]
+    },
+    {
+      "section_number": 4,
+      "section_title": "International Advanced Practice and Alternative Careers",
+      "jurisdiction": "International",
+      "source_authority": "American Association of Colleges of Nursing (AACN) & International Council of Nurses (ICN)",
+      "source_reference_docs": [
+        "AACN Consensus Model for APRN Regulation: Licensure, Accreditation, Certification & Education",
+        "International Council of Nurses Guidelines on Advanced Practice Nursing"
+      ],
+      "verification_date": "2026-10",
+      "confidence_level": "High (International Practice Guidelines)",
+      "content": [
+        {
+          "type": "heading",
+          "text": "Advanced Practice Registered Nurse (APRN) Roles (US Model)"
+        },
+        {
+          "type": "items",
+          "items": [
+            "Nurse Practitioner (NP): Master's or DNP prepared nurse with independent diagnostic, prescriptive, and treatment authority in primary or acute care.",
+            "Certified Registered Nurse Anesthetist (CRNA): Advanced specialist administering surgical anesthesia ($180,000+ average compensation).",
+            "Clinical Nurse Specialist (CNS): Advanced clinician leading evidence-based hospital protocols and specialty clinical consultation.",
+            "Certified Nurse Midwife (CNM): Providing full-scope gynecological and normal obstetrical delivery care."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Global Alternative Pathways"
+        },
+        {
+          "type": "items",
+          "items": [
+            "International Travel Nurse: Short-term (13-week) agency contracts across high-demand hospital systems in the US, UK, and Australia.",
+            "Legal Nurse Consultant (LNC): Medical chart audit and expert opinion for healthcare litigation and malpractice firms.",
+            "Flight & Transport Nurse: Aeromedical evacuation and critical care flight transport.",
+            "Global Humanitarian Nursing: Field clinical deployments with Médecins Sans Frontières (MSF), International Committee of the Red Cross (ICRC), and WHO."
+          ]
+        }
+      ]
+    }
+  ]
+}

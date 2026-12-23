@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "source_file": "BSC R1 VACANCY.xlsx",
+    "vacancy_round": "R1",
+    "academic_session": "2026-2027",
+    "published_date": "2026-08-29",
+    "source_sheet": "Sheet1",
+    "community_columns": [
+      "OC",
+      "BC",
+      "BCM",
+      "MBC_DNC",
+      "SC",
+      "SCA",
+      "ST"
+    ],
+    "missing_value_policy": "Blank Excel cells are represented as null.",
+    "course_label_note": "Some source sections omit course headings and repeated table headers; their course is null rather than guessed.",
+    "dataset_title": "B.Sc Nursing Round 1 Vacancy Position",
+    "target_course": "B.Sc Nursing",
+    "derived_from": "BSC R1 VACANCY.json"
+  },
+  "sections": [
+    {
+      "section_id": 2,
+      "course": "B.SC., NURSING (MALE)",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 1,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 2,
+          "college_name": "Government College of Nursing, Annamalai nagar,, Chidambaram,  Cuddalore - 608 002",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 2,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 3,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 2,
+            "BCM": 1,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": 1,
+            "ST": null
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 4,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 3,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": null,
+            "ST": 1
+          },
+          "total_vacancies": 10
+        },
+        {
+          "serial_no": 5,
+          "college_name": "MOHAN KUMARAMANGALAM MEDICAL COLLEGE, SALEM",
+          "community_vacancies": {
+            "OC": 2,
+            "BC": 2,
+            "BCM": null,
+            "MBC_DNC": 2,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        },
+        {
+          "serial_no": 6,
+          "college_name": "THENI GOVERNMENT MEDICAL COLLEGE,THENI",
+          "community_vacancies": {
+            "OC": 3,
+            "BC": 1,
+            "BCM": 1,
+            "MBC_DNC": 1,
+            "SC": 1,
+            "SCA": null,
+            "ST": null
+          },
+          "total_vacancies": 7
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 16,
+          "BC": 13,
+          "BCM": 2,
+          "MBC_DNC": 10,
+          "SC": 8,
+          "SCA": 1,
+          "ST": 1
+        },
+        "total_vacancies": 51
+      },
+      "original_section_id": 2,
+      "institution_type": "Government Colleges",
+      "gender_category": "Male"
+    },
+    {
+      "section_id": 3,
+      "course": "B.SC., NURSING (FEMALE)",
+      "course_heading_explicit": true,
+      "colleges": [
+        {
+          "serial_no": 1,
+          "college_name": "CHENGALPATTU MEDICAL COLLEGE, CHENGALPATTU",
+          "community_vacancies": {
+            "OC": 20,
+            "BC": 17,
+            "BCM": 2,
+            "MBC_DNC": 13,
+            "SC": 9,
+            "SCA": 2,
+            "ST": null
+          },
+          "total_vacancies": 63
+        },
+        {
+          "serial_no": 2,
+          "college_name": "Government College of Nursing, Annamalai nagar,, Chidambaram,  Cuddalore - 608 002",
+          "community_vacancies": {
+            "OC": 28,
+            "BC": 24,
+            "BCM": 3,
+            "MBC_DNC": 18,
+            "SC": 13,
+            "SCA": 3,
+            "ST": 1
+          },
+          "total_vacancies": 90
+        },
+        {
+          "serial_no": 3,
+          "college_name": "MADRAS MEDICAL COLLEGE, CHENNAI",
+          "community_vacancies": {
+            "OC": 28,
+            "BC": 24,
+            "BCM": 3,
+            "MBC_DNC": 18,
+            "SC": 14,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 90
+        },
+        {
+          "serial_no": 4,
+          "college_name": "MADURAI MEDICAL COLLEGE, MADURAI",
+          "community_vacancies": {
+            "OC": 28,
+            "BC": 23,
+            "BCM": 4,
+            "MBC_DNC": 18,
+            "SC": 14,
+            "SCA": 3,
+            "ST": null
+          },
+          "total_vacancies": 90
+        },
+        {
+          "serial_no": 5,
+          "college_name": "MOHAN KUMARAMANGALAM MEDICAL COLLEGE, SALEM",
+          "community_vacancies": {
+            "OC": 19,
+            "BC": 16,
+            "BCM": 3,
+            "MBC_DNC": 12,
+            "SC": 10,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 63
+        },
+        {
+          "serial_no": 6,
+          "college_name": "THENI GOVERNMENT MEDICAL COLLEGE,THENI",
+          "community_vacancies": {
+            "OC": 19,
+            "BC": 18,
+            "BCM": 1,
+            "MBC_DNC": 13,
+            "SC": 9,
+            "SCA": 2,
+            "ST": 1
+          },
+          "total_vacancies": 63
+        }
+      ],
+      "reported_total": {
+        "community_vacancies": {
+          "OC": 142,
+          "BC": 122,
+          "BCM": 16,
+          "MBC_DNC": 92,
+          "SC": 69,
+          "SCA": 14,
+          "ST": 4
+        },
+        "total_vacancies": 459
+      },
+      "original_section_id": 3,
+      "institution_type": "Government Colleges",
+      "gender_category": "Female"
+    }
+  ]
+}
