@@ -57,6 +57,7 @@ from conversation_store import init_conversation_table, get_recent_history, stor
 from query_rewriter import rewrite_query
 from web_search import TavilySearchEngine
 from query_router import route_nursing_query
+from faq_cache import FAQCache, is_cacheable_response
 
 # Setup logging
 logging.basicConfig(
@@ -67,6 +68,9 @@ logger = logging.getLogger("NursingAPI")
 
 # Initialize Tavily Web Search Engine singleton
 tavily_engine = TavilySearchEngine()
+
+# Initialize Tier-1 Exact Normalized FAQ Cache (RAG_ONLY, standalone, TTL+LRU)
+faq_cache = FAQCache()
 
 # CORS Origin Configuration
 DEFAULT_ORIGINS = [
@@ -445,6 +449,58 @@ def chat_endpoint(
                     "web_results_count": 0
                 }
 
+        # Step 3.6: Check Tier-1 Exact + Tier-2 Semantic FAQ Cache (ONLY standalone RAG_ONLY queries)
+        active_provider = os.getenv("LLM_PROVIDER", llm.LLM_PROVIDER).strip().lower()
+        active_model = os.getenv("OPENAI_MODEL", llm.OPENAI_MODEL) if active_provider == "openai" else (
+            os.getenv("GEMINI_MODEL", "") if active_provider == "gemini" else os.getenv("OLLAMA_MODEL", llm.OLLAMA_MODEL)
+        )
+        can_use_cache = (routing_mode == "RAG_ONLY") and (not history) and (not was_rewritten)
+        query_embedding = None
+        if can_use_cache:
+            t_cache = time.time()
+            cached = faq_cache.get(req.question, routing_mode, active_model)
+            cache_layer = "exact"
+            cache_similarity = 1.0
+
+            # Tier-2 Semantic Cache (if Tier-1 missed and retriever can encode)
+            if cached is None and faq_cache.semantic_enabled and retriever is not None and hasattr(retriever, "encode_query"):
+                try:
+                    query_embedding = retriever.encode_query(req.question)
+                    cached, cache_similarity = faq_cache.get_semantic(
+                        query_embedding, req.question, routing_mode, active_model
+                    )
+                    cache_layer = "semantic"
+                except Exception as sem_err:
+                    logger.warning(f"Semantic cache lookup skipped: {sem_err}")
+
+            if cached is not None:
+                cache_ms = round((time.time() - t_cache) * 1000, 2)
+                logger.info(f"FAQ cache HIT [{cache_layer}, sim={cache_similarity}] for '{req.question}' ({cache_ms}ms)")
+                store_message(session_id, "user", req.question)
+                store_message(session_id, "assistant", cached["answer"])
+                cache_telem = {
+                    "cache_hit": True,
+                    "cache_layer": cache_layer,
+                    "cache_similarity": cache_similarity,
+                    "latency_ms": cache_ms,
+                    "routing_mode": routing_mode,
+                    "routing_reason": routing["reason"],
+                    "was_rewritten": False,
+                    "provider": cached.get("provider", active_provider),
+                    "model": cached.get("model", active_model),
+                }
+                return ChatResponse(
+                    success=True,
+                    session_id=session_id,
+                    question=req.question,
+                    answer=cached["answer"],
+                    sources=cached.get("sources", []),
+                    source_details=cached.get("source_details", []),
+                    provider=cached.get("provider", active_provider),
+                    model=cached.get("model", active_model),
+                    telemetry=cache_telem,
+                )
+
         # Step 4: Generate answer passing original question, history, search_query, and web_results
         detailed_result = llm.generate_answer_detailed(
             req.question,
@@ -461,6 +517,22 @@ def chat_endpoint(
                 detail="The Knowledge Base Retriever is not initialized or database is unavailable."
             )
 
+        # Step 4.5: Store safe standalone RAG_ONLY answers (and vector) in FAQ cache
+        if is_cacheable_response(req.question, routing_mode, bool(history), was_rewritten, detailed_result):
+            faq_cache.set(
+                req.question,
+                routing_mode,
+                detailed_result.get("model", active_model),
+                {
+                    "answer": detailed_result["answer"],
+                    "sources": detailed_result.get("sources", []),
+                    "source_details": detailed_result.get("source_details", []),
+                    "provider": detailed_result.get("provider", active_provider),
+                    "model": detailed_result.get("model", active_model),
+                },
+                embedding=query_embedding,
+            )
+
         # Step 5: Persist conversation turn in PostgreSQL (ONLY original student question and assistant response)
         if detailed_result.get("success") and detailed_result.get("answer"):
             store_message(session_id, "user", req.question)
@@ -468,6 +540,7 @@ def chat_endpoint(
 
         # Attach telemetry
         telemetry = detailed_result.get("telemetry") or {}
+        telemetry["cache_hit"] = False
         telemetry["routing_mode"] = routing_mode
         telemetry["routing_reason"] = routing["reason"]
         telemetry.update(web_search_telem)
@@ -518,6 +591,27 @@ def clear_session_history_endpoint(session_id: str):
     """Clear message history for a specific session."""
     success = clear_session_history(session_id)
     return {"session_id": session_id, "cleared": success}
+
+
+@app.get(
+    "/api/cache/stats",
+    summary="Get FAQ Cache Statistics",
+    tags=["System"]
+)
+def get_cache_stats_endpoint():
+    """Return runtime statistics for the exact FAQ cache."""
+    return faq_cache.stats()
+
+
+@app.delete(
+    "/api/cache",
+    summary="Clear FAQ Cache",
+    tags=["System"]
+)
+def clear_cache_endpoint():
+    """Clear all cached FAQ entries."""
+    removed = faq_cache.clear()
+    return {"cleared": True, "removed_entries": removed}
 
 
 if __name__ == "__main__":
